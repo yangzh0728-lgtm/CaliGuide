@@ -125,3 +125,56 @@ test('Spanish home navigation opens the public daily directory', async ({page}) 
  await expect(page.getByRole('heading', {name: 'Ahorros para el día a día'})).toBeVisible();
  await expect(diario).toHaveAttribute('aria-current', 'page');
 });
+
+test('shows crawl time and renders translated source text with a reversible original view', async ({page, request}) => {
+  const snapshot = await (await request.get('/daily/resources.json')).json();
+  const row: DailyResource = snapshot.records.find((item: DailyResource) =>
+    item.conditions.some(text => text.startsWith('Curated by Rosten Woo')));
+  // Use the release fixture date so the organizer's event can expire in production.
+  const example = row ?? {
+    ...eventBase, title:'LA’s Garden', conditions:['Included with admission or membership'],
+  };
+  const checked = '2026-11-27T07:41:21.200Z';
+  const now = new Date(example.checkedAt);
+  await page.clock.install({time:now});
+  await page.route('**/api/daily-resources', route => route.fulfill({json:{
+    schemaVersion:1, generatedAt:now.toISOString(), lastCrawledAt:checked, records:[example],
+  }}));
+  await page.goto('/daily?lang=zh-CN&category=events');
+  await page.getByRole('button',{name:'拒绝非必要项',exact:true}).click();
+  const timestamp = page.locator('header time');
+  await expect(timestamp).toHaveAttribute('datetime',checked);
+  await expect(page.getByRole('heading',{name:'洛杉矶的花园'})).toBeVisible();
+  await page.getByText('展开详情',{exact:true}).click();
+  if (row) await expect(page.getByText(/由 Rosten Woo 策展/).first()).toBeVisible();
+  await page.getByRole('button',{name:'查看原文'}).click();
+  await expect(page.getByRole('heading',{name:'LA’s Garden'})).toBeVisible();
+  if (row) await expect(page.getByText(/Curated by Rosten Woo/).first()).toBeVisible();
+  await page.getByRole('button',{name:'查看译文'}).click();
+  await expect(page.getByRole('heading',{name:'洛杉矶的花园'})).toBeVisible();
+  await page.getByRole('button',{name:'刷新',exact:true}).click();
+  await expect(timestamp).toHaveAttribute('datetime',checked);
+});
+
+test('translates a newly crawled card by ID, language and disclosure scope', async ({page}) => {
+  await page.clock.install({time:new Date(now)});
+  await page.route('**/api/daily-resources', route => route.fulfill({json:{schemaVersion:1,generatedAt:now,records:[base]}}));
+  await page.route('**/api/daily-resources?*', route => {
+    const query = new URL(route.request().url()).searchParams;
+    expect(query.get('id')).toBe(base.id);
+    expect(query.get('lang')).toBe('es');
+    const dictionary: Record<string,string> = {[base.title]:'Prime y Uber Eats'};
+    if (query.get('scope') === 'details') {
+      dictionary[base.conditions[0]]='Haz el pedido en Amazon. Mínimo de 25 dólares.';
+      dictionary[base.eligibility[0]]='Requiere Amazon Prime.';
+    }
+    return route.fulfill({json:{checkedAt:base.checkedAt,dictionary}});
+  });
+  await page.goto('/daily?lang=es');
+  await page.getByRole('button',{name:'Rechazar lo no esencial'}).click();
+  await expect(page.getByRole('heading',{name:'Prime y Uber Eats'})).toBeVisible();
+  await page.getByText('Ver detalles',{exact:true}).click();
+  await expect(page.getByText('Requiere Amazon Prime.',{exact:true})).toBeVisible();
+  await page.getByRole('button',{name:'Ver original'}).click();
+  await expect(page.getByText(base.conditions[0],{exact:true})).toBeVisible();
+});

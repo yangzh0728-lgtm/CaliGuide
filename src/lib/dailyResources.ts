@@ -24,7 +24,7 @@ export interface DailyResource {
   confirmationRequired: boolean; origin: 'crawler' | 'source_review';
   event?: DailyEvent;
 }
-export interface DailySnapshot { schemaVersion: 1; generatedAt: string; records: DailyResource[] }
+export interface DailySnapshot { schemaVersion: 1; generatedAt: string; lastCrawledAt?: string; records: DailyResource[] }
 const localDateFormatter=new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Los_Angeles', year:'numeric', month:'2-digit', day:'2-digit' });
 export const dailyLocalDate = (date: Date) => localDateFormatter.format(date);
 export function isDailyVisible(row: DailyResource, now = new Date()): boolean {
@@ -64,7 +64,7 @@ export function validDailyEvent(e:DailyEvent|undefined):e is DailyEvent {
 }
 export function parseDailySnapshot(value: unknown): DailySnapshot {
   const s=value as DailySnapshot;
-  if(!s || s.schemaVersion!==1 || !timestamp(s.generatedAt) || !Array.isArray(s.records) || s.records.length>10000) throw new Error('Invalid daily snapshot');
+  if(!s || s.schemaVersion!==1 || !timestamp(s.generatedAt) || (s.lastCrawledAt !== undefined && !timestamp(s.lastCrawledAt)) || !Array.isArray(s.records) || s.records.length>10000) throw new Error('Invalid daily snapshot');
   const ids=new Set<string>();
   for(const r of s.records){
     if(!r || !r.id || ids.has(r.id) || typeof r.title!=='string' || !r.title || typeof r.sourceId!=='string'

@@ -29,7 +29,7 @@ try{
  const reviewed=JSON.parse(await readFile('scripts/daily-resources/reviewed-offers.json','utf8')) as Array<Resource&{checkedAt:string}>;
  const now=new Date();
  const manual=reviewed.map(({checkedAt,...row})=>finalize(row,{today:localDate(now),fetchedAt:checkedAt}));
- const snapshot=buildDailySnapshot([...archive.records as ResourceRecord[],...manual],now);
+ const snapshot=buildDailySnapshot([...archive.records as ResourceRecord[],...manual],now,archive.finishedAt);
  const target=resolve(process.env.DAILY_RESOURCES_FILE || 'public/daily/resources.json');
  await mkdir(resolve(target,'..'),{recursive:true});
  const temp=target+`.${process.pid}.tmp`;

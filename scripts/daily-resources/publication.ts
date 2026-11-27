@@ -38,7 +38,7 @@ function schedule(r:ResourceRecord,now:Date):string[]{
  }
  return lines.filter(Boolean);
 }
-export function buildDailySnapshot(records:ResourceRecord[],now=new Date()):DailySnapshot{
+export function buildDailySnapshot(records:ResourceRecord[],now=new Date(),lastCrawledAt?:string):DailySnapshot{
  const rows:DailyResource[]=[];
  for(const r of records){
   if(!allowedSources.has(r.sourceId) || r.event?.status==='cancelled' || ['expired','unavailable'].includes(r.availability)
@@ -55,5 +55,5 @@ export function buildDailySnapshot(records:ResourceRecord[],now=new Date()):Dail
    confirmationRequired:r.warnings.length>0||r.availability==='needs_verification'||!r.eligibility,origin:manual?'source_review':'crawler',...(r.event?{event:r.event}:{})};
   if(isDailyVisible(row,now))rows.push(row);
  }
- return parseDailySnapshot({schemaVersion:1,generatedAt:now.toISOString(),records:rows});
+ return parseDailySnapshot({schemaVersion:1,generatedAt:now.toISOString(),lastCrawledAt,records:rows});
 }

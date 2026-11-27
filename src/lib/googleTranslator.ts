@@ -24,6 +24,18 @@ export async function translateForumContentWithGoogle(
     ...(input.excerpt !== undefined ? [input.excerpt] : []),
     ...input.body,
   ];
+  const translatedTexts = await translateGoogleTexts(sourceTexts, input.targetLanguage, config, fetcher);
+  let index = 0;
+  const title = input.title !== undefined ? translatedTexts[index++] : undefined;
+  const excerpt = input.excerpt !== undefined ? translatedTexts[index++] : undefined;
+  return {
+    ...(title !== undefined ? { title } : {}),
+    ...(excerpt !== undefined ? { excerpt } : {}),
+    body: translatedTexts.slice(index),
+  };
+}
+
+export async function translateGoogleTexts(sourceTexts: string[], targetLanguage: string, config: GoogleTranslatorConfig, fetcher: typeof fetch = fetch): Promise<string[]> {
   const translatedTexts: string[] = [];
   const signal = AbortSignal.timeout(30_000);
 
@@ -35,7 +47,7 @@ export async function translateForumContentWithGoogle(
       response = await fetcher(TRANSLATE_ENDPOINT, {
         method: "POST",
         headers: { "Content-Type": "application/json", "x-goog-api-key": config.key },
-        body: JSON.stringify({ q, target: input.targetLanguage, format: "text" }),
+        body: JSON.stringify({ q, target: targetLanguage, format: "text" }),
         signal,
       });
     } catch {
@@ -64,12 +76,5 @@ export async function translateForumContentWithGoogle(
     }
   }
 
-  let index = 0;
-  const title = input.title !== undefined ? translatedTexts[index++] : undefined;
-  const excerpt = input.excerpt !== undefined ? translatedTexts[index++] : undefined;
-  return {
-    ...(title !== undefined ? { title } : {}),
-    ...(excerpt !== undefined ? { excerpt } : {}),
-    body: translatedTexts.slice(index),
-  };
+  return translatedTexts;
 }
