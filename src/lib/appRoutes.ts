@@ -5,6 +5,7 @@ import { PUBLIC_AGENCY_ID, PUBLIC_GUIDE_ID } from "./publicSamples";
 
 export type AppRoute =
   | { page: "home" }
+  | { page: "daily" }
   | { page: "donate" }
   | { page: "recommended"; groupId?: GuideDirectoryGroupId }
   | { page: "blog"; articleId: string }
@@ -58,6 +59,7 @@ export function getAppRouteFromPath(pathname: string): AppRoute | null {
     return { page: "home" };
   }
   if (normalizedPath === "/donate") return { page: "donate" };
+  if (normalizedPath === "/daily") return { page: "daily" };
   if (normalizedPath === "/guides") {
     return { page: "recommended" };
   }
@@ -102,6 +104,7 @@ export function getAppRoutePath(route: AppRoute) {
   switch (route.page) {
     case "home":
       return "/";
+    case "daily": return "/daily";
     case "donate": return "/donate";
     case "recommended":
       return route.groupId ? `/guides/topics/${encodeURIComponent(route.groupId)}` : "/guides";
@@ -128,7 +131,7 @@ export function getAppRoutePath(route: AppRoute) {
 }
 
 export function isPublicAppRoute(route: AppRoute) {
-  return route.page === "donate" || route.page === "home"
+  return route.page === "donate" || route.page === "daily" || route.page === "home"
     || (route.page === "blog" && route.articleId === PUBLIC_GUIDE_ID)
     || (route.page === "agencies" && route.institutionId === PUBLIC_AGENCY_ID);
 }
@@ -145,6 +148,7 @@ export function getParentAppRoute(route: AppRoute): AppRoute {
       return { page: "recommended" };
     case "forumDetail":
       return { page: "forum" };
+    case "daily":
     case "donate":
     case "home":
     case "recommended":

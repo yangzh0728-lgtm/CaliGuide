@@ -66,6 +66,7 @@ const LegalPage = lazy(() => import('./pages/LegalPage'));
 const Profile = lazy(() => import('./pages/Profile'));
 const RecommendedGuides = lazy(() => import('./pages/RecommendedGuides'));
 const Donation = lazy(() => import('./pages/SupportComingSoon'));
+const Daily = lazy(() => import('./pages/Daily'));
 const Agencies = lazy(() => import('./pages/Agencies'));
 const AgencyDetail = lazy(() => import('./pages/AgencyDetail'));
 
@@ -194,6 +195,7 @@ export default function App() {
   }, [navigate]);
 
   const pageTitles: Record<Page, string> = {
+    daily: t('nav.daily'),
     donate: 'CaliGuide',
     home: t('app.title'),
     guide: t('app.title'),
@@ -512,6 +514,7 @@ export default function App() {
 
   const renderPage = () => {
     switch (currentPage) {
+      case 'daily': return <Daily />;
       case 'donate': return <Donation onHome={() => navigate({ page: 'home' })} />;
       case 'home': return <Home isAuthenticated={Boolean(currentUser)} onOpenBlog={openBlog} onOpenRecommended={openRecommended} onOpenInstitution={openInstitution} onOpenAgencies={() => navigate({ page: 'agencies' })} />;
       case 'guide': return <Home isAuthenticated={Boolean(currentUser)} onOpenBlog={openBlog} onOpenRecommended={openRecommended} onOpenInstitution={openInstitution} onOpenAgencies={() => navigate({ page: 'agencies' })} />;
@@ -610,6 +613,7 @@ export default function App() {
 
   const handlePageChange = (page: Page) => {
     switch (page) {
+      case 'daily': navigate({ page: 'daily' }); break;
       case 'forum':
         navigate({ page: 'forum' });
         break;

@@ -1,0 +1,589 @@
+[
+  {
+    "sourceId": "review-instacart-paypal",
+    "sourceRecordId": "instacart-paypal",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "Instacart × PayPal: $5 off $15+",
+    "sourceUrl": "https://www.instacart.com/help/section/639415266/2941391608",
+    "address": null,
+    "schedule": null,
+    "eligibility": "美国 Instacart 用户；账户中已保存 PayPal，并在结账页看到该活动。",
+    "conditions": "点击 PayPal 活动广告，将其设为默认付款方式；7 天内向同一商家下单满 $15 并用 PayPal 付款。一户一次，前 73,333 名或截止日先到为准。不含酒类、处方药、Uber Eats 餐饮，不可叠加其他优惠，税费另计。",
+    "validFrom": null,
+    "validTo": "2026-12-31",
+    "warnings": [
+      "account_and_location_eligibility_required"
+    ],
+    "evidence": "Official public terms reviewed; individual account eligibility and redemption not tested. Rechecked on 2026-11-22 UTC against the official public terms and, where referenced, supporting FAQ. Amount, eligibility, location and expiry constraints unchanged; no account access or redemption. Revisited the official public terms on 2026-11-27 UTC; rechecked US scope, amount, eligibility, exclusions and stated deadlines. Peacock and Costco supporting FAQs were also revisited. Terms remain consistent with this record; no account access or redemption.",
+    "checkedAt": "2026-11-27T04:03:59.516799+00:00",
+    "redemptionUrl": "https://www.instacart.com/",
+    "exactEndAt": "2026-12-31T23:59:00-08:00"
+  },
+  {
+    "sourceId": "review-instacart-mastercard",
+    "sourceRecordId": "instacart-mastercard",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "Mastercard × Instacart: $10 off the second qualifying order each month",
+    "sourceUrl": "https://www.instacart.com/help/section/xvx2hbl15/18739280214676",
+    "address": null,
+    "schedule": null,
+    "eligibility": "合资格美国 Mastercard 信用卡持卡人可为新或现有 Instacart+ 用户；借记卡用户须在 2025-09-01 时为新会员。两单期间均须有效会员；现有会员须直接在 Instacart 网站或 App 购买，第三方购买后关联不适用。Apple Card／数字钱包不适用。",
+    "conditions": "每月两笔订单均须向单一商家购买满 $10，并使用注册时相同卡种（信用卡或借记卡）；第一笔完成后，第二笔自动减 $10，须使用同一注册个人／商业资料。月券不结转，不含酒、礼卡、处方药、餐饮及税费小费。三个月试用另有资格：2025-09-01 以来未持有会员（特定例外见官方）；试用结束自动到期，除非选择付费续订，付费后自动续费。",
+    "validFrom": "2025-09-01",
+    "validTo": "2027-01-31",
+    "warnings": [
+      "account_and_location_eligibility_required"
+    ],
+    "evidence": "Official public terms reviewed; individual account eligibility and redemption not tested. Rechecked on 2026-11-22 UTC against the official public terms and, where referenced, supporting FAQ. Amount, eligibility, location and expiry constraints unchanged; no account access or redemption. Revisited the official public terms on 2026-11-27 UTC; rechecked US scope, amount, eligibility, exclusions and stated deadlines. Peacock and Costco supporting FAQs were also revisited. Terms remain consistent with this record; no account access or redemption.",
+    "checkedAt": "2026-11-27T04:03:59.516799+00:00",
+    "redemptionUrl": "https://www.instacart.com/p/mastercard-offer"
+  },
+  {
+    "sourceId": "review-doordash-catering",
+    "sourceRecordId": "doordash-catering",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "DoorDash Catering: 50% off $200+, up to $150",
+    "sourceUrl": "https://about.doordash.com/en-us/news/doordash-holiday-deals-decor-hosting",
+    "address": null,
+    "schedule": null,
+    "eligibility": "首次购买合资格 DoorDash 团餐；参与地区包括洛杉矶与旧金山湾区。",
+    "conditions": "代码 TRYDDCATER50；首笔团餐满 $200 打五折，最高减 $150，每人一次。仅参与餐厅与团餐商品，限量；不能含酒，门槛不含税费及小费。",
+    "validFrom": "2026-11-02",
+    "validTo": "2026-11-30",
+    "warnings": [
+      "account_and_location_eligibility_required"
+    ],
+    "evidence": "Revisited the current official public announcement/terms on 2026-11-26 UTC. Amounts, account targeting, paid membership/renewal requirements, exclusions, regions and stated deadlines remain unchanged. Personal eligibility, activation, purchase and redemption not tested.",
+    "checkedAt": "2026-11-26T04:01:22.896264+00:00",
+    "redemptionUrl": "https://www.doordash.com/catering"
+  },
+  {
+    "sourceId": "review-doordash-giftcards",
+    "sourceRecordId": "doordash-giftcards",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "DoorDash digital gift cards: 20% off with DashPass / 10% otherwise",
+    "sourceUrl": "https://about.doordash.com/en-us/news/doordash-holiday-deals-decor-hosting",
+    "address": null,
+    "schedule": null,
+    "eligibility": "DashPass 会员八折，其他用户九折；以活动当天页面显示的资格为准。",
+    "conditions": "仅 11 月 27 日，每客一次，最多减 $25。尚未开始；请通过 DoorDash 官方活动入口确认礼卡范围与付款条件。",
+    "validFrom": "2026-11-27",
+    "validTo": "2026-11-27",
+    "warnings": [
+      "account_and_location_eligibility_required"
+    ],
+    "evidence": "Revisited the current official public announcement/terms on 2026-11-26 UTC. Amounts, account targeting, paid membership/renewal requirements, exclusions, regions and stated deadlines remain unchanged. Personal eligibility, activation, purchase and redemption not tested.",
+    "checkedAt": "2026-11-26T04:01:22.896264+00:00",
+    "redemptionUrl": "https://www.doordash.com/"
+  },
+  {
+    "sourceId": "review-doordash-upgrade",
+    "sourceRecordId": "doordash-upgrade",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "DashPass annual upgrade: $10 off each of 3 orders",
+    "sourceUrl": "https://help.doordash.com/en-us/consumers/article/10-off-3-orders-with-dashpass-annual-plan-upgrade",
+    "address": null,
+    "schedule": null,
+    "eligibility": "仅收到活动的月付 DashPass 用户；联名会员计划可能不适用。",
+    "conditions": "升级年付后前三笔合资格订单各减 $10。需付 $96/年及适用税，按年自动续费直至取消；不是免费领取 $30。每单只能用一份，酒类不适用，其他税费小费仍需支付；最低订单金额依商家显示。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "account_and_location_eligibility_required"
+    ],
+    "evidence": "Revisited the current official public announcement/terms on 2026-11-26 UTC. Amounts, account targeting, paid membership/renewal requirements, exclusions, regions and stated deadlines remain unchanged. Personal eligibility, activation, purchase and redemption not tested.",
+    "checkedAt": "2026-11-26T04:01:22.896264+00:00",
+    "redemptionUrl": "https://www.doordash.com/dashpass"
+  },
+  {
+    "sourceId": "review-cashapp-doordash",
+    "sourceRecordId": "cashapp-doordash",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "Cash App Pay × DoorDash: 15% off $15+, up to $12",
+    "sourceUrl": "https://help.doordash.com/en-us/consumers/article/15-off-cashapppay-promo",
+    "address": null,
+    "schedule": null,
+    "eligibility": "仅账户被选中的用户；需要使用 Cash App Pay。",
+    "conditions": "账户活动期 7 天，一笔配送订单满 $15 减 15%，最多减 $12，每人一次。不能自取、不能含酒；Sephora、At Home、Party City、Pet Food Express、Chick-fil-A 排除。税费小费另计，除非官方明确允许不可叠加。个人活动起点未知，未列统一截止日，请查看账户条款。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "account_and_location_eligibility_required"
+    ],
+    "evidence": "Revisited the current official public announcement/terms on 2026-11-26 UTC. Amounts, account targeting, paid membership/renewal requirements, exclusions, regions and stated deadlines remain unchanged. Personal eligibility, activation, purchase and redemption not tested.",
+    "checkedAt": "2026-11-26T04:01:22.896264+00:00",
+    "redemptionUrl": "https://www.doordash.com/"
+  },
+  {
+    "sourceId": "review-target-birthday",
+    "sourceRecordId": "target-birthday",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "Target Circle：生日购物享 95 折",
+    "sourceUrl": "https://www.target.com/help/article/000071290",
+    "address": null,
+    "schedule": null,
+    "eligibility": "Target Circle 会员；需在生日之前或当天填写生日，且账户收到生日奖励。",
+    "conditions": "生日当天发放 5% 折扣，有效期 30 天。到 Target App 的 Wallet 或 Circle 网页查看奖励、商品排除和个人截止日；不是所有商品通用，不能据此保证叠加。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "account_and_location_eligibility_required"
+    ],
+    "evidence": "Official public eligibility and terms re-opened and compared on 2026-11-22 America/Los_Angeles; existing amounts, eligibility, limits and expiry basis confirmed unchanged. Account eligibility, tickets, pass availability and live inventory not tested.",
+    "checkedAt": "2026-11-23T04:00:13.089281+00:00",
+    "redemptionUrl": "https://www.target.com/help/article/000071290"
+  },
+  {
+    "sourceId": "review-nike-birthday",
+    "sourceRecordId": "nike-birthday",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "Nike 会员生日礼：指定商品 9 折",
+    "sourceUrl": "https://www.nike.com/help/a/birthday-promo-terms",
+    "address": null,
+    "schedule": null,
+    "eligibility": "必须在生日之前成为 Nike 会员，且账户已激活生日优惠；生日当天或之后注册通常需等下一年。",
+    "conditions": "美国 Nike.com、Nike App 及 Nike 零售店指定商品一次性 10% 折扣，最低购买 $100，仅订单前 $500 适用。线上登录后用于首笔合资格订单；门店出示 App 生日优惠。通常约 60 天有效，精确到期时间以个人生日邮件为准。仅可与免运费代码同用；不适用 Swoosh.com、员工店、Nike By You、礼卡、部分新品／SNKRS 和 Apple 商品，不可转让、兑现或用于已完成订单。税费及运费另计，可能核验身份与会员资格。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "account_and_location_eligibility_required"
+    ],
+    "evidence": "Official public eligibility and terms re-opened and compared on 2026-11-22 America/Los_Angeles; existing amounts, eligibility, limits and expiry basis confirmed unchanged. Account eligibility, tickets, pass availability and live inventory not tested.",
+    "checkedAt": "2026-11-23T04:00:13.089281+00:00",
+    "redemptionUrl": "https://www.nike.com/help/a/birthday-promo-terms"
+  },
+  {
+    "sourceId": "review-amtrak-student",
+    "sourceRecordId": "amtrak-student",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "Amtrak 加州线路：学生票 85 折",
+    "sourceUrl": "https://www.amtrak.com/california-everyday-discounts",
+    "address": null,
+    "schedule": null,
+    "eligibility": "13–25 岁学生，持有效学生证；仅适用指定加州线路及合资格票价。",
+    "conditions": "在官网折扣入口选择并核对学生优惠和订票要求；折扣基于正常成人票。适用 Pacific Surfliner、Capitol Corridor、Gold Runner 等指定线路；不适用 California Zephyr、Coast Starlight 等长途线路。不能理解为任意洛杉矶至湾区车票都打折。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "account_and_location_eligibility_required"
+    ],
+    "evidence": "Official public eligibility and terms re-opened and compared on 2026-11-22 America/Los_Angeles; existing amounts, eligibility, limits and expiry basis confirmed unchanged. Account eligibility, tickets, pass availability and live inventory not tested.",
+    "checkedAt": "2026-11-23T04:00:13.089281+00:00",
+    "redemptionUrl": "https://www.amtrak.com/california-everyday-discounts"
+  },
+  {
+    "sourceId": "review-amtrak-senior",
+    "sourceRecordId": "amtrak-senior",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "Amtrak 加州线路：62 岁以上旅客 85 折",
+    "sourceUrl": "https://www.amtrak.com/california-everyday-discounts",
+    "address": null,
+    "schedule": null,
+    "eligibility": "62 岁及以上旅客；仅适用指定加州线路及合资格票价，需符合购票与身份核验要求。",
+    "conditions": "折扣基于正常成人票。选择官方长者优惠入口，核对具体班次、车厢、票价及所需证明；不适用 California Zephyr、Coast Starlight、Southwest Chief、Sunset Limited 和 Texas Eagle 等长途线路。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "account_and_location_eligibility_required"
+    ],
+    "evidence": "Official public eligibility and terms re-opened and compared on 2026-11-22 America/Los_Angeles; existing amounts, eligibility, limits and expiry basis confirmed unchanged. Account eligibility, tickets, pass availability and live inventory not tested.",
+    "checkedAt": "2026-11-23T04:00:13.089281+00:00",
+    "redemptionUrl": "https://www.amtrak.com/california-everyday-discounts"
+  },
+  {
+    "sourceId": "review-amc-weekdays",
+    "sourceRecordId": "amc-weekdays",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "AMC Stubs：周二、周三电影基础票价 5 折",
+    "sourceUrl": "https://investor.amctheatres.com/news-events/press-releases/detail/391/amc-theatres-expands-half-price-deals-for-amc-stubs-members-beginning-july-8-discount-tuesdays-becomes-50-off-tickets-tuesdays-joining-50-off-wednesdays-small-popcorn-drink-combo-is-also-50-off",
+    "address": null,
+    "schedule": {
+      "days": "每周二、周三；排除场次以影院为准"
+    },
+    "eligibility": "AMC Stubs 会员，包括免费 Insider 等级；仅参与影院、合资格电影与场次。",
+    "conditions": "周二和周三按该影院常规成人晚间基础票价减 50%；高级格式附加费及网上订票手续费仍收取，部分电影和节假日排除。订票前核对实际场次与最终价格。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "account_and_location_eligibility_required"
+    ],
+    "evidence": "Official public source reviewed; individual account, ticket and redemption eligibility not tested.",
+    "checkedAt": "2026-11-13T07:01:44.377511+00:00",
+    "redemptionUrl": "https://investor.amctheatres.com/news-events/press-releases/detail/391/amc-theatres-expands-half-price-deals-for-amc-stubs-members-beginning-july-8-discount-tuesdays-becomes-50-off-tickets-tuesdays-joining-50-off-wednesdays-small-popcorn-drink-combo-is-also-50-off"
+  },
+  {
+    "sourceId": "review-metrolink-kids",
+    "sourceRecordId": "metrolink-kids",
+    "category": "coupons",
+    "regions": [
+      "los-angeles"
+    ],
+    "title": "Metrolink 周末：每位付费成人可带最多 3 名儿童免费乘车",
+    "sourceUrl": "https://metrolinktrains.com/ticketsOverview/discounts/current-promotions/kids-ride-free",
+    "address": null,
+    "schedule": {
+      "days": "周六、周日"
+    },
+    "eligibility": "最多 3 名 17 岁及以下儿童须与持有效付费车票的成人同行；仅 Metrolink 周末服务。",
+    "conditions": "成人仍需购票；第四名及以上儿童的票价请查官网。出发前确认周末班次、线路及成人当前票价；不把该活动当作全家免费或其他铁路通用优惠。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "account_and_location_eligibility_required"
+    ],
+    "evidence": "Official public eligibility and terms re-opened and compared on 2026-11-22 America/Los_Angeles; existing amounts, eligibility, limits and expiry basis confirmed unchanged. Account eligibility, tickets, pass availability and live inventory not tested.",
+    "checkedAt": "2026-11-23T04:00:13.089281+00:00",
+    "redemptionUrl": "https://metrolinktrains.com/ticketsOverview/discounts/current-promotions/kids-ride-free"
+  },
+  {
+    "regions": [
+      "san-diego"
+    ],
+    "address": null,
+    "schedule": null,
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "confirm_availability_before_visit"
+    ],
+    "checkedAt": "2026-11-23T04:00:13.089281+00:00",
+    "sourceId": "review-sd-food-bank",
+    "sourceRecordId": "food-locator",
+    "category": "food",
+    "title": "San Diego Food Bank：食物领取点查询",
+    "sourceUrl": "https://www.sandiegofoodbank.org/get-food/",
+    "eligibility": "需要食物援助的居民；各领取点和项目的资格要求不同。60 岁及以上可筛选长者项目，具体收入条件请查看官方说明。",
+    "conditions": "在官方地图输入邮编，按日期与距离筛选；出发前确认领取点的资格、食品种类、关闭通知和登记要求。部分站点支持 Food Bank ID Card，并非所有地点都要求或提供该卡。查询协助：1-866-350-3663（周一至周五 8:00–17:00；这是咨询时间，不是统一领取时间）。",
+    "evidence": "Official public eligibility and terms re-opened and compared on 2026-11-22 America/Los_Angeles; existing amounts, eligibility, limits and expiry basis confirmed unchanged. Account eligibility, tickets, pass availability and live inventory not tested."
+  },
+  {
+    "regions": [
+      "san-diego"
+    ],
+    "address": null,
+    "schedule": null,
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "confirm_availability_before_visit"
+    ],
+    "checkedAt": "2026-11-23T04:00:13.089281+00:00",
+    "sourceId": "review-sd-discover-go",
+    "sourceRecordId": "library-passes",
+    "category": "culture",
+    "title": "San Diego Public Library：Discover & Go 文化场馆通行证",
+    "sourceUrl": "https://www.sandiego.gov/discoversd",
+    "redemptionUrl": "https://sandiego.discoverandgo.net/",
+    "eligibility": "16 岁及以上圣地亚哥居民，持状态正常的永久 San Diego Public Library 借书证；Student EXCEL 卡不适用。",
+    "conditions": "用借书证登录预约；最多同时保留两笔预约，可提前最多三个月选择。名额先到先得，人数及免费／优惠范围以各场馆通行证为准。入场需有效带照片证件，姓名和日期须与通行证一致；打印或下载后不能取消预约。",
+    "evidence": "Official public eligibility and terms re-opened and compared on 2026-11-22 America/Los_Angeles; existing amounts, eligibility, limits and expiry basis confirmed unchanged. Account eligibility, tickets, pass availability and live inventory not tested."
+  },
+  {
+    "regions": [
+      "san-diego"
+    ],
+    "address": null,
+    "schedule": null,
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "confirm_availability_before_visit"
+    ],
+    "checkedAt": "2026-11-23T04:00:13.089281+00:00",
+    "sourceId": "review-sd-miramar",
+    "sourceRecordId": "self-load-compost-mulch",
+    "category": "garden",
+    "title": "Miramar Greenery：居民自装免费堆肥／覆盖物",
+    "sourceUrl": "https://www.sandiego.gov/environmental-services/miramar/greenery/cmw",
+    "eligibility": "圣地亚哥市居民，需提供市内居住证明；县内其他城市居民不自动符合免费资格。",
+    "conditions": "居民可自装最多 2 立方码的堆肥或 4 英寸覆盖物。请自备铲子、容器及篷布，运输时必须覆盖物料。工作人员代装和 wood chips 木片另收费；其他规格产品不属于这一免费项目。出发前核对供应、入口与开放时间。",
+    "evidence": "Official public eligibility and terms re-opened and compared on 2026-11-22 America/Los_Angeles; existing amounts, eligibility, limits and expiry basis confirmed unchanged. Account eligibility, tickets, pass availability and live inventory not tested."
+  },
+  {
+    "sourceId": "review-verizon-netflix-max",
+    "sourceRecordId": "verizon-netflix-max-ad-supported",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "符合条件的 Verizon 用户：Netflix＋HBO Max 广告版 $13/月",
+    "sourceUrl": "https://www.verizon.com/support/netflix-and-max-perk-legal/",
+    "redemptionUrl": "https://www.verizon.com/support/netflix-max-perk-faqs/",
+    "address": null,
+    "schedule": {
+      "days": "按月付费权益；来源未注明固定结束日期，可随时终止活动"
+    },
+    "eligibility": "美国 50 州或华盛顿特区合法居民，年满 18 岁；需已激活的合资格 Verizon Simplicity、Unlimited Welcome／Plus／Ultimate 手机套餐，或条款列明的 5G Home、LTE Home、Home Internet Lite、Fios 网络套餐；Fios Classic Standalone 不适用。每条合资格线路／账户限一份，实际可添加权益以套餐为准。",
+    "conditions": "每月另付 $13，基础手机／网络套餐费另计；加入即开始计费，Netflix Standard with ads 和 HBO Max Basic with Ads 需分别激活。不是免费试用，也不是所有 Verizon 用户均符合。\n官方 FAQ 按当前两项单买价格合计 $19.98/月比较，节省 $6.98/月；价格可能调整。\n旧 Netflix 在完成关联前可能继续单独收费；取消该权益后，关联的旧 Netflix 账户会恢复向原支付方式收费。现有 HBO Max 需按来源说明替换；第三方代收的旧订阅不会自动取消，须自行管理。\n可通过 My Verizon 取消该权益；未代用户操作账户或确认个人资格。\n权益按月自动续费；购买后 90 天内至少激活其中一项，否则权益自动取消。当期取消不退还或按比例退还当月 $13。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "account_and_plan_eligibility_required",
+      "recurring_paid_subscription"
+    ],
+    "evidence": "Official Verizon legal terms and FAQ revisited 2026-11-23: $13 monthly fee, US age 18+ and eligible plans, separate activation, 90-day activation limit, existing billing and cancellation conditions rechecked; personal eligibility not tested.",
+    "checkedAt": "2026-11-24T04:03:33.568050+00:00"
+  },
+  {
+    "sourceId": "review-bofa-museums",
+    "sourceRecordId": "bofa-museums-on-us",
+    "category": "culture",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "Museums on Us：合资格持卡人指定周末常规门票免费",
+    "sourceUrl": "https://about.bankofamerica.com/en/making-an-impact/arts-and-culture",
+    "redemptionUrl": "https://about.bankofamerica.com/en/making-an-impact/museums-on-us-partners",
+    "address": null,
+    "schedule": {
+      "days": "每月第一个完整周末；部分场馆仅周六或仅周日。开放时间及预约须向场馆确认。"
+    },
+    "eligibility": "需出示本人有效的 Bank of America、Merrill 或 Bank of America Private Bank 信用卡／借记卡，以及政府签发的有效带照片证件；每位合资格持卡人限本人一份常规入场权益，不包含同行家人或朋友。",
+    "conditions": "仅限官方名单中的参与场馆；不可转让、不可与其他优惠叠加，且不保证入场。特别展览、独立售票展览、增值体验及募款活动不包含，相关费用另付。\n官方当前名单包括洛杉矶 Autry Museum、LACMA、Skirball；湾区包括 Computer History Museum、Oakland Museum of California、de Young、Legion of Honor。San José Museum of Art 仅周日参与。名单与入场程序可能变动，出发前查看官方地图中的场馆说明。\n来源未注明项目固定结束日期；未操作账户、申请银行卡、预订门票或确认个人资格。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "cardholder_only",
+      "museum_and_date_restrictions",
+      "admission_not_guaranteed"
+    ],
+    "evidence": "Official Bank of America eligibility terms and museum list revisited 2026-11-23: active card and photo ID, one general admission for cardholder only, first full weekend, LA/Bay venues, San Jose Sunday-only and exhibition exclusions rechecked. No booking.",
+    "checkedAt": "2026-11-24T04:03:33.568050+00:00"
+  },
+  {
+    "sourceId": "review-walmart-expedia",
+    "sourceRecordId": "walmart-expedia-travel",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "Walmart+ × Expedia：旅行预订返 2%–10% Walmart Cash",
+    "sourceUrl": "https://www.walmart.com/help/article/walmart-terms-of-use/de696dfa1dd4423bb1005668dd19b845",
+    "redemptionUrl": "https://www.walmartplustravel.com/",
+    "address": null,
+    "schedule": null,
+    "eligibility": "预订时须持有效、状态正常的美国 Walmart+ 会员，并登录关联账户；须有美国账单地址。试用期权益以账户显示为准，会员费用另计且通常自动续费。",
+    "conditions": "仅通过 Walmart+ Travel（Expedia 提供）预订：机票按合资格金额返 2%，酒店、租车和活动返 10% Walmart Cash，税费不计。需先付款并完成旅行；多数预订约完成后 30 天可用，后付费租车约 90 天。取消或修改订单会调整奖励。不可用于未来旅行预订，也不赚其他旅行忠诚计划积分；可按 Walmart Cash 条款用于后续 Walmart 消费。比例可能调整，无统一活动截止；以预订时官方显示为准。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "account_and_location_eligibility_required"
+    ],
+    "evidence": "Revisited official Walmart+ terms section 2.6, Walmart+ Travel FAQ and Walmart Cash terms; US billing-address eligibility and earning rules verified. Individual account eligibility and booking not tested. Supporting FAQ: https://www.walmart.com/help/article/walmart-travel/0f75ff42ece74f9ca0bcae0c1e73e86d Rechecked on 2026-11-22 UTC against the official public terms and, where referenced, supporting FAQ. Amount, eligibility, location and expiry constraints unchanged; no account access or redemption.",
+    "checkedAt": "2026-11-22T03:58:58.156322+00:00"
+  },
+  {
+    "sourceId": "review-instacart-peacock",
+    "sourceRecordId": "instacart-peacock",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "Instacart+ × Peacock：合资格会员可激活 Premium 广告版",
+    "sourceUrl": "https://www.instacart.com/help/section/360007996832/21115822390804",
+    "redemptionUrl": "https://www.instacart.com/peacock",
+    "address": null,
+    "schedule": null,
+    "eligibility": "仅美国、当前会员计划包含 Peacock 权益的 Instacart+ 用户；家庭共享附加用户不适用，须由账户持有人激活。商业账户会员须在该商业账户激活。现有 Peacock 付费订阅者须待原订阅取消并结束计费周期后才能使用。",
+    "conditions": "须经 Instacart 官网或 App 进入激活并关联 Peacock 账户；每份合资格会籍限一次。包含 Peacock Premium 广告版，不含 Premium Plus；维持合资格 Instacart+ 且活动仍提供时才有效，未列统一截止日。Instacart+ 基础会费另计，按原会员条款自动续费；不等于免费加入 Instacart+。合资格试用用户可能有每日激活名额限制，须留有效付款方式；具体账户权益以官方显示为准。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "account_and_location_eligibility_required"
+    ],
+    "evidence": "Official Peacock benefit terms and current Instacart partnership FAQ actually revisited; US eligibility, account-owner and existing-subscriber restrictions preserved. No login, subscription cancellation or activation performed. FAQ: https://www.instacart.com/help/section/107169420/340164528 Rechecked on 2026-11-22 UTC against the official public terms and, where referenced, supporting FAQ. Amount, eligibility, location and expiry constraints unchanged; no account access or redemption. Revisited the official public terms on 2026-11-27 UTC; rechecked US scope, amount, eligibility, exclusions and stated deadlines. Peacock and Costco supporting FAQs were also revisited. Terms remain consistent with this record; no account access or redemption.",
+    "checkedAt": "2026-11-27T04:03:59.516799+00:00"
+  },
+  {
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "address": null,
+    "schedule": null,
+    "validFrom": null,
+    "validTo": null,
+    "checkedAt": "2026-11-24T04:03:33.568050+00:00",
+    "sourceId": "review-rei-alltrails",
+    "sourceRecordId": "rei-plus-peak-member-pricing",
+    "title": "REI × AllTrails：Plus $24.99／年，Peak $49.99／年",
+    "sourceUrl": "https://support.alltrails.com/hc/en-us/articles/53448489243668-The-AllTrails-partnership-with-REI",
+    "redemptionUrl": "https://www.alltrails.com/rei",
+    "eligibility": "仅美国境内、经验证的个人 REI Co-op 会员；须关联 REI 与 AllTrails 会员。洛杉矶和湾区的合资格会员适用，不代表账户已验证。",
+    "conditions": "须通过 REI 专用结账入口或 App 的 REI Membership 设置领取，可用于新购或即将到来的续订。Plus 年费 $24.99；Peak 年费 $49.99，均为付费订阅。\n每次年度续订前须重新选择会员优惠；不重新领取时，官方条款列明 Plus $35.99／年、Peak $79.99／年。REI 基础会员费用另计，优惠不是自动永久续用。\n来源未注明统一截止日期；保留官方完整条款与账户资格核验要求。",
+    "warnings": [
+      "account_and_plan_eligibility_required",
+      "recurring_paid_subscription"
+    ],
+    "evidence": "Official AllTrails REI partnership FAQ and full terms revisited 2026-11-23: US verified individual members, $24.99 Plus/$49.99 Peak, dedicated checkout, annual opt-in and $35.99/$79.99 fallback renewal rates rechecked. No account accessed."
+  },
+  {
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "address": null,
+    "schedule": null,
+    "validFrom": "2026-11-13",
+    "validTo": "2026-11-23",
+    "checkedAt": "2026-11-24T04:03:33.568050+00:00",
+    "sourceId": "review-rei-holiday",
+    "sourceRecordId": "holiday2026",
+    "title": "REI 会员：一件正价商品＋一件 Outlet 商品各享八折",
+    "sourceUrl": "https://www.rei.com/coupon",
+    "redemptionUrl": "https://www.rei.com/coupon",
+    "exactEndAt": "2026-11-23T23:59:00-08:00",
+    "eligibility": "结账时须为 REI Co-op 会员；正价商品适用 REI.com、美国 REI 门店或电话渠道，Outlet 商品仅限 REI.com/outlet。",
+    "conditions": "优惠码 HOLIDAY2026；每位顾客限一次，对购物车中最高价的合资格正价商品及最高价的 Outlet 商品各减 20%。\n不适用 Sale／Clearance、二手 Re/Supply、礼卡、会员费、活动课程、旅行、维修租赁、运费及既往购买。自行车、滑雪板／靴／固定器、水上艇板、GPS 装备、运动相机、健身追踪器、定位信标、雪崩收发器／气囊及部分品牌排除；下单前核对具体商品资格。\n不可叠加其他优惠；折后商品不产生 Co-op Member Reward，限可供货或可接受预订的商品。有效期为 2026-11-13 00:01 至 11-23 23:59（太平洋时间）；不表示库存或个人资格已确认。",
+    "warnings": [
+      "membership_required",
+      "product_exclusions_apply",
+      "confirm_stock"
+    ],
+    "evidence": "Official REI coupon full terms revisited 2026-11-23: HOLIDAY2026, separate eligible full-price and Outlet item 20% discounts, channels, membership, stock and product exclusions rechecked. Exact 2026-11-23 23:59 Pacific deadline unchanged."
+  },
+  {
+    "sourceId": "review-walmart-streaming",
+    "sourceRecordId": "streaming-choice",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "Walmart+：Peacock 或 Paramount+ 广告版二选一",
+    "sourceUrl": "https://www.walmart.com/help/article/walmart-terms-of-use/de696dfa1dd4423bb1005668dd19b845",
+    "redemptionUrl": "https://www.walmart.com/help/article/walmart-benefits-streaming-services/35624ec8e133496ab647a398a90cf779",
+    "address": null,
+    "schedule": null,
+    "validFrom": null,
+    "validTo": null,
+    "eligibility": "有效且状态正常的 Walmart+ 会员，须满足服务商条件并自行激活关联；美国账单地址用户的本土权益，洛杉矶和湾区适用。试用资格及可用权益以账户为准。",
+    "conditions": "基础 Walmart+ 会费及自动续费另计；含广告的 Peacock Premium 或 Paramount+ Essential 可选一项，无额外流媒体费用，不是两项同时赠送。\n每 90 天可更换一次服务，需保持合资格会员并分别注册。已有付费流媒体订阅须按官方流程先取消并等原计费周期结束再激活；不替用户操作或取消订阅。\n无广告升级另收费，仅合资格付费会员可选；升级费和续费以当前条款为准。服务、价格与资格可变更，来源未注明统一截止日期。",
+    "warnings": [
+      "membership_required",
+      "account_activation_required",
+      "base_membership_fee_applies"
+    ],
+    "evidence": "Official Walmart+ terms sections 1 and 2.4 and Streaming Benefits FAQ revisited 2026-11-23: US billing/active membership, one ad-supported service at a time, 90-day switching, prior subscription expiry and paid-upgrade eligibility rechecked. No account accessed.",
+    "checkedAt": "2026-11-24T04:03:33.568050+00:00"
+  },
+  {
+    "sourceId": "review-costco-instacart",
+    "sourceRecordId": "costco-executive-instacart-monthly",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "Costco Executive × Instacart：每月一笔满 $150 减 $10",
+    "sourceUrl": "https://www.instacart.com/help/section/639415266/1764931202",
+    "redemptionUrl": "https://sameday.costco.com/",
+    "address": null,
+    "schedule": null,
+    "eligibility": "仅有效美国 Costco Executive 会员，须关联有效会员号与 Instacart／Costco Same-Day 账户。会员费另计；配送依具体地址及 ZIP 覆盖，不能保证所有洛杉矶／湾区地址适用。",
+    "conditions": "每个有效会员号每月合计一份 $10 抵扣，同号关联账户及 Instacart／Same-Day 两个平台共享，不能各领一份。仅用于一笔 Costco 合资格商品满 $150 的订单，不可合并多笔凑门槛；税费、配送费、小费、酒类、处方药与礼卡不计入门槛或抵扣。\n仅限 Costco 在 Instacart 的店铺或 SameDay.Costco.com，不适用于普通 Costco.com 订单。月度额度到当月月底失效，不结转；会员关闭可撤回未用额度。项目没有公布统一结束日，仍可能调整或提前结束；请在下单时核对实际到账与配送条件。",
+    "validFrom": "2025-06-30",
+    "validTo": null,
+    "warnings": [
+      "account_and_location_eligibility_required"
+    ],
+    "evidence": "Actually reviewed Instacart US Executive Member terms and Costco official FAQ on 2026-11-22 UTC. One monthly credit shared per membership, exclusions, US scope and ZIP-dependent availability verified. Supporting source: https://customerservice.costco.com/app/answers/answer_view/a_id/1016591 . No login, account linkage, purchase or redemption performed. Revisited the official public terms on 2026-11-27 UTC; rechecked US scope, amount, eligibility, exclusions and stated deadlines. Peacock and Costco supporting FAQs were also revisited. Terms remain consistent with this record; no account access or redemption.",
+    "checkedAt": "2026-11-27T04:03:59.516799+00:00"
+  },
+  {
+    "sourceId": "review-chase-lyft-credit",
+    "sourceRecordId": "chase-reserve-lyft-monthly-credit",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "Chase Reserve × Lyft: up to $10 ride credit each month",
+    "sourceUrl": "https://www.lyft.com/chase?chasewebview=false",
+    "address": null,
+    "schedule": null,
+    "eligibility": "仅 Chase Sapphire Reserve、J.P. Morgan Reserve 或 Sapphire Reserve for Business 合资格卡账户；账户须开放且无违约。须在 Lyft App 直接添加并使用该卡付款；首次绑定的主卡／授权用户／雇员获得该账户额度，不是每位持卡人各一份。",
+    "conditions": "每卡账户每自然月一份最高 $10 乘车抵扣，连续 12 个月最多 $120；当月未用额度月底作废，不结转。权益至 2027-09-30。\n仅 Lyft App 预订、用合资格卡直接支付的 Standard、Extra Comfort、XL、Black、Black SUV 行程；美国地区适用，包括洛杉矶和湾区，仍以账户及当地可用车种为准。会员购买、税费、小费、礼卡等不适用。\nPayPal、Apple Pay、Google Wallet 等数字钱包付款不适用；不能与 Lyft 平台其他额度或折扣合并。普通合资格行程自动应用且可移除；Lyft Business Profile 需要主动选择。额度无现金价值，不可转让。\n此为持卡人消费抵扣，不是免费领取现金；不代表个人账户已获资格。官方核对：https://www.chase.com/personal/credit-cards/offerdetails/chasesapphire",
+    "validFrom": null,
+    "validTo": "2027-09-30",
+    "warnings": [
+      "account_and_location_eligibility_required"
+    ],
+    "evidence": "Lyft full program terms and Chase official benefit terms actually reviewed on 2026-11-26 UTC and agree on eligible cards, $10/calendar month, eligible ride modes, payment exclusions, monthly expiry, territory and 2027-09-30 end date. No account linking, activation, ride or redemption performed.",
+    "checkedAt": "2026-11-26T04:02:16.373955+00:00",
+    "redemptionUrl": "https://www.lyft.com/chase?chasewebview=false"
+  },
+  {
+    "sourceId": "review-costco-shutterfly",
+    "sourceRecordId": "costco-shutterfly-us-member-discount",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "Costco × Shutterfly：正价商品减 51%，折后满 $30 美国境内经济配送免费",
+    "sourceUrl": "https://accounts.shutterfly.com/welcomeCostco",
+    "redemptionUrl": "https://accounts.shutterfly.com/welcomeCostco",
+    "address": null,
+    "schedule": null,
+    "eligibility": "须为结账时有效的美国 Costco 会员，并将会员号关联至美国 Shutterfly 账户；每个会员号最多关联 3 个账户。资格与订单折扣以实际账户及结账显示为准。",
+    "conditions": "仅 Shutterfly 美国网站或 App 的合资格正价商品减 51%（支付原价的 49%），关联后自动应用，无需优惠码。\n免费经济配送门槛按其他折扣后、税前订单金额满 $30 计算，仅美国境内地址（含洛杉矶／湾区）。不含其他配送方式或代寄卡片服务；多个收件人仅对运费最高的一份配送应用优惠。税、其他运费及处理费可能另计。\n51% 折扣不适用于促销价、App 内 4×4／4×6 照片、年度或预付方案、视频方案、礼卡、设计审核服务、到店自取和既往订单；不能叠加其他代码式百分比／金额优惠。\n禁止转售，不能兑现金；主办方可更改优惠或因错误、滥用取消订单。官方未列截止日期，不视为永久权益。未关联账户、上传照片或下单。\n官方交叉核对：https://www.costco.com/f/-/photo ；https://support.shutterfly.com/s/article/costco-partnership-benefits",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "account_and_order_eligibility_required"
+    ],
+    "evidence": "Actually reviewed Shutterfly public welcome page full promotion terms, Shutterfly US FAQ and current Costco Photo partner page on 2026-11-26 UTC. Discount, current US membership, $30 after-discount shipping threshold, exclusions and US territory verified; historical $49 shipping threshold is not used. No personal eligibility, account or checkout action tested.",
+    "checkedAt": "2026-11-26T16:05:24.587201+00:00"
+  }
+]

@@ -1,4 +1,5 @@
 import express from "express";
+import { createDailyResourcesHandler } from "./src/lib/dailyResourcesServer";
 import path from "path";
 import { mountProductionFrontend } from "./src/lib/productionFrontend";
 import { createHash } from "node:crypto";
@@ -71,7 +72,7 @@ const pendingMemoryByUserId = new Map<string, Array<{ content: string; createdAt
 
 async function startServer() {
   const app = express();
-  const PORT = 3000;
+  const PORT = Number(process.env.PORT ?? 3000);
   const securityHeaders = buildSecurityHeaders({
     production: process.env.NODE_ENV === "production",
   });
@@ -1205,6 +1206,8 @@ async function startServer() {
   app.get("/robots.txt", (_req, res) => {
     res.type("text/plain").send(buildRobotsText(publicSiteOrigin));
   });
+
+  app.get("/api/daily-resources", createDailyResourcesHandler(path.resolve(process.env.DAILY_RESOURCES_FILE || "public/daily/resources.json")));
 
   // Vite middleware for development
   if (process.env.NODE_ENV !== "production") {

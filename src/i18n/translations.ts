@@ -2253,3 +2253,5 @@ export function isLanguageCode(value: string | null): value is LanguageCode {
 export function translate(language: LanguageCode, key: TranslationKey) {
   return translations[language][key] ?? translations.en[key];
 }
+
+for (const [language, label] of Object.entries({en: 'Daily', 'zh-CN': '日常', 'zh-TW': '日常', yue: '日常', es: 'Diario'})) translations[language as LanguageCode]['nav.daily'] = label;

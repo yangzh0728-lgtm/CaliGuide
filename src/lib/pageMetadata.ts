@@ -62,6 +62,8 @@ export function getPageMetadata(route: AppRoute): PageMetadata {
     };
   }
 
+  if (route.page === "daily") return { title: "Daily Resources & Offers | CaliGuide", description: "Food pickup, free resources and offers in Los Angeles, the Bay Area and San Diego, with eligibility, deadlines and original sources.", canonicalPath: "/daily", type: "website", noIndex: false };
+
   if (route.page === "donate") return { title: "Support CaliGuide | Coming soon", description: "Support for CaliGuide is coming soon.", canonicalPath: "/donate", type: "website", noIndex: true };
 
   if (route.page === "home") {
@@ -110,7 +112,7 @@ export function getPublicSitemapPaths() {
     getAppRoutePath({ page: "agencies", institutionId: institution.id }),
   );
 
-  return Array.from(new Set(["/", ...guidePaths, ...institutionPaths, ...legalPaths])).filter((path) => {
+  return Array.from(new Set(["/", "/daily", ...guidePaths, ...institutionPaths, ...legalPaths])).filter((path) => {
     const route = getAppRouteFromPath(path);
     return !route || isPublicAppRoute(route);
   });

@@ -1,6 +1,7 @@
 import { 
   Home as HomeIcon, 
   BookOpen,
+  Gift,
   MessageSquare, 
   Bot, 
   UserCircle 
@@ -19,6 +20,7 @@ export default function Navigation({ currentPage, onPageChange }: NavigationProp
   const tabs = [
     { id: 'home', label: t('nav.home'), icon: HomeIcon },
     { id: 'recommended', label: t('nav.guides'), icon: BookOpen },
+    { id: 'daily', label: t('nav.daily'), icon: Gift },
     { id: 'forum', label: t('nav.forum'), icon: MessageSquare },
     { id: 'chatbot', label: t('nav.chatbot'), icon: Bot },
     { id: 'profile', label: t('nav.profile'), icon: UserCircle },

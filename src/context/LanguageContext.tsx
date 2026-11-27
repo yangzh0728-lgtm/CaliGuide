@@ -1,3 +1,4 @@
+import { getInitialLanguage } from "../lib/initialLanguage";
 import { createContext, ReactNode, useContext, useEffect, useMemo, useState } from "react";
 import {
   LANGUAGES,
@@ -26,21 +27,19 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       return "en";
     }
 
-    const storedLanguage = readPreferenceStorage(
-      window.localStorage,
-      LANGUAGE_STORAGE_KEY,
-      isPreferencesAllowed,
-    );
-    return isLanguageCode(storedLanguage) ? storedLanguage : "en";
+    let storedLanguage: string | null = null;
+    try { storedLanguage = readPreferenceStorage(window.localStorage, LANGUAGE_STORAGE_KEY, isPreferencesAllowed); } catch { /* Language still works when browser storage is unavailable. */ }
+    return getInitialLanguage(storedLanguage, navigator.languages ?? [navigator.language], new URLSearchParams(window.location.search).get("lang"));
   });
 
   useEffect(() => {
-    writePreferenceStorage(
+    document.documentElement.lang = language;
+    try { writePreferenceStorage(
       window.localStorage,
       LANGUAGE_STORAGE_KEY,
       language,
       isPreferencesAllowed,
-    );
+    ); } catch { /* Keep the current choice in memory if storage is blocked. */ }
   }, [isPreferencesAllowed, language]);
 
   const value = useMemo<LanguageContextValue>(

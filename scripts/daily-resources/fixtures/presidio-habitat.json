@@ -1,0 +1,83 @@
+{
+  "url": "/explore/events/presidio-habitat-stewards-3rd-wednesday/2026-11-18/",
+  "tribe_events": {
+    "hero_image": {
+      "url": "https://wp.presidio.gov/wp-content/uploads/2023/07/PRSF_160118_MDu__0570_2x1-1.jpg",
+      "alt": "Man planting on a hill.",
+      "caption": "",
+      "title": "PRSF_160118_MDu__0570_2x1 (1)",
+      "description": "",
+      "name": "prsf_160118_mdu__0570_2x1-1"
+    },
+    "heading": "Presidio Habitat Stewards (Every 3rd Wednesday)",
+    "subheading": "Habitat Stewards​ help revitalize damaged ecosystems and preserve natural areas of the Presidio.",
+    "event_location": "<p>Presidio of San Francisco. Location confirmed in email.</p>\n",
+    "event_age_guidance": "<p>All ages welcome.</p>\n",
+    "event_price": "<p>Free</p>\n",
+    "recurring_event": true,
+    "add_to_calendar_link_title": "Add to calendar",
+    "frequency": "Every 3rd Wednesday of a month, 9 a.m. to 12 p.m. ",
+    "register_cta_title": "Register Now",
+    "register_url": "https://www.parksconservancy.org/events/register?fid=46&eid=30986",
+    "calender_download_link": "https://wp.presidio.gov/explore/events/presidio-habitat-stewards-3rd-wednesday/2026-11-18/?ical=1&event_ids=10015332",
+    "event_start_date": 1794992400,
+    "event_start_time": "09:00 am",
+    "event_end_time": "12:00 pm",
+    "hours": 3
+  },
+  "schema": {
+    "event": {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "location": "<p>Presidio of San Francisco. Location confirmed in email.</p>\n",
+      "name": "Presidio Habitat Stewards (Every 3rd Wednesday)",
+      "description": "Habitat Stewards​ help revitalize damaged ecosystems and preserve natural areas of the Presidio.",
+      "url": "https://www.parksconservancy.org/events/register?fid=46&eid=30986",
+      "eventSchedule": {
+        "@type": "Schedule",
+        "startDate": "2026-11-18",
+        "endDate": "2026-11-18",
+        "startTime": "09:00:00",
+        "endTime": "12:00:00"
+      },
+      "image": [
+        "https://wp.presidio.gov/wp-content/uploads/2023/07/PRSF_160118_MDu__0570_2x1-1.jpg"
+      ]
+    }
+  },
+  "same_day_recurring": false,
+  "block": [
+    {
+      "acf_fc_layout": "long_description",
+      "data": {
+        "long_description": {
+          "_acfe_flexible_toggle": "",
+          "show_information_panel": true,
+          "heading": "What to Expect at This Event",
+          "tag_selection": "h2",
+          "style_selection": "h2",
+          "long_desc": "<p><span data-contrast=\"auto\">Habitat Stewards​ help revitalize damaged ecosystems and preserve natural areas of the Presidio while learning about the plants and animals found in our local creeks, dunes, grasslands, woodlands, and other natural landscapes. Activities include weeding, watering, mulching, and planting. </span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\"> </span></p>\n<p><span data-contrast=\"auto\">Registration is required on the </span><a href=\"https://www.parksconservancy.org/events/register?fid=46&amp;eid=30986\" target=\"_blank\" rel=\"noopener\"><span data-contrast=\"none\">Golden Gate National Parks Conservancy volunteer website</span></a><span data-contrast=\"auto\">. The specific meeting location will be provided in the registration confirmation email.​</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}\"> </span></p>\n<p><span data-contrast=\"auto\">Learn about the Volunteer Agreement Form, what to bring, and opportunity for groups on our </span><a href=\"https://presidio.gov/support/volunteer/habitat-and-forest-stewards\">Presidio Habitat and Forest Stewards</a><span data-contrast=\"auto\"> page.</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}\"> </span></p>\n",
+          "information_panel": [
+            {
+              "panel_icon": false,
+              "panel_heading": "Relevant Resources",
+              "panel_text": "<p><a href=\"https://www.parksconservancy.org/sites/default/files/presidio-trust-volunteer.pdf\" target=\"_blank\" rel=\"noopener\">Presidio Trust Volunteer Agreement Form</a></p>\n<p><a href=\"https://www.parksconservancy.org/sites/default/files/volunteer-work-description.pdf\" target=\"_blank\" rel=\"noopener\">Volunteer Work Description and Field Safety (PDF)</a></p>\n<p><a href=\"https://www.parksconservancy.org/sites/default/files/youth-policy-guidelines.pdf\" target=\"_blank\" rel=\"noopener\" type=\"application/pdf; length=144852\">Youth Policy Guidelines (PDF)</a></p>\n"
+            },
+            {
+              "panel_icon": false,
+              "panel_heading": "Contact Us",
+              "panel_text": "<p><a href=\"mailto:volunteer@presidiotrust.gov\">volunteer@presidiotrust.gov</a></p>\n<p><a href=\"tel:+14155615332\">(415) 561-5332</a></p>\n"
+            }
+          ],
+          "additional_info": "<p><em>The Golden Gate National Parks Volunteer Program is a cooperative parkwide effort of the <a href=\"https://www.parksconservancy.org/\" target=\"_blank\" rel=\"noopener\">Golden Gate National Parks Conservancy</a>, the <a href=\"http://www.nps.gov/goga\" target=\"_blank\" rel=\"noopener\">National Park Service</a>, and the <a href=\"https://presidio.gov/about/presidio-trust/\">Presidio Trust</a>.</em></p>\n",
+          "background_color": "near_white",
+          "show_page_sharing_options": false,
+          "show_print_option": false,
+          "indent": false
+        },
+        "section_title": "Overview",
+        "section_id": "overview-1691938331196"
+      }
+    }
+  ]
+}

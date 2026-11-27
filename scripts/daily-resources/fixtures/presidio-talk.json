@@ -1,0 +1,124 @@
+{
+  "url": "/explore/events/park-ranger-campfire-talks-2/2026-11-17/",
+  "tribe_events": {
+    "hero_image": {
+      "url": "https://wp.presidio.gov/wp-content/uploads/2024/01/20220717_PMM_2300-2.jpg",
+      "alt": "",
+      "caption": "",
+      "title": "20220717_PMM_2300 (2)",
+      "description": "",
+      "name": "20220717_pmm_2300-2"
+    },
+    "heading": "Park Ranger Campfire Talks",
+    "subheading": "Uncover the history of the Presidio at free daily talks at the Campfire Circle, 3 p.m. ",
+    "event_location": "<p><a class=\"Hyperlink SCXW49733059 BCX8\" href=\"https://maps.app.goo.gl/N31aZTPy7dLikwjd6\" target=\"_blank\" rel=\"noreferrer noopener\"><span class=\"TextRun Underlined SCXW49733059 BCX8\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\"><span class=\"NormalTextRun SCXW49733059 BCX8\" data-ccp-charstyle=\"Hyperlink\">Presidio </span><span class=\"NormalTextRun SCXW49733059 BCX8\" data-ccp-charstyle=\"Hyperlink\">Tunnel Tops Campfire Circle</span></span></a><span class=\"EOP SCXW49733059 BCX8\" data-ccp-props=\"{}\"> </span></p>\n",
+    "event_age_guidance": "<p>All ages are welcome.</p>\n",
+    "event_price": "<p>Free</p>\n",
+    "recurring_event": true,
+    "add_to_calendar_link_title": "Add to calendar",
+    "frequency": "",
+    "register_cta_title": "Learn More",
+    "register_url": "https://presidio.gov/explore/attractions/presidio-visitor-center",
+    "calender_download_link": "https://wp.presidio.gov/explore/events/park-ranger-campfire-talks-2/2026-11-17/?ical=1&event_ids=10031018",
+    "event_start_date": 1794927600,
+    "event_start_time": "03:00 pm",
+    "event_end_time": "03:30 pm",
+    "hours": 0.5
+  },
+  "schema": {
+    "event": {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "location": "<p><a class=\"Hyperlink SCXW49733059 BCX8\" href=\"https://maps.app.goo.gl/N31aZTPy7dLikwjd6\" target=\"_blank\" rel=\"noreferrer noopener\"><span class=\"TextRun Underlined SCXW49733059 BCX8\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\"><span class=\"NormalTextRun SCXW49733059 BCX8\" data-ccp-charstyle=\"Hyperlink\">Presidio </span><span class=\"NormalTextRun SCXW49733059 BCX8\" data-ccp-charstyle=\"Hyperlink\">Tunnel Tops Campfire Circle</span></span></a><span class=\"EOP SCXW49733059 BCX8\" data-ccp-props=\"{}\"> </span></p>\n",
+      "name": "Park Ranger Campfire Talks",
+      "description": "Uncover the history of the Presidio at free daily talks at the Campfire Circle, 3 p.m. ",
+      "url": "https://presidio.gov/explore/attractions/presidio-visitor-center",
+      "eventSchedule": {
+        "@type": "Schedule",
+        "startDate": "2026-11-17",
+        "endDate": "2026-11-17",
+        "startTime": "15:00:00",
+        "endTime": "15:30:00"
+      },
+      "image": [
+        "https://wp.presidio.gov/wp-content/uploads/2024/01/20220717_PMM_2300-2.jpg"
+      ]
+    }
+  },
+  "same_day_recurring": false,
+  "block": [
+    {
+      "acf_fc_layout": "long_description",
+      "data": {
+        "long_description": {
+          "_acfe_flexible_toggle": "",
+          "show_information_panel": null,
+          "heading": "What to Expect at This Event ",
+          "tag_selection": "h2",
+          "style_selection": "h2",
+          "long_desc": "<p><span data-contrast=\"none\">Gather around Presidio Tunnel Tops’ Campfire Circle – located near the Presidio Visitor Center – daily at 3 p.m. to enjoy a free talk by National Park Service rangers. </span><span data-ccp-props=\"{}\"> </span></p>\n<p><span data-contrast=\"none\">Park rangers will present histories of the diverse people who’ve passed through and impacted the Presidio – indigenous history, military stories including the Buffalo Soldiers&#8217; connection to the Presidio, the story of the part the Presidio played in Japanese American internment during WWII, and more. Learn about the park with views of the Golden Gate Bridge as your backdrop.   </span><span data-ccp-props=\"{}\"> </span></p>\n",
+          "information_panel": null,
+          "additional_info": "",
+          "background_color": "near_white",
+          "show_page_sharing_options": false,
+          "show_print_option": false,
+          "indent": false
+        },
+        "section_title": "Overview",
+        "section_id": "overview-1704241268583"
+      }
+    },
+    {
+      "acf_fc_layout": "shuttle_routes_maps",
+      "data": {
+        "shuttle_routes_maps": {
+          "_acfe_flexible_toggle": "",
+          "heading": "Getting to This Event",
+          "sub_heading": "",
+          "map_link": {
+            "url": "https://maps.app.goo.gl/N31aZTPy7dLikwjd6",
+            "title": "Presidio Campfire Circle",
+            "target": ""
+          },
+          "single_location": {
+            "address": "211 Lincoln Blvd, San Francisco, CA 94129, USA",
+            "zoom": 17
+          },
+          "static_map": {
+            "url": "https://wp.presidio.gov/wp-content/uploads/2023/08/presidio-map.jpg",
+            "alt": "Map of the Presidio",
+            "caption": "",
+            "title": "presidio-map",
+            "description": "",
+            "name": "presidio-map-2"
+          },
+          "content_block": [
+            {
+              "content_block_heading": "By Public Transit",
+              "icon": null,
+              "content_block_body": "<p><span data-contrast=\"none\">Route: Muni 43</span><span data-ccp-props=\"{}\"> </span></p>\n<p><span data-contrast=\"none\">Stop: Presidio Transit Center</span><span data-ccp-props=\"{}\"> </span></p>\n",
+              "content_block_cta_group": [
+                {
+                  "content_block_cta": {
+                    "url": "https://www.sfmta.com/routes/schedule/43",
+                    "title": "Muni Schedule",
+                    "target": "_blank"
+                  }
+                }
+              ]
+            },
+            {
+              "content_block_heading": "Parking ",
+              "icon": null,
+              "content_block_body": "<p><span class=\"TextRun SCXW110732833 BCX8\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\"><span class=\"NormalTextRun SCXW110732833 BCX8\">There’s paid parking next to the Visitor Center. </span></span></p>\n",
+              "content_block_cta_group": false
+            }
+          ],
+          "display_shuttle_route": false
+        },
+        "section_title": "Getting There",
+        "section_id": "getting-there-1704241279503"
+      }
+    }
+  ]
+}

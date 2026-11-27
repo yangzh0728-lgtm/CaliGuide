@@ -17,7 +17,9 @@
     "migrate:r2-avatars": "bun scripts/migrate-r2-avatars.ts",
     "seed:r2-structure": "bun scripts/seed-r2-structure.ts",
     "typecheck": "tsc --noEmit",
-    "lint": "tsc --noEmit"
+    "lint": "tsc --noEmit",
+    "daily:update": "bun --no-env-file scripts/daily-resources/update.ts",
+    "daily:publish": "bun --no-env-file scripts/daily-resources/update.ts --publish-only"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1079.0",

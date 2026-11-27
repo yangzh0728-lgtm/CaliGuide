@@ -1,3 +1,4 @@
+import { dailyNotices } from '../i18n/dailyNotices';
 import { LanguageCode } from "../i18n/translations";
 
 export const TRUST_PAGE_IDS = ["about", "editorial", "contact"] as const;
@@ -586,8 +587,16 @@ export function getLegalDocument(pageId: LegalPageId, language: LanguageCode) {
     ? trustDocuments[language][pageId as TrustPageId]
     : legalDocuments[language][pageId as PolicyPageId];
 
+  const notice = dailyNotices[language];
+  const dailySection: LegalSection | null = pageId === 'cookies'
+    ? { heading: notice.cookieHeading, paragraphs: notice.cookieParagraphs, links: [{label: notice.disclaimer, href: `/disclaimer?lang=${language}`}] }
+    : pageId === 'disclaimer'
+      ? { heading: notice.heading, paragraphs: notice.paragraphs, links: [{label: trustDocuments[language].contact.title, href: `/contact?lang=${language}`}] }
+      : null;
+
   return {
     ...document,
-    lastUpdatedDate: document.lastUpdatedDate ?? (pageId === "privacy" ? "2026-10-04" : LAST_UPDATED_DATE),
+    sections: dailySection ? [...document.sections, dailySection] : document.sections,
+    lastUpdatedDate: dailySection ? '2026-11-26' : document.lastUpdatedDate ?? (pageId === "privacy" ? "2026-10-04" : LAST_UPDATED_DATE),
   };
 }

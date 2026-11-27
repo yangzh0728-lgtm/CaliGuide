@@ -1,0 +1,138 @@
+{
+  "url": "/explore/events/free-yoga-in-the-park/2026-11-22/",
+  "tribe_events": {
+    "hero_image": {
+      "url": "https://wp.presidio.gov/wp-content/uploads/2026/08/BBEEA352-C5B2-4F31-A458-18D834D4F7A5_1_105_c-1.jpeg",
+      "alt": "Group of people doing yoga at Outpost Meadow with the Golden Gate Bridge in the background.",
+      "caption": "",
+      "title": "BBEEA352-C5B2-4F31-A458-18D834D4F7A5_1_105_c (1)",
+      "description": "",
+      "name": "bbeea352-c5b2-4f31-a458-18d834d4f7a5_1_105_c-1"
+    },
+    "heading": "Free Yoga in the Park",
+    "subheading": "Make movement and mindfulness part of your Sunday morning with an outdoor class in the park. ",
+    "event_location": "<p><a href=\"https://maps.app.goo.gl/3yhFgM1vXwCay5fL9\">Outpost Meadow</a></p>\n",
+    "event_age_guidance": "",
+    "event_price": "<p>Free</p>\n",
+    "recurring_event": true,
+    "add_to_calendar_link_title": "Add to calendar",
+    "frequency": "",
+    "register_cta_title": "Register ",
+    "register_url": "https://www.eventbrite.com/e/free-yoga-in-the-park-tickets-1998926408698?aff=oddtdtcreator",
+    "calender_download_link": "https://wp.presidio.gov/explore/events/free-yoga-in-the-park/2026-11-22/?ical=1&event_ids=10032783",
+    "event_start_date": 1795341600,
+    "event_start_time": "10:00 am",
+    "event_end_time": "11:00 am",
+    "hours": 1
+  },
+  "schema": {
+    "event": {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "location": "<p><a href=\"https://maps.app.goo.gl/3yhFgM1vXwCay5fL9\">Outpost Meadow</a></p>\n",
+      "name": "Free Yoga in the Park",
+      "description": "Make movement and mindfulness part of your Sunday morning with an outdoor class in the park. ",
+      "url": "https://www.eventbrite.com/e/free-yoga-in-the-park-tickets-1998926408698?aff=oddtdtcreator",
+      "eventSchedule": {
+        "@type": "Schedule",
+        "startDate": "2026-11-22",
+        "endDate": "2026-11-22",
+        "startTime": "10:00:00",
+        "endTime": "11:00:00"
+      },
+      "image": [
+        "https://wp.presidio.gov/wp-content/uploads/2026/08/BBEEA352-C5B2-4F31-A458-18D834D4F7A5_1_105_c-1.jpeg"
+      ]
+    }
+  },
+  "same_day_recurring": false,
+  "block": [
+    {
+      "acf_fc_layout": "long_description",
+      "data": {
+        "long_description": {
+          "_acfe_flexible_toggle": null,
+          "show_information_panel": null,
+          "heading": "What to Expect at This Event ",
+          "tag_selection": "h2",
+          "style_selection": "h2",
+          "long_desc": "<p><span data-contrast=\"none\">Start your Sunday morning with free community yoga at Outpost Meadow in the Presidio. This weekly outdoor series offers an instructor-led class surrounded by the park’s natural landscape, creating an opportunity to move, recharge, and spend time outside.</span><span data-ccp-props=\"{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;335559738&quot;:0,&quot;335559739&quot;:0}\"> </span></p>\n<p><span data-contrast=\"none\">Open to all experience levels, each one-hour session combines accessible movement and mindfulness in a welcoming group setting. Participants are encouraged to bring their own yoga mat and come prepared for an outdoor class.</span><span data-ccp-props=\"{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;335559738&quot;:0,&quot;335559739&quot;:0}\"> </span></p>\n<p><span data-contrast=\"none\">Free Community Yoga at Outpost Meadow takes place every Sunday from September 13 through November 22, from 10 to 11 a.m. Presented by Sutter Health with support from Sports Basement. Advance registration is required.</span><span data-ccp-props=\"{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;335559738&quot;:0,&quot;335559739&quot;:0}\"> </span></p>\n<p>Classes are limited to 50 participants. RSVP to reserve your spot, bring your own yoga mat, and arrive 15 minutes early to check in and get settled. A limited number of mats will also be available. In case of rain, class will move indoors to the Sports Basement Community Room. Participants who RSVP will be notified of any location changes or cancellations. Classes will alternate between two experienced yoga teachers, each offering a unique approach. Read their bios below to learn more.</p>\n<p><a id=\"menurokb\" class=\"fui-Link ___1q1shib f2hkw1w f3rmtva f1ewtqcl fyind8e f1k6fduh f1w7gpdv fk6fouc fjoy568 figsok6 f1s184ao f1mk8lai fnbmjn9 f1o700av f13mvf36 f1cmlufx f9n3di6 f1ids18y f1tx3yz7 f1deo86v f1eh06m1 f1iescvh fhgqx19 f1olyrje f1p93eir f1nev41a f1h8hb77 f1lqvz6u f10aw75t fsle3fq f17ae5zn\" title=\"https://www.instagram.com/aparigraha.coaching/\" href=\"https://www.instagram.com/aparigraha.coaching/\" target=\"_blank\" rel=\"noreferrer noopener\" aria-label=\"Link Kalea Jade\">Kalea Jade</a>, M.A., NBHWC, E-RYT 200, is a Bay Area–based integrative health coach, yoga instructor, marathoner, and founder of Aparigraha Coaching. She teaches at CorePower Yoga San Francisco and Metta Yoga Marin.</p>\n<p><a id=\"menurokd\" class=\"fui-Link ___1q1shib f2hkw1w f3rmtva f1ewtqcl fyind8e f1k6fduh f1w7gpdv fk6fouc fjoy568 figsok6 f1s184ao f1mk8lai fnbmjn9 f1o700av f13mvf36 f1cmlufx f9n3di6 f1ids18y f1tx3yz7 f1deo86v f1eh06m1 f1iescvh fhgqx19 f1olyrje f1p93eir f1nev41a f1h8hb77 f1lqvz6u f10aw75t fsle3fq f17ae5zn\" title=\"https://www.instagram.com/essence.ofbalance/\" href=\"https://www.instagram.com/essence.ofbalance/\" target=\"_blank\" rel=\"noreferrer noopener\" aria-label=\"Link Kimia Shirkhani \">Kimia Shirkhani </a>is a 500-hour certified yoga instructor, wellness facilitator, and corporate professional focused on mindfulness, connection, and well-being. She teaches at CorePower Yoga San Francisco.</p>\n",
+          "information_panel": null,
+          "additional_info": "",
+          "background_color": "near_white",
+          "show_page_sharing_options": false,
+          "show_print_option": false,
+          "indent": false
+        },
+        "section_title": "Overview",
+        "section_id": "overview-1787695174692"
+      }
+    },
+    {
+      "acf_fc_layout": "shuttle_routes_maps",
+      "data": {
+        "shuttle_routes_maps": {
+          "_acfe_flexible_toggle": null,
+          "heading": "Getting to this Event",
+          "sub_heading": "",
+          "map_link": {
+            "url": "https://maps.app.goo.gl/3yhFgM1vXwCay5fL9",
+            "title": "609 Mason St, San Francisco, CA 94129",
+            "target": "_blank"
+          },
+          "single_location": {
+            "address": "609 Mason St, San Francisco, CA 94129, USA",
+            "zoom": 15
+          },
+          "static_map": {
+            "url": "https://wp.presidio.gov/wp-content/uploads/2023/08/presidio-map.jpg",
+            "alt": "Map of the Presidio",
+            "caption": "",
+            "title": "presidio-map",
+            "description": "",
+            "name": "presidio-map-2"
+          },
+          "content_block": [
+            {
+              "content_block_heading": "By Public Transit",
+              "icon": null,
+              "content_block_body": "<p>Muni Route: 30</p>\n<p>Stop: Sports Basement Parking Lot</p>\n",
+              "content_block_cta_group": [
+                {
+                  "content_block_cta": {
+                    "url": "https://www.sfmta.com/routes/30-stockton",
+                    "title": "Muni 30 Schedule",
+                    "target": "_blank"
+                  }
+                }
+              ]
+            },
+            {
+              "content_block_heading": "By Presidio GO Shuttle",
+              "icon": null,
+              "content_block_body": "<p>Route: Downtown Route</p>\n<p>Stop: Presidio Transit Center</p>\n",
+              "content_block_cta_group": [
+                {
+                  "content_block_cta": {
+                    "url": "https://presidio.gov/visit/getting-to-and-around-the-park/presidio-go-shuttle/",
+                    "title": "Presidio GO Shuttle Schedule",
+                    "target": ""
+                  }
+                }
+              ]
+            },
+            {
+              "content_block_heading": "Parking",
+              "icon": null,
+              "content_block_body": "<p>Hourly and daily paid parking is available at large lots near the <a href=\"https://presidio.gov/explore/attractions/presidio-visitor-center/\">Presidio Visitor Center</a>. There is also a paid parking lot next to <a href=\"https://presidio.gov/explore/attractions/sports-basement/\">Sports Basement</a> on Mason Street.</p>\n",
+              "content_block_cta_group": false
+            }
+          ],
+          "display_shuttle_route": false
+        },
+        "section_title": "Getting There",
+        "section_id": "getting-there-1787695308591"
+      }
+    }
+  ]
+}

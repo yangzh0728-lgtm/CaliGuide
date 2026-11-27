@@ -1,3 +1,4 @@
+import { dailyNotices } from '../i18n/dailyNotices';
 import { ShieldCheck } from "lucide-react";
 import { useLanguage } from "../context/LanguageContext";
 import { usePrivacyConsent } from "../context/PrivacyConsentContext";
@@ -7,7 +8,8 @@ interface PrivacyConsentBannerProps {
 }
 
 export default function PrivacyConsentBanner({ onOpenCookieNotice }: PrivacyConsentBannerProps) {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
+  const notice = dailyNotices[language];
   const { acceptAll, hasDecided, openPreferences, rejectNonEssential } = usePrivacyConsent();
 
   if (hasDecided) {
@@ -36,6 +38,10 @@ export default function PrivacyConsentBanner({ onOpenCookieNotice }: PrivacyCons
           >
             {t("privacy.readNotice")}
           </button>
+          <p className="mt-3 border-t border-outline-variant pt-3 text-xs leading-5 text-on-surface-variant">
+            {notice.banner}{' '}
+            <a href={`/disclaimer?lang=${language}`} className="font-semibold text-primary underline underline-offset-2">{notice.disclaimer}</a>
+          </p>
         </div>
       </div>
 

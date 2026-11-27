@@ -1,0 +1,148 @@
+{
+  "url": "/explore/events/fort-point-history-2-2/2026-11-20/",
+  "tribe_events": {
+    "hero_image": {
+      "url": "https://wp.presidio.gov/wp-content/uploads/2023/07/Fort-Point_MG_7723-2-1.jpg",
+      "alt": "Image of Golden Gate Bridge with Fort Point at the foot.",
+      "caption": "",
+      "title": "Fort-Point_MG_7723 (2) (1)",
+      "description": "",
+      "name": "fort-point_mg_7723-2-1"
+    },
+    "heading": "Fort Point History Talk",
+    "subheading": "Learn about the national historic site underneath the Golden Gate Bridge.",
+    "event_location": "<p>Beneath the Golden Gate Bridge Southern Approach.</p>\n",
+    "event_age_guidance": "<p>All ages are welcome.</p>\n",
+    "event_price": "<p>Free</p>\n",
+    "recurring_event": true,
+    "add_to_calendar_link_title": "Add to calendar",
+    "frequency": "Friday, Saturday and Sunday at 11:30 a.m., 1:30 p.m., and 2:30 p.m.",
+    "register_cta_title": "Learn More",
+    "register_url": "https://www.nps.gov/fopo/index.htm",
+    "calender_download_link": "https://wp.presidio.gov/explore/events/fort-point-history-2-2/2026-11-20/?ical=1&event_ids=10012607",
+    "event_start_date": 1795174200,
+    "event_start_time": "11:30 am",
+    "event_end_time": "02:45 pm",
+    "hours": 3.3
+  },
+  "schema": {
+    "event": {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "location": "<p>Beneath the Golden Gate Bridge Southern Approach.</p>\n",
+      "name": "Fort Point History Talk",
+      "description": "Learn about the national historic site underneath the Golden Gate Bridge.",
+      "url": "https://www.nps.gov/fopo/index.htm",
+      "eventSchedule": {
+        "@type": "Schedule",
+        "startDate": "2026-11-20",
+        "endDate": "2026-11-20",
+        "startTime": "11:30:00",
+        "endTime": "14:45:00"
+      },
+      "image": [
+        "https://wp.presidio.gov/wp-content/uploads/2023/07/Fort-Point_MG_7723-2-1.jpg"
+      ]
+    }
+  },
+  "same_day_recurring": [
+    {
+      "time": "11:30 am"
+    },
+    {
+      "time": "1:30 pm"
+    },
+    {
+      "time": "2:30 pm"
+    }
+  ],
+  "block": [
+    {
+      "acf_fc_layout": "long_description",
+      "data": {
+        "long_description": {
+          "_acfe_flexible_toggle": "",
+          "show_information_panel": null,
+          "heading": "What to Expect at This Event",
+          "tag_selection": "h2",
+          "style_selection": "h2",
+          "long_desc": "<p><span data-contrast=\"auto\">Join National Park Service rangers to learn about Fort Point’s history in this 15-minute talk. The program is accessible. No reservation or registration are required.</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}\"> </span></p>\n<p><span data-contrast=\"auto\">Details: <a href=\"https://www.nps.gov/fopo/planyourvisit/calendar.htm\">https://www.nps.gov/fopo/planyourvisit/calendar.htm</a></span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}\"> </span></p>\n",
+          "information_panel": null,
+          "additional_info": "",
+          "background_color": "background",
+          "show_page_sharing_options": true,
+          "show_print_option": true,
+          "indent": false
+        },
+        "section_title": "long descriptio",
+        "section_id": "long-descriptio-1689087756592"
+      }
+    },
+    {
+      "acf_fc_layout": "shuttle_routes_maps",
+      "data": {
+        "shuttle_routes_maps": {
+          "_acfe_flexible_toggle": "",
+          "heading": "Getting There",
+          "sub_heading": "",
+          "map_link": {
+            "url": "https://goo.gl/maps/CnvMuLpToWYFWaqM9",
+            "title": "Fort Point National Historic Site, 201 Marine Drive, San Francisco, CA 94129",
+            "target": "_blank"
+          },
+          "single_location": {
+            "address": "Fort Point, Marine Drive, San Francisco, CA, USA",
+            "zoom": 15
+          },
+          "static_map": {
+            "url": "https://wp.presidio.gov/wp-content/uploads/2023/06/presidio-map.jpg",
+            "alt": "Google Map of the Presidio",
+            "caption": "",
+            "title": "presidio-map",
+            "description": "",
+            "name": "presidio-map"
+          },
+          "content_block": [
+            {
+              "content_block_heading": "By Public Transit",
+              "icon": null,
+              "content_block_body": "<p>Muni Route: 28 19th Avenue</p>\n<p>Stop: Golden Gate Bridge Parking Lot</p>\n",
+              "content_block_cta_group": [
+                {
+                  "content_block_cta": {
+                    "url": "https://www.sfmta.com/routes/schedule/28?direction_id=1&amp;service_id=1",
+                    "title": "Muni Schedule",
+                    "target": "_blank"
+                  }
+                }
+              ]
+            },
+            {
+              "content_block_heading": "By Presidio Go Shuttle",
+              "icon": null,
+              "content_block_body": "<p>There is no direct shuttle service to the fort. To minimize your walk, head to Presidio Transit Center and take a 43 Masonic Muni to Lombard Street &amp; Divisadero Street then transfer for free to an outbound 28 19th Avenue Muni bus and take it two stops to the Golden Gate Bridge parking lot.</p>\n",
+              "content_block_cta_group": [
+                {
+                  "content_block_cta": {
+                    "url": "https://presidio.gov/visit/getting-to-and-around-the-park/presidio-go-shuttle/",
+                    "title": "Presidio GO Schedule",
+                    "target": ""
+                  }
+                }
+              ]
+            },
+            {
+              "content_block_heading": "Parking",
+              "icon": null,
+              "content_block_body": "<p>Limited free spots are available at the Golden Gate Bridge lot. Additional parking can also be found near the Warming Hut Park Store and Café. If you’re up for a walk, enjoy features like Presidio Tunnel Tops and Crissy Field by strolling to Fort Point from our Main Post area via the stunning Bay Trail.</p>\n",
+              "content_block_cta_group": false
+            }
+          ],
+          "display_shuttle_route": false
+        },
+        "section_title": "Getting There",
+        "section_id": "getting-there-1689087792103"
+      }
+    }
+  ]
+}

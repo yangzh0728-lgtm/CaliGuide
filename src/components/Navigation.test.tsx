@@ -20,7 +20,7 @@ describe("Navigation", () => {
 
     const tabs = Array.from(markup.matchAll(/data-navigation-tab="([^"]+)"/g), (match) => match[1]);
 
-    expect(tabs).toEqual(["home", "recommended", "forum", "chatbot", "profile"]);
+    expect(tabs).toEqual(["home", "recommended", "daily", "forum", "chatbot", "profile"]);
     expect(markup).toContain(">Guides<");
   });
 
