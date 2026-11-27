@@ -1,3 +1,4 @@
+import DonationCard from '../components/DonationCard';
 import { useMemo, useState } from 'react';
 import {
   Search,
@@ -294,6 +295,7 @@ export default function Home({ isAuthenticated = false, onOpenBlog, onOpenRecomm
           ))}
         </div>
       </section>
+      <DonationCard />
     </div>
   );
 }

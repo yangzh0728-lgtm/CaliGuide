@@ -62,6 +62,8 @@ export function getPageMetadata(route: AppRoute): PageMetadata {
     };
   }
 
+  if (route.page === "donate") return { title: "Support CaliGuide | Coming soon", description: "Support for CaliGuide is coming soon.", canonicalPath: "/donate", type: "website", noIndex: true };
+
   if (route.page === "home") {
     return {
       title: "CaliGuide | California Newcomer Guides",

@@ -65,6 +65,7 @@ const ForumDetail = lazy(() => import('./pages/ForumDetail'));
 const LegalPage = lazy(() => import('./pages/LegalPage'));
 const Profile = lazy(() => import('./pages/Profile'));
 const RecommendedGuides = lazy(() => import('./pages/RecommendedGuides'));
+const Donation = lazy(() => import('./pages/SupportComingSoon'));
 const Agencies = lazy(() => import('./pages/Agencies'));
 const AgencyDetail = lazy(() => import('./pages/AgencyDetail'));
 
@@ -193,6 +194,7 @@ export default function App() {
   }, [navigate]);
 
   const pageTitles: Record<Page, string> = {
+    donate: 'CaliGuide',
     home: t('app.title'),
     guide: t('app.title'),
     blog: t('app.title'),
@@ -510,6 +512,7 @@ export default function App() {
 
   const renderPage = () => {
     switch (currentPage) {
+      case 'donate': return <Donation onHome={() => navigate({ page: 'home' })} />;
       case 'home': return <Home isAuthenticated={Boolean(currentUser)} onOpenBlog={openBlog} onOpenRecommended={openRecommended} onOpenInstitution={openInstitution} onOpenAgencies={() => navigate({ page: 'agencies' })} />;
       case 'guide': return <Home isAuthenticated={Boolean(currentUser)} onOpenBlog={openBlog} onOpenRecommended={openRecommended} onOpenInstitution={openInstitution} onOpenAgencies={() => navigate({ page: 'agencies' })} />;
       case 'blog': return selectedBlog ? (
@@ -678,6 +681,18 @@ export default function App() {
       </Suspense>,
     );
   }
+
+  if (currentPage === 'donate') {
+    return renderWithPrivacyControls(
+      <div className="donation-layout">
+        <Suspense fallback={<PageSkeleton />}>
+          <Donation onHome={() => navigate({ page: 'home' })} />
+        </Suspense>
+        <LegalFooter compact onOpenLegalPage={openLegalPage} />
+      </div>,
+    );
+  }
+
 
   return renderWithPrivacyControls(
     <div className="min-h-screen bg-background pb-20">
