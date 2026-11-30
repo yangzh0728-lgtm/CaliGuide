@@ -42,6 +42,10 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
     ); } catch { /* Keep the current choice in memory if storage is blocked. */ }
   }, [isPreferencesAllowed, language]);
 
+  useEffect(() => {
+    document.documentElement.lang = language;
+  }, [language]);
+
   const value = useMemo<LanguageContextValue>(
     () => ({
       language,
