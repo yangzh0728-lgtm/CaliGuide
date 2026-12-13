@@ -201,6 +201,47 @@ Run `bun run check:translation-config --live` on AWS to translate the sample wor
 success or a sanitized error, without displaying credentials. It checks Google
 connectivity and authentication, not Supabase credentials or the translation cache.
 
+## Site feedback
+
+Apply [supabase/site-feedback.sql](supabase/site-feedback.sql) in the target Supabase
+project before deploying. The Express server uses `VITE_SUPABASE_URL` and
+`SUPABASE_SERVICE_ROLE_KEY` for `POST /api/feedback`. Keep the service key on the server.
+The endpoint accepts up to 10 requests per IP per hour, including guest submissions.
+If storage is unavailable, the form keeps the message for retry on the same page.
+
+Review new submissions in `public.site_feedback` by filtering for `status = 'open'`
+and sorting by `created_at` descending. Each entry includes the type (`bug` or
+`suggestion`), message, page and interface language. The form omits account data,
+query strings and URL fragments. The admin inbox shows a localized source page
+and opens recognized pages, including individual guides and forum posts, in a
+new tab. Sign-in screens, unknown paths and older forum reports labeled
+`/forum/detail` are shown without a link.
+
+## Admin dashboard
+
+Sign in with a verified admin account and open **Profile → Admin dashboard** or
+`/admin`. The dashboard reads paginated Auth accounts, profile display names,
+site feedback, guide corrections and forum reports through Express. Search applies
+to the current user page. Feedback type and status filters apply across pages.
+Site feedback remains anonymous. User accounts stay read-only.
+
+Use **New post** to publish as CaliGuide in Announcements or an existing forum topic.
+You can preview the post and up to six images before publishing. Images use the
+existing R2 upload configuration. The server assigns the verified admin's user ID
+and the CaliGuide byline. Only the admin endpoint accepts the Announcements topic.
+
+Select a processing status and choose **Save status** to update feedback, guide
+corrections or forum reports. Updates check the prior status to prevent stale
+edits. Resolving a report leaves the original post and comments in place.
+
+To grant access, verify the intended user's UUID and confirmed email in Supabase
+Auth. Set the boolean `caliguide_admin` in that user's **app_metadata** through
+the server-side Auth Admin API. Remove it or set it to `false` to revoke access.
+Never store the flag in editable user metadata. Sign in again to refresh the
+profile link. Each data request checks the current Auth record on the server.
+For installations with earlier feedback grants, reapply
+[site-feedback.sql](supabase/site-feedback.sql) to enable server reads and status updates.
+
 ## Available Scripts
 
 | Command | Purpose |

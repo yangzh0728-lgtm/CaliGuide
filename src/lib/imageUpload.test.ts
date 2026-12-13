@@ -8,6 +8,17 @@ import {
 } from "./imageUpload";
 
 describe("imageUpload", () => {
+  test("every fallback receives only the prepared image and decoding failures cannot upload originals", async () => {
+    const original = new File(['GPS metadata'], 'photo.jpg', { type: 'image/jpeg' });
+    const prepared = new File(['pixels'], 'photo.webp', { type: 'image/webp' });
+    const bodies: unknown[] = [];
+    await uploadImagesToR2([original], 'valid', { folder: 'forum', prepareImage: async () => prepared, fetcher: async (_url, init) => {
+      bodies.push(init?.body);
+      return new Response(JSON.stringify({ publicUrl: 'https://cdn.example.com/clean.webp', objectKey: 'clean.webp' }));
+    } });
+    expect(bodies).toEqual([prepared]);
+    await expect(uploadImagesToR2([original], 'valid', { folder: 'forum', prepareImage: async () => { throw Error('Decode failed'); }, fetcher: async () => { throw Error('must not upload'); } })).rejects.toThrow('Decode failed');
+  });
   test("uploads multiple images through the same-origin binary upload API", async () => {
     const files = [
       new File(["first"], "first.png", { type: "image/png" }),
@@ -28,6 +39,7 @@ describe("imageUpload", () => {
     };
 
     const uploads = await uploadImagesToR2(files, "access-token", {
+      prepareImage: async (file) => file,
       folder: "forum",
       resourceId: "11111111-1111-4111-8111-111111111111",
       attachedToType: "forum_post",
@@ -74,6 +86,7 @@ describe("imageUpload", () => {
     };
 
     await uploadImagesToR2([file], "access-token", {
+      prepareImage: async (file) => file,
       folder: "forum",
       resourceId: "11111111-1111-4111-8111-111111111111",
       attachedToType: "forum_post",
@@ -115,6 +128,7 @@ describe("imageUpload", () => {
     };
 
     const uploads = await uploadImagesToR2([file], "access-token", {
+      prepareImage: async (file) => file,
       folder: "forum",
       resourceId: "11111111-1111-4111-8111-111111111111",
       attachedToType: "forum_post",
@@ -165,6 +179,7 @@ describe("imageUpload", () => {
     };
 
     const uploads = await uploadImagesToR2([file], "access-token", {
+      prepareImage: async (file) => file,
       folder: "forum",
       resourceId: "11111111-1111-4111-8111-111111111111",
       attachedToType: "forum_post",
@@ -195,6 +210,7 @@ describe("imageUpload", () => {
 
     await expect(
       uploadImagesToR2([file], "access-token", {
+        prepareImage: async (file) => file,
         folder: "forum",
         resourceId: "11111111-1111-4111-8111-111111111111",
         attachedToType: "forum_post",
@@ -220,6 +236,7 @@ describe("imageUpload", () => {
   test("falls back to inline image URLs for recoverable upload infrastructure failures", async () => {
     const file = new File(["chat image"], "chat.png", { type: "image/png" });
     const uploads = await uploadImagesWithInlineFallback([file], "access-token", {
+      prepareImage: async (file) => file,
       folder: "chat",
       attachedToType: "chat",
       fetcher: async () =>

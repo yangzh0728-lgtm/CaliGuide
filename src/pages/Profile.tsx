@@ -29,6 +29,7 @@ import {
   X,
 } from "lucide-react";
 import { useAuth } from "../context/AuthContext";
+import { ADMIN_COPY } from "../i18n/adminCopy";
 import { PASSWORD_MIN_LENGTH, PASSWORD_PATTERN } from "../lib/passwordPolicy";
 import { useLanguage } from "../context/LanguageContext";
 import ProfileDetailPrompt from "../components/ProfileDetailPrompt";
@@ -70,6 +71,7 @@ import {
 } from "../lib/profileRecentChats";
 
 interface ProfileProps {
+  onOpenAdmin: () => void;
   articles: BlogArticle[];
   forumDiscussions: ForumDiscussion[];
   onOpenBlog: (articleId: string) => void;
@@ -85,6 +87,7 @@ interface ProfileProps {
 type ProfileView = "profile" | "settings" | "saved" | "posts" | "checklist";
 
 export default function Profile({
+  onOpenAdmin,
   articles,
   forumDiscussions,
   onOpenBlog,
@@ -1052,6 +1055,13 @@ export default function Profile({
           </div>
         </section>
 
+        {currentUser.showAdminLink && (
+          <button type="button" onClick={onOpenAdmin}
+            className="mb-7 flex w-full items-center gap-3 rounded-2xl bg-primary px-5 py-4 font-bold text-white hover:bg-primary-container">
+            <ShieldCheck size={21} /> {ADMIN_COPY[language].title}
+            <ChevronRight className="ml-auto" size={18} />
+          </button>
+        )}
         {!currentUser.arrivalSuggestionDismissed && <section className="mb-7">
           <h2 className="mb-3 text-xl font-bold text-on-surface">{t("profile.dashboardTitle")}</h2>
           <div className="relative overflow-hidden rounded-2xl border border-outline-variant bg-primary text-white shadow-sm">

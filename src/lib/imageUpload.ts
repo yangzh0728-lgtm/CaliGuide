@@ -1,3 +1,4 @@
+import { prepareImageForUpload } from "./imagePrivacy";
 import { resolveApiUrl } from "./apiUrl";
 
 const MAX_IMAGE_BYTES = 8 * 1024 * 1024;
@@ -20,6 +21,7 @@ export interface UploadImagesOptions {
   attachedToId?: string;
   apiBaseUrl?: string;
   fetcher?: Fetcher;
+  prepareImage?: (file: File) => Promise<File>;
   onProgress?: (progress: { completed: number; total: number; fileName: string }) => void;
 }
 
@@ -40,7 +42,9 @@ export async function uploadImagesToR2(
   const fetcher = options.fetcher ?? fetch;
   const uploads: UploadedImage[] = [];
 
-  for (const file of files) {
+  for (const original of files) {
+    const file = await (options.prepareImage ?? prepareImageForUpload)(original);
+    validateImageFile(file);
     const uploadedImage = await uploadImageThroughBinaryServer(file, accessToken, options, fetcher).catch(async () =>
       uploadImageWithSignedUrl(file, accessToken, options, fetcher).catch(async () =>
         uploadImageThroughServer(file, accessToken, options, fetcher),

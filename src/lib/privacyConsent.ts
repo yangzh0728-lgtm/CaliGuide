@@ -4,6 +4,7 @@ import { MOVING_CHECKLIST_STORAGE_KEY } from "./movingChecklist";
 
 export const CONSENT_STORAGE_KEY = "caliguide-privacy-consent";
 export const CONSENT_VERSION = 1;
+export const FEEDBACK_POSITION_KEY = "caliguide-feedback-position";
 
 export interface OptionalConsentChoices {
   preferences: boolean;
@@ -22,6 +23,7 @@ export type ConsentSelection =
   | OptionalConsentChoices;
 
 const OPTIONAL_PREFERENCE_STORAGE_KEYS = [
+  FEEDBACK_POSITION_KEY,
   CHAT_MEMORY_STORAGE_KEY,
   MOVING_CHECKLIST_STORAGE_KEY,
   `${MOVING_CHECKLIST_STORAGE_KEY}:guest`,

@@ -45,6 +45,7 @@ import { LegalPageId } from './lib/legalContent';
 import LegalFooter from './components/LegalFooter';
 import PrivacyConsentBanner from './components/PrivacyConsentBanner';
 import PrivacyPreferencesDialog from './components/PrivacyPreferencesDialog';
+import FeedbackBox from './components/FeedbackBox';
 import { getLegalPageFromPath, getLegalPagePath } from './lib/legalRoutes';
 import {
   AppRoute,
@@ -64,6 +65,7 @@ const Forum = lazy(() => import('./pages/Forum'));
 const ForumDetail = lazy(() => import('./pages/ForumDetail'));
 const LegalPage = lazy(() => import('./pages/LegalPage'));
 const Profile = lazy(() => import('./pages/Profile'));
+const Admin = lazy(() => import('./pages/Admin'));
 const RecommendedGuides = lazy(() => import('./pages/RecommendedGuides'));
 const Donation = lazy(() => import('./pages/SupportComingSoon'));
 const Daily = lazy(() => import('./pages/Daily'));
@@ -206,6 +208,7 @@ export default function App() {
     forumDetail: t('app.title'),
     chatbot: t('app.title'),
     profile: t('app.title'),
+    admin: 'CaliGuide',
   };
 
   const openBlog = (articleId: string) => {
@@ -224,33 +227,27 @@ export default function App() {
     navigate({ page: 'forumDetail', discussionId });
   };
 
-  const addForumDiscussion = (discussion: ForumDiscussion) => {
-    setForumSyncError('');
-    setForumDiscussions((currentDiscussions) => [discussion, ...currentDiscussions]);
-    navigate({ page: 'forumDetail', discussionId: discussion.id });
+  const showPublishedPost = (remoteDiscussion: ForumDiscussion) => {
+    setForumDiscussions(current => [remoteDiscussion, ...current.filter(post => post.id !== remoteDiscussion.id)]);
+    openForumDetail(remoteDiscussion.id);
+  };
 
-    void createForumPostViaApi(supabase, {
-      id: discussion.id,
-      userId: currentUser.id,
-      author: currentUser.name,
-      avatar: getForumAvatar(currentUser.name),
-      category: discussion.category,
-      title: discussion.title,
-      body: discussion.body[0] ?? discussion.excerpt,
-      imageUrls: discussion.imageUrls ?? [],
-    })
-      .then((remoteDiscussion) => {
-        setForumDiscussions((currentDiscussions) => [
-          remoteDiscussion,
-          ...currentDiscussions.filter((currentDiscussion) => currentDiscussion.id !== discussion.id),
-        ]);
-        navigate({ page: 'forumDetail', discussionId: remoteDiscussion.id }, { replace: true });
-      })
-      .catch((error) => {
-        setForumSyncError(getUserFacingError(error, language));
-        reportClientError('forum.post.create', error);
-        console.warn('Unable to save forum post to Supabase:', error);
+  const addForumDiscussion = async (discussion: ForumDiscussion) => {
+    if (!currentUser) throw new Error('Sign in required');
+    setForumSyncError('');
+    try {
+      const remoteDiscussion = await createForumPostViaApi(supabase, {
+        id: discussion.id, userId: currentUser.id, author: currentUser.name,
+        avatar: getForumAvatar(currentUser.name), category: discussion.category,
+        title: discussion.title, body: discussion.body[0] ?? discussion.excerpt,
+        imageUrls: discussion.imageUrls ?? [],
       });
+      showPublishedPost(remoteDiscussion);
+    } catch (error) {
+      setForumSyncError(getUserFacingError(error, language));
+      reportClientError('forum.post.create', error);
+      throw error;
+    }
   };
 
   const addForumDiscussionComment = (discussionId: string, body: string) => {
@@ -593,8 +590,10 @@ export default function App() {
         />
       );
       case 'chatbot': return <Chatbot initialSessionId={selectedChatSessionId} />;
+      case 'admin': return currentUser ? <div key={currentUser.id}><Admin onPublished={showPublishedPost} /></div> : null;
       case 'profile': return (
         <Profile
+          onOpenAdmin={() => navigate({ page: 'admin' })}
           articles={localizedBlogArticles}
           forumDiscussions={forumDiscussions}
           onOpenBlog={openBlog}
@@ -643,9 +642,19 @@ export default function App() {
     navigate(getParentAppRoute(appRoute), { replace: true });
   };
 
+  const authenticationRequired = shouldRequireAuthentication(appRoute, authRequested);
+  const showAuth = isPasswordRecovery || (!currentUser && authenticationRequired);
+  // Only attach known app routes, never arbitrary URLs, queries or recovery tokens.
+  const feedbackPage = legalPage ? getLegalPagePath(legalPage)
+    : showAuth ? '/auth'
+    : typeof window !== 'undefined' && !getAppRouteFromPath(window.location.pathname) ? '/404'
+    : appRoute.page === 'forumDetail' && !forumDiscussions.some(post => post.id === appRoute.discussionId) ? '/404'
+    : getAppRoutePath(appRoute);
+
   const renderWithPrivacyControls = (content: ReactNode) => (
     <>
       {content}
+      <FeedbackBox page={feedbackPage} />
       <PrivacyConsentBanner onOpenCookieNotice={() => openLegalPage('cookies')} />
       <PrivacyPreferencesDialog />
     </>
@@ -659,15 +668,14 @@ export default function App() {
     );
   }
 
-  const authenticationRequired = shouldRequireAuthentication(appRoute, authRequested);
-
   if (isLoading && authenticationRequired && !isPasswordRecovery) {
     return renderWithPrivacyControls(
       <PageSkeleton fullScreen />,
     );
   }
 
-  if (isPasswordRecovery || (!currentUser && authenticationRequired)) {
+
+  if (showAuth) {
     return renderWithPrivacyControls(
       <Suspense fallback={<PageSkeleton fullScreen />}>
         <AuthPage
@@ -702,7 +710,7 @@ export default function App() {
     <div className="min-h-screen bg-background pb-20">
       <TopAppBar 
         title={pageTitles[currentPage]} 
-        showBack={currentPage === 'guide' || currentPage === 'blog' || currentPage === 'recommended' || currentPage === 'agencies' || currentPage === 'forumDetail'}
+        showBack={currentPage === 'admin' || currentPage === 'guide' || currentPage === 'blog' || currentPage === 'recommended' || currentPage === 'agencies' || currentPage === 'forumDetail'}
         showSignIn={!currentUser}
         onBack={handleBack}
         onSignIn={() => setAuthRequested(true)}
@@ -738,7 +746,7 @@ export default function App() {
         onCancel={() => setPendingForumDelete(null)}
         onConfirm={confirmForumDelete}
       />
-      <ProfileCompletionReminder />
+      {currentPage !== 'admin' && <ProfileCompletionReminder />}
     </div>
   );
 }

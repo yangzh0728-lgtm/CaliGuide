@@ -13,6 +13,7 @@ import {
   ImagePlus,
   Landmark,
   LoaderCircle,
+  Megaphone,
   MessageSquare,
   Plus,
   Scale,
@@ -59,7 +60,7 @@ interface StoredForumTranslation {
 interface ForumProps {
   discussions: ForumDiscussion[];
   onOpenForumDetail: (discussionId: string) => void;
-  onAddForumDiscussion: (discussion: ForumDiscussion) => void;
+  onAddForumDiscussion: (discussion: ForumDiscussion) => Promise<void>;
   onToggleUseful: (discussionId: string) => void;
   onToggleUnuseful: (discussionId: string) => void;
   onDeleteDiscussion: (discussionId: string) => void;
@@ -71,6 +72,7 @@ interface ForumProps {
 
 const topicIcons: Record<string, LucideIcon> = {
   'All Topics': Compass,
+  Announcements: Megaphone,
   Banking: Landmark,
   Housing: HomeIcon,
   Jobs: Briefcase,
@@ -265,7 +267,7 @@ export default function Forum({
         imageUrls: uploads.map((upload) => upload.publicUrl),
       });
 
-      onAddForumDiscussion(discussion);
+      await onAddForumDiscussion(discussion);
       setNewPostTitle('');
       setNewPostCategory('Housing');
       setNewPostBody('');
@@ -373,7 +375,7 @@ export default function Forum({
                 <p className="text-xs text-on-surface-variant">{featuredDiscussion.time}</p>
               </div>
             </div>
-            <span className="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-[10px] font-bold">{featuredDiscussion.category}</span>
+            <span className="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-[10px] font-bold">{categories.find(category => category.id === featuredDiscussion.category)?.label ?? featuredDiscussion.category}</span>
             {featuredDiscussion.userId === currentUserId && (
               <button
                 type="button"
@@ -498,7 +500,7 @@ export default function Forum({
             <div className="flex flex-col md:flex-row gap-4">
               <button type="button" onClick={() => onOpenForumDetail(post.id)} className="flex-1 text-left">
                 <div className="flex items-center gap-2 mb-2">
-                  <span className="bg-surface-container-high text-on-surface-variant px-2 py-1 rounded text-[10px] font-bold">{post.category}</span>
+                  <span className="bg-surface-container-high text-on-surface-variant px-2 py-1 rounded text-[10px] font-bold">{categories.find(category => category.id === post.category)?.label ?? post.category}</span>
                   <p className="text-xs text-on-surface-variant">{t('forum.postedBy')} <span className="font-bold">{post.author}</span> • {post.time}</p>
                 </div>
                 <h4 className="text-lg font-bold text-on-surface leading-tight">{translation?.title ?? post.title}</h4>
@@ -606,7 +608,7 @@ export default function Forum({
                 onChange={(event) => setNewPostCategory(event.target.value)}
                 className="h-12 w-full rounded-xl border border-outline-variant bg-white px-4 text-sm font-semibold outline-none transition-all focus:border-primary focus:ring-1 focus:ring-primary"
               >
-                {postCategories.map((category) => (
+                {postCategories.filter(category => !category.adminOnly).map((category) => (
                   <option key={category.id} value={category.id}>
                     {category.label}
                   </option>

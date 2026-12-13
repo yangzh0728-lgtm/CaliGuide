@@ -388,12 +388,17 @@ const trustDocuments: Record<LanguageCode, Record<TrustPageId, LegalDocument>> =
           ],
         },
         {
+          heading: "Our founder",
+          paragraphs: [
+            "Sam, the founder of CaliGuide, is a high school student who has lived in China, Canada, and the United States.",
+          ],
+        },
+        {
           heading: "How the project is run",
           paragraphs: [
-            "CaliGuide is an independently developed project maintained through its public GitHub repository. It is not a government agency, law firm, medical provider, financial adviser, or emergency service.",
+            "CaliGuide is an independently developed project. It is not a government agency, law firm, medical provider, financial adviser, or emergency service.",
             "The service currently has no advertising or paid placement. If sponsorships, affiliate relationships, or paid recommendations are introduced, they will be clearly disclosed.",
           ],
-          links: [{ label: "View the public repository", href: "https://github.com/yangzh0728-lgtm/CaliGuide" }],
         },
         {
           heading: "What you can expect",
@@ -459,7 +464,8 @@ const trustDocuments: Record<LanguageCode, Record<TrustPageId, LegalDocument>> =
       effectiveDate: EFFECTIVE_DATE,
       sections: [
         { heading: "我们的目标", paragraphs: ["CaliGuide 通过多语言指南、社区讨论和 AI 助手，帮助新来者了解加州日常生活。我们希望降低陌生制度的理解门槛，同时让官方来源始终便于查阅。"] },
-        { heading: "项目如何运作", paragraphs: ["CaliGuide 是一个独立开发的项目，通过公开 GitHub 仓库维护。它不是政府机构、律师事务所、医疗服务机构、财务顾问或紧急服务。", "本服务目前没有广告或付费推荐。如果未来加入赞助、联盟合作或付费推荐，我们会清楚披露。"], links: [{ label: "查看公开代码仓库", href: "https://github.com/yangzh0728-lgtm/CaliGuide" }] },
+        { heading: "关于创始人", paragraphs: ["CaliGuide 的创始人 Sam 是一名高中生，曾在中国、加拿大和美国生活。"] },
+        { heading: "项目如何运作", paragraphs: ["CaliGuide 是一个独立开发的项目。它不是政府机构、律师事务所、医疗服务机构、财务顾问或紧急服务。", "本服务目前没有广告或付费推荐。如果未来加入赞助、联盟合作或付费推荐，我们会清楚披露。"] },
         { heading: "我们的内容承诺", paragraphs: ["CaliGuide 力求清晰解释信息、引用权威来源、显示审核日期，并区分官方指南、社区经验和自动生成的回答。重要决定仍应向负责机构或合格专业人士确认。"] },
       ],
     },
@@ -491,7 +497,8 @@ const trustDocuments: Record<LanguageCode, Record<TrustPageId, LegalDocument>> =
       effectiveDate: EFFECTIVE_DATE,
       sections: [
         { heading: "我哋嘅目標", paragraphs: ["CaliGuide 透過多語言指南、社群討論同 AI 助手，幫助新嚟加州嘅人了解日常生活。我哋希望令陌生制度更易明，同時方便大家查閱官方來源。"] },
-        { heading: "項目點樣運作", paragraphs: ["CaliGuide 係獨立開發項目，透過公開 GitHub 倉庫維護。佢唔係政府機構、律師樓、醫療服務、財務顧問或者緊急服務。", "服務目前冇廣告或者付費推薦。如果將來加入贊助、聯盟合作或者付費推薦，我哋會清楚披露。"], links: [{ label: "查看公開程式碼倉庫", href: "https://github.com/yangzh0728-lgtm/CaliGuide" }] },
+        { heading: "關於創辦人", paragraphs: ["CaliGuide 嘅創辦人 Sam 係一名高中生，喺中國、加拿大同美國都住過。"] },
+        { heading: "項目點樣運作", paragraphs: ["CaliGuide 係獨立開發項目。佢唔係政府機構、律師樓、醫療服務、財務顧問或者緊急服務。", "服務目前冇廣告或者付費推薦。如果將來加入贊助、聯盟合作或者付費推薦，我哋會清楚披露。"] },
         { heading: "你可以期待乜嘢", paragraphs: ["CaliGuide 會盡力清楚解釋資料、引用權威來源、顯示覆核日期，並分清官方指引、社群經驗同自動生成答案。重要決定仍然要向相關機構或合資格專業人士確認。"] },
       ],
     },
@@ -523,7 +530,8 @@ const trustDocuments: Record<LanguageCode, Record<TrustPageId, LegalDocument>> =
       effectiveDate: EFFECTIVE_DATE,
       sections: [
         { heading: "我們的目標", paragraphs: ["CaliGuide 透過多語言指南、社群討論和 AI 助手，協助新來者瞭解加州日常生活。我們希望降低陌生制度的理解門檻，同時讓官方來源容易查閱。"] },
-        { heading: "專案如何運作", paragraphs: ["CaliGuide 是獨立開發的專案，透過公開 GitHub 儲存庫維護。它不是政府機關、律師事務所、醫療服務機構、財務顧問或緊急服務。", "本服務目前沒有廣告或付費推薦。如果未來加入贊助、聯盟合作或付費推薦，我們會清楚揭露。"], links: [{ label: "查看公開程式碼儲存庫", href: "https://github.com/yangzh0728-lgtm/CaliGuide" }] },
+        { heading: "關於創辦人", paragraphs: ["CaliGuide 的創辦人 Sam 是一名高中生，曾在中國、加拿大和美國生活。"] },
+        { heading: "專案如何運作", paragraphs: ["CaliGuide 是獨立開發的專案。它不是政府機關、律師事務所、醫療服務機構、財務顧問或緊急服務。", "本服務目前沒有廣告或付費推薦。如果未來加入贊助、聯盟合作或付費推薦，我們會清楚揭露。"] },
         { heading: "我們的內容承諾", paragraphs: ["CaliGuide 力求清楚解釋資訊、引用權威來源、顯示審核日期，並區分官方指引、社群經驗和自動生成的回答。重要決定仍應向主管機關或合格專業人士確認。"] },
       ],
     },
@@ -555,7 +563,8 @@ const trustDocuments: Record<LanguageCode, Record<TrustPageId, LegalDocument>> =
       effectiveDate: EFFECTIVE_DATE,
       sections: [
         { heading: "Nuestro propósito", paragraphs: ["CaliGuide ayuda a las personas recién llegadas a entender la vida cotidiana en California mediante guías multilingües, conversaciones comunitarias y un asistente de IA. Busca facilitar sistemas desconocidos y mantener las fuentes oficiales al alcance."] },
-        { heading: "Cómo funciona el proyecto", paragraphs: ["CaliGuide es un proyecto desarrollado de forma independiente y mantenido mediante su repositorio público de GitHub. No es una agencia pública, firma legal, proveedor médico, asesor financiero ni servicio de emergencias.", "Actualmente no contiene publicidad ni colocaciones pagadas. Si se incorporan patrocinios, afiliaciones o recomendaciones pagadas, se divulgarán claramente."], links: [{ label: "Ver el repositorio público", href: "https://github.com/yangzh0728-lgtm/CaliGuide" }] },
+        { heading: "Quién fundó CaliGuide", paragraphs: ["Sam fundó CaliGuide y actualmente cursa el bachillerato. Ha vivido en China, Canadá y Estados Unidos."] },
+        { heading: "Cómo funciona el proyecto", paragraphs: ["CaliGuide es un proyecto desarrollado de forma independiente. No es una agencia pública, firma legal, proveedor médico, asesor financiero ni servicio de emergencias.", "Actualmente no contiene publicidad ni colocaciones pagadas. Si se incorporan patrocinios, afiliaciones o recomendaciones pagadas, se divulgarán claramente."] },
         { heading: "Qué puedes esperar", paragraphs: ["CaliGuide procura explicar la información con claridad, citar fuentes autorizadas, mostrar fechas de revisión y distinguir la orientación oficial de las experiencias comunitarias y respuestas automáticas. Confirma decisiones importantes con la agencia responsable o un profesional calificado."] },
       ],
     },

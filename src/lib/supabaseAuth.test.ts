@@ -36,6 +36,7 @@ describe("supabaseAuth", () => {
 
     expect(user).toEqual({
       id: "user-1",
+      showAdminLink: false,
       name: "Maya Chen",
       email: "maya@example.com",
       avatarUrl: "https://example.com/avatar.png",

@@ -6,6 +6,7 @@ import { resolveProfileAvatar } from "./defaultAvatar";
 
 export interface SupabaseUserLike {
   id: string;
+  app_metadata?: Record<string, unknown>;
   email?: string;
   created_at?: string;
   user_metadata?: Record<string, unknown>;
@@ -64,6 +65,7 @@ export function mapSupabaseUser(input: {
 
   return {
     id: input.user.id,
+    showAdminLink: input.user.app_metadata?.caliguide_admin === true,
     name,
     email: input.user.email ?? "",
     avatarUrl,

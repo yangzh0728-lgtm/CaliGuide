@@ -3,7 +3,7 @@ begin;
 do $$
 declare target text;
 begin
-  foreach target in array array['forum_posts','forum_comments','forum_votes','forum_reports','content_reports'] loop
+  foreach target in array array['forum_posts','forum_comments','forum_votes','forum_reports','content_reports','site_feedback'] loop
     if has_table_privilege('authenticated', 'public.' || target, 'INSERT,UPDATE,DELETE')
        or has_table_privilege('anon', 'public.' || target, 'SELECT,INSERT,UPDATE,DELETE') then
       raise exception 'Unexpected browser privileges on %', target;
@@ -13,6 +13,7 @@ begin
     raise exception 'Column grant permits moderation bypass';
   end if;
   if has_table_privilege('authenticated','public.forum_reports','SELECT')
+     or has_table_privilege('authenticated','public.site_feedback','SELECT')
      or has_table_privilege('authenticated','public.content_reports','SELECT') then
     raise exception 'Browser can read moderation queues';
   end if;
@@ -44,5 +45,6 @@ do $$ begin
   if (select completed_task_ids from public.moving_checklist_progress) <> array['usps'] then raise exception 'Cross-account update succeeded'; end if;
 end $$;
 set local role service_role;
+insert into public.site_feedback(kind,message,page,language) values ('bug','Link failed','/guides','en');
 insert into public.content_reports(article_id,language,article_reviewed_at,reason) values ('category-dmv','en','2026-01-01','outdated');
 rollback;

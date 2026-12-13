@@ -1,5 +1,7 @@
 import express from "express";
 import { createDailyResourcesHandler } from "./src/lib/dailyResourcesServer";
+import { createAdminHandler } from "./src/lib/adminServer";
+import { createForumWriteHandler } from "./src/lib/forumWriteServer";
 import path from "path";
 import { mountProductionFrontend } from "./src/lib/productionFrontend";
 import { createHash } from "node:crypto";
@@ -30,8 +32,6 @@ import {
   listAllMem0Memories,
 } from "./src/lib/mem0Memory";
 import {
-  buildForumCommentInsert,
-  buildForumPostInsert,
   buildForumVoteUpsert,
 } from "./src/lib/forumSupabase";
 import { isSupabaseUuid } from "./src/lib/uuid";
@@ -60,6 +60,7 @@ import {
 import { buildSecurityHeaders } from "./src/lib/securityHeaders";
 import { normalizeClientErrorReport } from "./src/lib/clientErrorReport";
 import { createGuideReportHandler } from "./src/lib/guideReportServer";
+import { createFeedbackHandler } from "./src/lib/feedbackServer";
 
 dotenv.config();
 
@@ -101,7 +102,7 @@ async function startServer() {
     }
     next();
   });
-  app.use("/api/guides/reports", express.json({ limit: "8kb" }));
+  app.use(["/api/guides/reports", "/api/feedback"], express.json({ limit: "8kb" }));
   app.use(express.json({ limit: "16mb" }));
   app.use("/api", createApiRateLimiter({ max: 300, windowMs: 15 * 60 * 1000 }));
   app.use("/api/forum", createApiRateLimiter({ max: 90, windowMs: 5 * 60 * 1000 }));
@@ -152,6 +153,13 @@ async function startServer() {
       : null;
 
   // API routes
+  const adminHandler = createAdminHandler(supabaseAdmin, r2Config?.publicBaseUrl);
+  app.get("/api/admin/:section", adminHandler);
+  app.post("/api/admin/:section", createApiRateLimiter({ max: 60, windowMs: 5 * 60 * 1000 }), adminHandler);
+  app.post("/api/feedback",
+    createApiRateLimiter({ max: 10, windowMs: 60 * 60 * 1000 }),
+    createFeedbackHandler(supabaseAdmin),
+  );
   app.post("/api/guides/reports",
     createApiRateLimiter({ max: 10, windowMs: 60 * 60 * 1000 }),
     createGuideReportHandler(supabaseAdmin),
@@ -508,92 +516,8 @@ async function startServer() {
     });
   });
 
-  app.post("/api/forum/posts", async (req, res) => {
-    if (!supabaseAdmin) {
-      return res.status(500).json({ error: "Supabase service role must be configured" });
-    }
-
-    const authResult = await getRequestUser(req.headers.authorization, supabaseAdmin);
-    if ("error" in authResult) {
-      return res.status(authResult.status).json({ error: authResult.error });
-    }
-
-    const title = getRequiredString(req.body?.title, "Title is required");
-    const body = getRequiredString(req.body?.body, "Post body is required");
-    const category = getRequiredString(req.body?.category, "Category is required");
-    const author = getRequiredString(req.body?.author, "Author is required");
-    const avatar = getRequiredString(req.body?.avatar, "Avatar is required");
-    const clientPostId = getOptionalUuid(req.body?.id);
-    const imageUrls = getOptionalStringArray(req.body?.imageUrls);
-
-    if (title instanceof Error) return res.status(400).json({ error: title.message });
-    if (body instanceof Error) return res.status(400).json({ error: body.message });
-    if (category instanceof Error) return res.status(400).json({ error: category.message });
-    if (author instanceof Error) return res.status(400).json({ error: author.message });
-    if (avatar instanceof Error) return res.status(400).json({ error: avatar.message });
-    if (clientPostId instanceof Error) return res.status(400).json({ error: clientPostId.message });
-    if (imageUrls instanceof Error) return res.status(400).json({ error: imageUrls.message });
-
-    const { data, error } = await supabaseAdmin
-      .from("forum_posts")
-      .insert(buildForumPostInsert({
-        id: clientPostId,
-        userId: authResult.user.id,
-        author,
-        avatar,
-        category,
-        title,
-        body,
-        imageUrls,
-      }))
-      .select("*")
-      .single();
-
-    if (error) {
-      console.warn(`[forum:${authResult.user.id}] post insert failed`, error.message);
-      return res.status(500).json({ error: error.message });
-    }
-
-    res.json({ post: data });
-  });
-
-  app.post("/api/forum/comments", async (req, res) => {
-    if (!supabaseAdmin) {
-      return res.status(500).json({ error: "Supabase service role must be configured" });
-    }
-
-    const authResult = await getRequestUser(req.headers.authorization, supabaseAdmin);
-    if ("error" in authResult) {
-      return res.status(authResult.status).json({ error: authResult.error });
-    }
-
-    const postId = getRequiredString(req.body?.postId, "Post is required");
-    const body = getRequiredString(req.body?.body, "Comment body is required");
-    const author = getRequiredString(req.body?.author, "Author is required");
-    const avatar = getRequiredString(req.body?.avatar, "Avatar is required");
-
-    if (postId instanceof Error) return res.status(400).json({ error: postId.message });
-    if (body instanceof Error) return res.status(400).json({ error: body.message });
-    if (author instanceof Error) return res.status(400).json({ error: author.message });
-    if (avatar instanceof Error) return res.status(400).json({ error: avatar.message });
-
-    const { error } = await supabaseAdmin.from("forum_comments").insert(
-      buildForumCommentInsert({
-        postId,
-        userId: authResult.user.id,
-        author,
-        avatar,
-        body,
-      }),
-    );
-
-    if (error) {
-      console.warn(`[forum:${authResult.user.id}] comment insert failed`, error.message);
-      return res.status(500).json({ error: error.message });
-    }
-
-    res.json({ ok: true });
-  });
+  app.post("/api/forum/posts", createForumWriteHandler(supabaseAdmin, "post"));
+  app.post("/api/forum/comments", createForumWriteHandler(supabaseAdmin, "comment"));
 
   app.post("/api/forum/posts/delete", async (req, res) => {
     if (!supabaseAdmin) {
@@ -1221,7 +1145,7 @@ async function startServer() {
     await mountProductionFrontend(app, distPath, publicSiteOrigin);
   }
 
-  app.listen(PORT, "0.0.0.0", () => {
+  app.listen(PORT, process.env.LISTEN_HOST || "0.0.0.0", () => {
     console.log(`Server running on http://localhost:${PORT}`);
   });
 }

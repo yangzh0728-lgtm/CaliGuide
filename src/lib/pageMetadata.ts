@@ -132,6 +132,7 @@ export function buildRobotsText(siteOrigin: string) {
     "User-agent: *",
     "Allow: /",
     "Disallow: /profile",
+    "Disallow: /admin",
     "Disallow: /chatbot",
     "Disallow: /forum",
     `Sitemap: ${origin}/sitemap.xml`,

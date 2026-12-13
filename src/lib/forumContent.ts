@@ -33,12 +33,14 @@ export interface ForumDiscussion {
 }
 
 export interface ForumTopic {
+  adminOnly?: boolean;
   id: string;
   translationKey: string;
 }
 
 export const FORUM_TOPICS: ForumTopic[] = [
   { id: "All Topics", translationKey: "forum.allTopics" },
+  { id: "Announcements", translationKey: "forum.category.announcements", adminOnly: true },
   { id: "Banking", translationKey: "forum.category.banking" },
   { id: "Housing", translationKey: "forum.category.housing" },
   { id: "Jobs", translationKey: "forum.category.jobs" },

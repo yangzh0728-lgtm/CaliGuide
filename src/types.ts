@@ -1,4 +1,4 @@
-export type Page = 'donate' | 'daily' | 'home' | 'guide' | 'blog' | 'recommended' | 'agencies' | 'forum' | 'forumDetail' | 'chatbot' | 'profile';
+export type Page = 'donate' | 'daily' | 'home' | 'guide' | 'blog' | 'recommended' | 'agencies' | 'forum' | 'forumDetail' | 'chatbot' | 'profile' | 'admin';
 
 export interface Post {
   id: string;

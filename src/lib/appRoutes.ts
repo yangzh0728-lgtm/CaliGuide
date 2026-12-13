@@ -13,6 +13,7 @@ export type AppRoute =
   | { page: "forum" }
   | { page: "forumDetail"; discussionId: string }
   | { page: "chatbot" }
+  | { page: "admin" }
   | { page: "profile" };
 
 export const GUIDE_SLUG_BY_ID: Record<string, string> = {
@@ -96,6 +97,7 @@ export function getAppRouteFromPath(pathname: string): AppRoute | null {
   if (normalizedPath === "/profile") {
     return { page: "profile" };
   }
+  if (normalizedPath === "/admin") return { page: "admin" };
 
   return null;
 }
@@ -127,6 +129,8 @@ export function getAppRoutePath(route: AppRoute) {
       return "/chatbot";
     case "profile":
       return "/profile";
+    case "admin":
+      return "/admin";
   }
 }
 
@@ -142,6 +146,8 @@ export function shouldRequireAuthentication(route: AppRoute, accountActionReques
 
 export function getParentAppRoute(route: AppRoute): AppRoute {
   switch (route.page) {
+    case "admin":
+      return { page: "profile" };
     case "blog":
       return { page: "recommended" };
     case "agencies":

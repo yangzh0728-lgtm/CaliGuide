@@ -19,6 +19,7 @@ import { ForumReportButton } from "../components/ForumReportButton";
 import {
   ForumDiscussion,
   getForumReplyCount,
+  FORUM_TOPICS,
   getUnusefulCount,
   getUsefulCount,
   isUnusefulByUser,
@@ -229,7 +230,7 @@ export default function ForumDetail({
 
         <div className="mb-4 flex flex-wrap gap-2">
           <span className="rounded-full bg-secondary-container px-3 py-1 text-xs font-bold text-on-secondary-container">
-            {discussion.category}
+            {t(FORUM_TOPICS.find(topic => topic.id === discussion.category)?.translationKey ?? discussion.category)}
           </span>
           {discussion.tags.map((tag) => (
             <span
@@ -252,9 +253,9 @@ export default function ForumDetail({
         <h1 className="text-3xl font-bold leading-tight text-on-surface">
           {postTranslation?.title ?? discussion.title}
         </h1>
-        <p className="mt-3 text-sm leading-relaxed text-on-surface-variant">
+        {discussion.excerpt !== discussion.body[0] && <p className="mt-3 text-sm leading-relaxed text-on-surface-variant">
           {postTranslation?.excerpt ?? discussion.excerpt}
-        </p>
+        </p>}
 
         {!!discussion.imageUrls?.length && (
           <section className="mt-5 rounded-2xl border border-outline-variant bg-white p-3 shadow-sm">
@@ -338,7 +339,7 @@ export default function ForumDetail({
 
       <section className="px-4 text-base leading-7 text-on-surface">
         {(postTranslation?.body ?? discussion.body).map((paragraph, index) => (
-          <p key={index} className="mb-5">
+          <p key={index} className="mb-5 whitespace-pre-wrap [overflow-wrap:anywhere]">
             {paragraph}
           </p>
         ))}

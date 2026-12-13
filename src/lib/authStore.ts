@@ -8,6 +8,7 @@ export type ArrivalStatusOption = "planning" | "arrived" | "long_term_resident";
 
 export interface AuthUser {
   id: string;
+  showAdminLink?: boolean;
   name: string;
   email: string;
   avatarUrl: string;

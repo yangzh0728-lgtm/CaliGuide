@@ -208,6 +208,7 @@ export const translations: Record<LanguageCode, TranslationTable> = {
     "forum.readGuide": "Read Guide",
     "forum.postedBy": "Posted by",
     "forum.replies": "Replies",
+    "forum.category.announcements": "#Announcements",
     "forum.category.banking": "#Banking",
     "forum.category.housing": "#Housing",
     "forum.category.jobs": "#Jobs",
@@ -472,6 +473,7 @@ export const translations: Record<LanguageCode, TranslationTable> = {
     "forum.readGuide": "阅读指南",
     "forum.postedBy": "发布者",
     "forum.replies": "回复",
+    "forum.category.announcements": "#官方公告",
     "forum.category.banking": "#银行",
     "forum.category.housing": "#住房",
     "forum.category.jobs": "#工作",
@@ -740,6 +742,7 @@ translations.yue = {
   "forum.readGuide": "閱讀指南",
   "forum.postedBy": "發布者",
   "forum.replies": "回覆",
+  "forum.category.announcements": "#官方公告",
   "forum.category.banking": "#銀行",
   "forum.category.housing": "#住屋",
   "forum.category.jobs": "#工作",
@@ -1005,6 +1008,7 @@ translations["zh-TW"] = {
   "forum.readGuide": "閱讀指南",
   "forum.postedBy": "發布者",
   "forum.replies": "回覆",
+  "forum.category.announcements": "#官方公告",
   "forum.category.banking": "#銀行",
   "forum.category.housing": "#住房",
   "forum.category.jobs": "#工作",
@@ -1269,6 +1273,7 @@ translations.es = {
   "forum.readGuide": "Leer guía",
   "forum.postedBy": "Publicado por",
   "forum.replies": "Respuestas",
+  "forum.category.announcements": "#Anuncios oficiales",
   "forum.category.banking": "#Banca",
   "forum.category.housing": "#Vivienda",
   "forum.category.jobs": "#Empleo",
@@ -2253,5 +2258,66 @@ export function isLanguageCode(value: string | null): value is LanguageCode {
 export function translate(language: LanguageCode, key: TranslationKey) {
   return translations[language][key] ?? translations.en[key];
 }
+
+Object.assign(translations["en"], {
+  "forum.titleLabel": "Title",
+  "forum.topicLabel": "Topic",
+  "forum.detailsLabel": "Details",
+  "forum.imagesLabel": "Images",
+  "forum.posting": "Posting…",
+  "forum.sensitiveWarning": "This may contain private identification numbers. Redact them before posting publicly.",
+  "forum.redact": "Redact numbers",
+  "upload.privacy": "Cover document numbers and addresses before sharing. GPS metadata is removed from uploaded photos.",
+  "page.notFound": "Page not found",
+});
+
+Object.assign(translations["zh-CN"], {
+  "forum.titleLabel": "标题",
+  "forum.topicLabel": "主题",
+  "forum.detailsLabel": "详细内容",
+  "forum.imagesLabel": "图片",
+  "forum.posting": "正在发布…",
+  "forum.sensitiveWarning": "内容可能包含私人证件号码。公开发布前请先打码。",
+  "forum.redact": "一键打码",
+  "upload.privacy": "分享前请遮住证件号码和地址。上传照片会移除 GPS 等元数据。",
+  "page.notFound": "找不到这个页面",
+});
+
+Object.assign(translations["zh-TW"], {
+  "forum.titleLabel": "標題",
+  "forum.topicLabel": "主題",
+  "forum.detailsLabel": "詳細內容",
+  "forum.imagesLabel": "圖片",
+  "forum.posting": "正在發布…",
+  "forum.sensitiveWarning": "內容可能包含私人證件號碼。公開發布前請先遮蔽。",
+  "forum.redact": "遮蔽號碼",
+  "upload.privacy": "分享前請遮住證件號碼和地址。上傳照片會移除 GPS 等中繼資料。",
+  "page.notFound": "找不到這個頁面",
+});
+
+Object.assign(translations["yue"], {
+  "forum.titleLabel": "標題",
+  "forum.topicLabel": "主題",
+  "forum.detailsLabel": "詳細內容",
+  "forum.imagesLabel": "圖片",
+  "forum.posting": "發布緊…",
+  "forum.sensitiveWarning": "內容可能有私人證件號碼。公開發布之前請先遮住。",
+  "forum.redact": "遮住號碼",
+  "upload.privacy": "分享之前請遮住證件號碼同地址。上傳相片會移除 GPS 等中繼資料。",
+  "page.notFound": "搵唔到呢個頁面",
+});
+
+Object.assign(translations["es"], {
+  "forum.titleLabel": "Título",
+  "forum.topicLabel": "Tema",
+  "forum.detailsLabel": "Detalles",
+  "forum.imagesLabel": "Imágenes",
+  "forum.posting": "Publicando…",
+  "forum.sensitiveWarning": "El texto puede contener números de identificación privados. Ocúltalos antes de publicar.",
+  "forum.redact": "Ocultar números",
+  "upload.privacy": "Oculta números de documentos y domicilios antes de compartir. Se eliminan los metadatos GPS de las fotos.",
+  "page.notFound": "Página no encontrada",
+});
+
 
 for (const [language, label] of Object.entries({en: 'Daily', 'zh-CN': '日常', 'zh-TW': '日常', yue: '日常', es: 'Diario'})) translations[language as LanguageCode]['nav.daily'] = label;

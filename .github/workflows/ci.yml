@@ -55,6 +55,7 @@ jobs:
           psql -v ON_ERROR_STOP=1 -f supabase/harden-moderation-permissions.sql
           psql -v ON_ERROR_STOP=1 -f supabase/harden-internal-functions.sql
           psql -v ON_ERROR_STOP=1 -f supabase/content-reports.sql
+          psql -v ON_ERROR_STOP=1 -f supabase/site-feedback.sql
           psql -v ON_ERROR_STOP=1 -f supabase/moving-checklist-progress.sql
           psql -v ON_ERROR_STOP=1 -f supabase/tests/permissions-assertions.sql
 

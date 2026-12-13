@@ -35,6 +35,24 @@ describe("legal content", () => {
     }
   });
 
+  test("introduces Sam on the About page in every language", () => {
+    for (const language of languages) {
+      const about = getLegalDocument("about", language);
+      const bio = about.sections.flatMap(section => section.paragraphs).find(text => text.includes("Sam"));
+      expect(bio).toBeTruthy();
+      if (language === "en") {
+        expect(bio).toContain("high school student");
+        expect(bio).toContain("China, Canada, and the United States");
+      }
+    }
+  });
+
+  test("keeps GitHub references and links off the About page in every language", () => {
+    for (const language of languages) {
+      expect(JSON.stringify(getLegalDocument("about", language))).not.toMatch(/github/i);
+    }
+  });
+
   test("explains ownership, editorial standards, and support channels", () => {
     const aboutText = JSON.stringify(getLegalDocument("about", "en"));
     const editorialText = JSON.stringify(getLegalDocument("editorial", "en"));

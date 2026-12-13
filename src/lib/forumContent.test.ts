@@ -198,6 +198,7 @@ describe("forumContent", () => {
   it("covers expanded forum topics in data and filters", () => {
     expect(FORUM_TOPICS.map((topic) => topic.id)).toEqual([
       "All Topics",
+      "Announcements",
       "Banking",
       "Housing",
       "Jobs",
