@@ -36,6 +36,13 @@ test('Arboretum member eligibility and 12+ recommended age survive',async()=>{
  const [r]=await adapter.parseArboretumEvents(arb('Member Workshop'),ctx(arbDetail('For Garden Sustainers and above. Recommended for ages 12 and up.','Free for members only.','Member Workshop')),now);
  expect(r.eligibility).toContain('Garden Sustainers');expect(r.event?.audiences).not.toContain('all-ages');expect(r.event?.ageLabel).toContain('12');expect(r.event?.priceKind).toBe('mixed');
 });
+test('Arboretum keeps membership restrictions stated separately from the cost',async()=>{
+ const restriction='This event is for Arboretum Members and Pasadena Audubon Society Members only.';
+ const [row]=await adapter.parseArboretumEvents(arb(),ctx(arbDetail(restriction,'Free for attendees. Preregistration is required.')),now);
+ expect(row.event?.priceKind).toBe('mixed');
+ expect(row.eligibility).toContain('Pasadena Audubon Society Members');
+ expect(row.event?.booking).toBe('required');
+});
 test('Arboretum refuses wrong date, malformed time and offsite or virtual venues',async()=>{
  await expect(adapter.parseArboretumEvents(arb(),ctx(arbDetail().replace('November 22','November 23')),now)).rejects.toThrow('conflict');
  await expect(adapter.parseArboretumEvents(arb().replace('rel="2026-11-22"','rel="2026-11-23"'),ctx(arbDetail()),now)).rejects.toThrow('conflict');
@@ -46,6 +53,12 @@ test('refund or future-weather cancellation policies do not cancel scheduled eve
  const [r]=await adapter.parseArboretumEvents(arb(),ctx(arbDetail('Cancellation & Refund Policy. Event will be cancelled due to weather related concerns and participants will be notified.')),now);
  expect(r.event?.status).toBe('scheduled');
  const [closed]=await adapter.parseArboretumEvents(arb(),ctx(arbDetail('Registration is closed.')),now);expect(closed.event?.status).toBe('registration_closed');
+});
+test('Arboretum omits a reversed official time and keeps the other sessions',async()=>{
+ const invalid=arb('Storytime','11:30AM - 11:00AM:').replace('nature-class','storytime');
+ const detail=arbDetail(undefined,undefined,'Storytime').replace('9:15AM - 10:15AM','11:30AM - 11:00AM');
+ const rows=await adapter.parseArboretumEvents(invalid+arb(),{get:async url=>({body:url.includes('/storytime/')?detail:arbDetail()})},now);
+ expect(rows.map(row=>row.title)).toEqual(['Nature Class']);
 });
 test('bounded detail requests and past events do not get fetched',async()=>{
  let fetched=0;const context={get:async()=>{fetched++;return {body:chabotDetail()}}};
@@ -71,4 +84,19 @@ test('registered new sources publish scheduled rows and expire after 48 hours',a
  const records=[...a,...b].map(r=>finalize(r,{fetchedAt:now.toISOString(),today:'2026-11-20'}));
  expect(buildDailySnapshot(records,now).records).toHaveLength(2);
  expect(buildDailySnapshot(records,new Date(now.getTime()+48*3600000)).records).toHaveLength(0);
+});
+
+test('Arboretum follows the linked next month when the current calendar runs out',async()=>{
+ const nav='<a class="cal-nav cal-right" href="/calendar/2026/12">Next Month</a>';
+ const upcoming=arb("Children's Storytime").replaceAll('2026-11-22','2026-12-06');
+ const detail=arbDetail(undefined,undefined,'Children’s Storytime').replace('November 22','December 6');
+ const calls:string[]=[];
+ const rows=await adapter.parseArboretumEvents(nav+arb(),{get:async url=>{
+  calls.push(url);return {body:url.endsWith('/calendar/2026/12')?upcoming:detail};
+ }},new Date('2026-11-29T16:00:00Z'));
+ expect(calls).toEqual(['https://arboretum.org/calendar/2026/12','https://arboretum.org/events/nature-class/2026-12-06']);
+ expect(rows.map(r=>r.event?.date)).toEqual(['2026-12-06']);
+ for(const invalid of ['https://example.org/calendar/2026/12','/calendar/2027/12']){
+  await expect(adapter.parseArboretumEvents(nav.replace('/calendar/2026/12',invalid)+arb(),ctx(detail),now)).rejects.toThrow();
+ }
 });

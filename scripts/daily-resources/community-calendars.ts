@@ -42,8 +42,8 @@ export async function parseLaCountyData(body:string,now=new Date()):Promise<Reso
   if(!r||typeof r!=='object')throw new Error('LA County event malformed');
   // The official frontend shows these as old rescheduled entries; do not publish the old slot.
   if(String(r.private_event)!=='0'||r.event_type!=='INPERSON'||['2','3'].includes(String(r.changed)))continue;
-  if(!/^\d+$/.test(String(r.id))||!r.title||!r.library||!Array.isArray(r.agesArray))throw new Error('LA County event identity missing');
   if(r.venue_type==='external')continue; // External addresses require separate regional validation.
+  if(!/^\d+$/.test(String(r.id))||!r.title||!r.library||!Array.isArray(r.agesArray))throw new Error('LA County event identity missing');
   const url=official(r.url,communityUrls.laCounty,/^\/event\/\d+$/);if(!url.endsWith('/'+r.id))throw new Error('LA County event ID conflict');
   const start=localStamp(r.event_start),end=localStamp(r.event_end);
   if(Date.parse(end)<=Date.parse(start))throw new Error('LA County reversed times');
@@ -107,9 +107,12 @@ export async function parsePresidioDetail(body:string,url:string):Promise<Resour
  const parking=blocks(p).filter(b=>b.acf_fc_layout==='shuttle_routes_maps').flatMap(b=>b.data.shuttle_routes_maps.content_block??[]).filter(b=>b.content_block_heading==='Parking').map(b=>plainText(b.content_block_body??'')).join('\n');
  const e=base(day,`Presidio, San Francisco · ${plainText(t.event_location??'')||'具体集合地点请查看主办方说明'}`);
  e.startsAt=start;e.endsAt=end;e.endDate=endDay;e.timeLabel=`${day} ${t.event_start_time} – ${t.event_end_time} (America/Los_Angeles)`;
- e.ageLabel=plainText(t.event_age_guidance??'')||'来源未注明适合年龄';e.audiences=/all ages/i.test(e.ageLabel)?['all-ages']:audience(e.ageLabel);
+ const volunteerAge=description.match(/^All ages are welcome at this volunteer program[!.]/im)?.[0];
+ e.ageLabel=plainText(t.event_age_guidance??'')||volunteerAge||'来源未注明适合年龄';e.audiences=/all ages/i.test(e.ageLabel)?['all-ages']:audience(e.ageLabel);
  // Never interpret "all experience levels" as all ages.
- price(e,plainText(t.event_price??''));e.booking=booking(description);if(e.booking==='unknown'&&/register|tickets/i.test(t.register_cta_title??''))e.booking='recommended';e.status=status(t.heading+'\n'+description);
+ const publicAdmission=/^This event is free and open to the public(?:, but registration is required)?[.!]/im.test(description);
+ price(e,plainText(t.event_price??'')||(publicAdmission?'Free':''));
+ e.booking=booking(description);if(e.booking==='unknown'&&/register|tickets/i.test(t.register_cta_title??''))e.booking='recommended';e.status=status(t.heading+'\n'+description);
  let sessions=[e];
  if(p.same_day_recurring){
   const repeat=p.same_day_recurring,duration=description.match(/\b(\d+)-minute (?:talk|program|tour)/i);

@@ -87,6 +87,9 @@ export async function parseSkirballEvents(body:string,context?:EventContext,now=
    const copy=await text(html,'article.view-mode--full .field-body'),paragraphs=await texts(html,'article.view-mode--full .admission p, article.view-mode--full .admission li'),price=paragraphs.join('\n');
    if(!paragraphs.length||!/2701 N\. Sepulveda Blvd\.?[\s·,]*Los Angeles, CA 90049/.test(await text(html,'footer')))throw new Error('Skirball admission or venue missing');
    if(/\b(?:online|zoom|offsite|off-site|virtual)\b/i.test(r.when+' '+copy))continue;
+   // A term heading alone cannot identify which in-person or online group a listing represents.
+   const termOnly=/^[A-Z][a-z]+ 20\d{2}\s*[–—-]\s*[A-Z][a-z]+ 20\d{2}$/.test(compact(r.when));
+   if(termOnly && /\bIN PERSON\b/i.test(detailDates.join(' ')) && /\bONLINE\b/i.test(detailDates.join(' ')))continue;
    // Attendance in an already-running course needs confirmation; never imply buying one listed session.
    const course=/\d+ sessions/i.test(price),label=occurrenceLabel(r.when,day);
    for(const [start,end] of spans(label,day)){
@@ -117,7 +120,8 @@ export async function parseCuriodysseyEvents(body:string,context?:EventContext,n
  if(!found.length||found.length>30)throw new Error('CuriOdyssey visible calendar structure changed');
  const rows:Resource[]=[],seen=new Set<string>(),programs=new Map<string,string>();let fetched=0;
  for(const r of found){
-  // Operating hours and partial exhibit closures are not activities.
+  // The U.S. Holidays series lists museum opening hours alongside programs.
+  if(r.title==='Open Martin Luther King, Jr. Day')continue;
   if(/\bclosed\b|\bclosure\b|\b(?:general admission|winter|summer|opening) hours\b/i.test(r.title))continue;
   const url=official(r.url,'curiodyssey.org',/^\/event\/[a-z0-9-]+\/(?:\d{4}-\d{2}-\d{2}\/)?$/),day=date(r.day);if(day<dailyLocalDate(now)||fetched>=12)continue;
   if(seen.has(url))throw new Error('Duplicate CuriOdyssey event');seen.add(url);fetched++;
@@ -133,6 +137,12 @@ export async function parseCuriodysseyEvents(body:string,context?:EventContext,n
   const root='div[id^="post-"].tribe_events',copy=(await texts(html,`${root} > p`)).map(compact).filter(Boolean).join('\n');
   const cost=await text(html,`${root} .tribe-block__event-price__cost`),costNote=await text(html,`${root} .tribe-block__event-price__description`);
   if(compact(r.price??'')!==cost)throw new Error('CuriOdyssey price conflict');
+  if(/\bRSVP is required\b/i.test(copy)&&/\bticketing for this event will be available\b/i.test(copy)){
+   console.warn(`Skipping CuriOdyssey event awaiting ticket release: ${url}`);
+   continue;
+  }
+  // The museum's street address does not identify a meeting point in the wetlands.
+  if(/\bhike through Coyote Point[’']s wetlands\b/i.test(copy))continue;
   let programCopy='',venueCopy=copy;
   const links=(await select(html,`${root} .tribe-block__event-website a`)).map(r=>r.attrs.href).filter((s):s is string=>Boolean(s));
   if(links.length>1)throw new Error('CuriOdyssey program link structure changed');

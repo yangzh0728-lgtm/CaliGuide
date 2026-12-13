@@ -64,9 +64,21 @@ async function parseDetail(h:string,listed:Record<string,string>,kind:'la'|'sf',
  const url=official(listed.url,kind),prefix=kind==='la'?'.module-intro':'.eventcard-wrapper-text';
  const title=await text(h,`${prefix} h1`),canonical=(await select(h,'link[rel="canonical"]'))[0]?.attrs.href;
  const data=await metadata(h);
+ // SFMOMA sometimes combines multiple individually timed dates on one detail page.
+ // Keep these outside the single-session adapter even when the heading contains line breaks.
+ if(kind==='sf' && canonical===url && data.url===url && data.endDate &&
+    data.startDate.slice(0,10)!==data.endDate.slice(0,10)){
+  const dateLabel=await text(h,'.eventcard-wrapper-text-date');
+  const datedLines=dateLabel.match(/\b(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),\s+[A-Za-z]+\s+\d{1,2}\b/g);
+  if(datedLines && datedLines.length>1)return null;
+ }
  const short=listed.title.endsWith('...')?listed.title.slice(0,-3).trim():null;
  const listedMatches=identity(title)===identity(listed.title)||kind==='la'&&short!==null&&short.length>=30&&identity(title).startsWith(identity(short));
  if(!listedMatches||canonical!==url||data.url!==url||identity(data.name)!==identity(title))throw new Error('Art list/detail identity conflict');
+ const copy=plainText((await select(h,kind==='la'?'.module-intro .field--name-body':'main .wysiwygmodule-content')).map(r=>r.text).join('\n'));
+ if(!copy)throw new Error('Art event description missing');
+ // The organizer's default museum address can also appear on off-site and online screenings.
+ if(kind==='la' && /(?:will take place|will be held|takes place) at an off[- ]site|you will receive a link to view the film/i.test(copy))return null;
  const address=data.location?.address;
  const venueConflict=kind==='sf'&&data.location?.name==='Virtual'&&data.location?.['@type']==='VirtualLocation';
  if(!venueConflict&&data.location?.name!==(kind==='la'?'LACMA':'SFMOMA')||address?.addressLocality!==(kind==='la'?'Los Angeles':'San Francisco')||address?.addressRegion!=='CA'||!(kind==='la'?/^5905 Wilshire Blvd\.?$/:/^151 (?:3rd\.? Street|Third St\.?)$/).test(address?.streetAddress??''))throw new Error('Art physical venue conflict');
@@ -75,11 +87,20 @@ async function parseDetail(h:string,listed:Record<string,string>,kind:'la'|'sf',
   const items=(await select(h,'.module-intro ul[aria-label="Event details"] li')).map(r=>compact(r.text));
   const field=(name:string)=>items.find(v=>v.startsWith(name+':'))?.slice(name.length+1).trim()??'';
   const dated=(await select(h,'.module-intro time',['datetime']));if(dated.length!==1)throw new Error('LACMA visible date structure changed');
+  // A date range without session hours cannot establish an individual visit time.
+  if(!field('Time') && /^[A-Za-z]+ \d{1,2}, 20\d{2}\s*[–—]\s*[A-Za-z]+ \d{1,2}, 20\d{2}$/.test(compact(dated[0].text)))return null;
   const datetime=dated[0].attrs.datetime??'';day=date(datetime.slice(0,10));timeLabel=field('Time');[start,end]=times(timeLabel,day);
   if(visibleDay(dated[0].text)!==day||datetime!==start)throw new Error('LACMA visible date/time conflict');
-  const structured=compact(data.startDate).match(/^\w+, (\d{2})\/(\d{2})\/(20\d{2}) - (\d{2}:\d{2}) - \w+, (\d{2})\/(\d{2})\/(20\d{2}) - (\d{2}:\d{2})$/);
-  if(!structured||`${structured[3]}-${structured[1]}-${structured[2]}`!==day||`${structured[7]}-${structured[5]}-${structured[6]}`!==day||losAngelesTime(day,structured[4])!==start||losAngelesTime(day,structured[8])!==end)throw new Error('LACMA structured date/time conflict');
-  const [ld,lt]=listed.label.split('|');if(visibleDay(ld,day.slice(0,4))!==day||times(lt,day)[0]!==start)throw new Error('LACMA list/detail date/time conflict');
+  const stamp = /^(?:\w+), (\d{2})\/(\d{2})\/(20\d{2}) - (\d{2}:\d{2})$/;
+  const parts = compact(data.startDate).split(/ - (?=\w+, )/);
+  const expected = end ? [start, end] : [start];
+  const matchesTime = (part: string, index: number) => {
+   const match = stamp.exec(part);
+   return match && day === `${match[3]}-${match[1]}-${match[2]}` && losAngelesTime(day,match[4]) === expected[index];
+  };
+  if(parts.length!==expected.length || !parts.every(matchesTime) || (data.endDate && data.endDate!==end))throw new Error('LACMA structured date/time conflict');
+  const [ld,lt]=listed.label.split('|');const [listStart,listEnd]=times(lt,day);
+  if(visibleDay(ld,day.slice(0,4))!==day||listStart!==start||(listEnd && listEnd!==end))throw new Error('LACMA list/detail date/time conflict');
   price=field('Price');venue=field('Location')||listed.venue||'LACMA';
  }else{
   const label=await text(h,'.eventcard-wrapper-text-date');
@@ -93,8 +114,6 @@ async function parseDetail(h:string,listed:Record<string,string>,kind:'la'|'sf',
   if(!/^(Floor [1-7],|Museumwide$)/.test(venue))throw new Error('SFMOMA physical venue requires review');
  }
  if(/\bonline\b|zoom|San Diego|New York/i.test(venue))throw new Error('Art physical venue requires review');
- const copy=plainText((await select(h,kind==='la'?'.module-intro .field--name-body':'main .wysiwygmodule-content')).map(r=>r.text).join('\n'));
- if(!copy)throw new Error('Art event description missing');
  const e:DailyEvent={date:day,startsAt:start,endsAt:end,timeLabel,venue:`${kind==='la'?'LACMA':'SFMOMA'} · ${venue} · ${address.streetAddress}, ${address.addressLocality}, CA`,audiences:['unspecified'],ageLabel:'来源未注明适合年龄',priceKind:'unknown',priceLabel:'来源未注明',booking:'unknown',status:'scheduled'};
  conditions(e,title,copy,price,await text(h,kind==='la'?'.module-intro .lacma-button':'.eventcard-wrapper-text a:not(.share--links-link)'));
  if(/EventCancelled$/.test(data.eventStatus??''))e.status='cancelled';

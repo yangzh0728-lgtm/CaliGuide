@@ -19,6 +19,11 @@ const dd=()=>detail('For children ages 2–5. Included with admission or members
 test('Descanso preserves age range and admission requirement',async()=>{const [r]=await parseDescansoEvents(month+dcard(),ctx(dd()),now);expect(r.regions).toEqual(['los-angeles']);expect(r.event?.audiences).toEqual(['children']);expect(r.event?.ageLabel).toContain('2–5');expect(r.event?.priceKind).not.toBe('free');});
 test('Descanso next occurrence only; no inferred recurrence',async()=>{let calls=0;const rows=await parseDescansoEvents(month+dcard()+dcard(du.replace('12-05','12-06'),'Nature','2026-12-06'),{get:async()=>{calls++;return {body:dd()};}},now);expect(rows).toHaveLength(1);expect(calls).toBe(1);});
 test('Descanso mismatching listed time fails',async()=>{await expect(parseDescansoEvents(month+dcard().replace('10:30 am','11:30 am'),ctx(dd()),now)).rejects.toThrow();});
+test('Descanso keeps confirmed sessions when another listing only supplies a start',async()=>{
+ const yoga=dcard(du.replace('/nature/','/yoga/'),'Drop-in Yoga').replace('10:30 am - 12:30 pm','10:00 am');
+ const rows=await parseDescansoEvents(month+yoga+dcard(),ctx(dd()),now);
+ expect(rows.map(row=>row.title)).toEqual(['Nature']);
+});
 test('Descanso only follows expected next month on official host',async()=>{await expect(parseDescansoEvents(month+dcard()+'<a class="tribe-events-c-nav__next" href="https://www.descansogardens.org/events/month/2027-11/">Next</a>',ctx(dd()),now)).rejects.toThrow();});
 test('explicit multi-day season keeps date range and actual schedule without invented sessions',async()=>{const h=detail('Light show starts 30 minutes after sunset.','Free').replace('class="tribe-events-start-time" title="2026-12-05">10:30 am - 12:30 pm','class="tribe-events-end-date" title="2027-01-30">January 30, 2027');const [r]=await parseGggpEvents(card(url,'Garden art','December 5 - January 30, 2027'),ctx(h),now);expect(r.event?.endDate).toBe('2027-01-30');expect(r.event?.startsAt).toBeNull();expect(r.event?.timeLabel).toContain('after sunset');});
 test('Descanso numbered occurrence stays official and specific',async()=>{const u=du+'1/';const [r]=await parseDescansoEvents(month+dcard(u),ctx(dd().replace(du,u)),now);expect(r.sourceUrl).toBe(u);});
@@ -38,3 +43,15 @@ test('new sources publish by region, expire at event end/48h and exclude sold-ou
 });
 test('end date text must match its machine-readable date',async()=>{const h=detail('After sunset.','Free').replace('class="tribe-events-start-time" title="2026-12-05">10:30 am - 12:30 pm','class="tribe-events-end-date" title="2027-02-28">January 30, 2027');await expect(parseGggpEvents(card(url,'Garden art','December 5 - January 30, 2027'),ctx(h),now)).rejects.toThrow();});
 test('no RSVP needed and no advance registration needed are explicitly not required',async()=>{for(const phrase of ['Drop-in program, no RSVP needed.','No advance registration needed.'])expect((await parseGggpEvents(card(),ctx(detail(phrase)),now))[0].event?.booking).toBe('not_required');});
+
+test('GGGP distinguishes shopping inventory from the event audience and membership discount',async()=>{
+ const copy='Browse books for all ages. Membership card must be present for discount. No admission required to browse and visit our Bookstore and Plant Shop.';
+ const [row]=await parseGggpEvents(card(),ctx(detail(copy,'Free')),now);
+ expect(row.event?.audiences).toEqual(['unspecified']);
+ expect(row.event?.priceLabel).toContain('浏览免费');
+ expect(row.eligibility).toContain('会员卡');
+ const [kids]=await parseGggpEvents(card(),ctx(detail('Children of all ages are welcome.')),now);
+ expect(kids.event?.audiences).not.toContain('all-ages');
+ const [open]=await parseGggpEvents(card(),ctx(detail('Participants of all ages are welcome.')),now);
+ expect(open.event?.audiences).toEqual(['all-ages']);
+});

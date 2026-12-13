@@ -12,6 +12,10 @@ const parks=`<div class="collection-card--event"><a class="collection-card__link
 test('park calendar uses source UTC, keeps fee and age unknown, and exposes only official registration links',async()=>{
  const [r]=await parseEastBayParks(parks);expect(r.event?.date).toBe('2026-11-13');expect(r.event?.startsAt).toBe('2026-11-13T18:00:00Z');expect(r.event?.audiences).toEqual(['unspecified']);expect(r.event?.priceKind).toBe('unknown');expect(r.event?.booking).toBe('not_required');expect(r.sourceUrl).toBe('https://www.ebparks.org/calendar');expect(r.redemptionUrl).toContain('/ebparks/Activity_Search/60788');
  await expect(parseEastBayParks(parks.replace('apm.activecommunities.com','evil.example'))).rejects.toThrow();
+ const newUrl='https://anc.apm.activecommunities.com/ebparks/activity/search/detail/61417';
+ const newCard=parks.replace('https://apm.activecommunities.com/ebparks/Activity_Search/60788',newUrl);
+ expect((await parseEastBayParks(newCard))[0].redemptionUrl).toBe(newUrl);
+ await expect(parseEastBayParks(newCard.replace('/ebparks/','/other/'))).rejects.toThrow();
  await expect(parseEastBayParks(parks.replace('2026-11-13T18:00:00Z','bad-date'))).rejects.toThrow();
 });
 const museum=`<div class="events-main-list-day"><h2 class="bc-f-month-heading">November 2026</h2><div class="events-main-list-day__date"><div data-month="November">November</div><div class="bc-f-display">13</div></div><div class="bc-c-callout-sm-horz--calendar"><a class="bc-c-callout-sm-horz__block-link" href="/calendar/orcas"><span class="bc-u-tag">nhm</span><span class="bc-u-callout-label">Kids &amp; Family</span><span class="bc-u-callout-label">Adults</span><h3 class="bc-f-teaser-title">Orcas</h3><div class="bc-time-lower--container"><ul><li>9:30 am</li></ul><div class="bc-f-special-notes-description">Open 9:30 am–5 pm</div></div></a></div></div>`;
@@ -55,4 +59,15 @@ test('LAPL permits only the verified MakerSpace alias and checks its dated sched
  await expect(parseLaplEvents(html,{get:async()=>({body:detail.replace('11/16/2026','11/17/2026')})})).rejects.toThrow();
  await expect(parseLaplEvents(html.replace('/MonthlyMakerSpace','/UnreviewedAlias'))).rejects.toThrow();
  await expect(parseLaplEvents(html.replace('/MonthlyMakerSpace','https://evil.example/MonthlyMakerSpace'))).rejects.toThrow();
+});
+
+test('LAPL reads official numeric event links and only publishes the listed occurrence',async()=>{
+ const url='https://www.lapl.org/event/13100';
+ const card=lapl.replace('/events/music-day',url).replace('Music Day','Student Zone Homework Help').replace('An interactive program for all ages. Registration required.','Homework help for grades K–12.');
+ const detail='<h1>Student Zone Homework Help</h1><div class="p-event__tags__items"><a href="/events/search?audience=1">Teens</a></div>';
+ const [row]=await parseLaplEvents(card,{get:async requested=>{expect(requested).toBe(url);return {body:detail};}});
+ expect(row.sourceUrl).toBe(url);expect(row.event?.date).toBe('2026-11-14');expect(row.event?.audiences).toEqual(['teens']);
+ const spanish='https://www.lapl.org/es/events/la-care-and-blue-shield-community-resource-center';
+ expect((await parseLaplEvents(card.replace(url,spanish)))[0].sourceUrl).toBe(spanish);
+ for(const invalid of ['https://example.com/event/13100','/event/admin','/event/13100/extra','/es/admin/content'])await expect(parseLaplEvents(card.replace(url,invalid))).rejects.toThrow('Unexpected calendar event URL');
 });

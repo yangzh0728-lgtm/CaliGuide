@@ -1,3 +1,7 @@
+import {proSources} from './pro-games';
+import {sportsUrls,parseJuniorBadminton,parseLaRaces,parseBayRaces,parseSanDiegoRaces} from './sports-calendars';
+import {marketUrls,parseCcfm,parseClaremontMarket,parseFoodwiseMarkets,parseSdMarkets} from './market-calendars';
+import {filoliHolidayCalendar,parseFiloliHolidays} from './filoli-holidays';
 import {sanDiegoUrls,parseFleetEvents} from './san-diego-events';
 import {artMakingUrls,parseLacmaEvents,parseSfmomaEvents} from './art-making-calendars';
 import {gardenCommunityUrls,parseDescansoEvents,parseGggpEvents} from './garden-community-calendars';
@@ -22,8 +26,19 @@ export interface Source {
   dataUrl: string;
   parse: (body: string, context?:EventContext) => Promise<Resource[]>;
   minRecords: number;
+  futureSessionsOnly?: boolean;
 }
 export const sources: Source[] = [
+  ...proSources,
+  {id:'ccfm-events',publisher:'California Certified Farmers Markets',pageUrl:marketUrls.la,dataUrl:marketUrls.la,parse:body=>parseCcfm(body),minRecords:1,futureSessionsOnly:true},
+  {id:'claremont-market-events',publisher:'The Claremont Forum',pageUrl:marketUrls.claremont,dataUrl:marketUrls.claremont,parse:body=>parseClaremontMarket(body),minRecords:1,futureSessionsOnly:true},
+  {id:'foodwise-market-events',publisher:'Foodwise',pageUrl:marketUrls.sf,dataUrl:marketUrls.sf,parse:body=>parseFoodwiseMarkets(body),minRecords:1,futureSessionsOnly:true},
+  {id:'sd-market-events',publisher:'San Diego Markets',pageUrl:marketUrls.sd,dataUrl:marketUrls.sd,parse:body=>parseSdMarkets(body),minRecords:1,futureSessionsOnly:true},
+  {id:'usab-junior-events',publisher:'USA Badminton',pageUrl:sportsUrls.juniors,dataUrl:sportsUrls.juniors,parse:parseJuniorBadminton,minRecords:1,futureSessionsOnly:true},
+  {id:'abwr-events',publisher:'A Better World Running',pageUrl:sportsUrls.la,dataUrl:sportsUrls.la,parse:parseLaRaces,minRecords:1,futureSessionsOnly:true},
+  {id:'brazen-events',publisher:'Brazen Racing',pageUrl:sportsUrls.bay,dataUrl:sportsUrls.bay,parse:parseBayRaces,minRecords:1,futureSessionsOnly:true},
+  {id:'sdrc-events',publisher:'San Diego Running Co.',pageUrl:sportsUrls.sd,dataUrl:sportsUrls.sd,parse:parseSanDiegoRaces,minRecords:1,futureSessionsOnly:true},
+  {id:'filoli-holiday-events',publisher:'Filoli',pageUrl:filoliHolidayCalendar,dataUrl:filoliHolidayCalendar,parse:parseFiloliHolidays,minRecords:0,futureSessionsOnly:true},
   {id:'fleet-events',publisher:'Fleet Science Center',pageUrl:sanDiegoUrls.fleet,dataUrl:sanDiegoUrls.fleet,parse:parseFleetEvents,minRecords:1},
   {id:'lacma-events',publisher:'LACMA',pageUrl:artMakingUrls.lacma,dataUrl:artMakingUrls.lacma,parse:parseLacmaEvents,minRecords:1},
   {id:'sfmoma-events',publisher:'SFMOMA',pageUrl:artMakingUrls.sfmoma,dataUrl:artMakingUrls.sfmoma,parse:parseSfmomaEvents,minRecords:1},
@@ -34,7 +49,7 @@ export const sources: Source[] = [
   {id:'skirball-events',publisher:'Skirball Cultural Center',pageUrl:culturalUrls.skirball,dataUrl:culturalUrls.skirball,parse:parseSkirballEvents,minRecords:1},
   {id:'curiodyssey-events',publisher:'CuriOdyssey',pageUrl:culturalUrls.curiodyssey,dataUrl:culturalUrls.curiodyssey,parse:parseCuriodysseyEvents,minRecords:1},
   {id:'getty-family-events',publisher:'Getty',pageUrl:familyScienceUrls.getty,dataUrl:familyScienceUrls.getty,parse:parseGettyFamilyEvents,minRecords:1},
-  {id:'lawrence-events',publisher:'Lawrence Hall of Science',pageUrl:familyScienceUrls.lawrence,dataUrl:familyScienceUrls.lawrence,parse:parseLawrenceEvents,minRecords:1},
+  {id:'lawrence-events',publisher:'Lawrence Hall of Science',pageUrl:familyScienceUrls.lawrence,dataUrl:familyScienceUrls.lawrence,parse:parseLawrenceEvents,minRecords:1,futureSessionsOnly:true},
   {id:'chabot-events',publisher:'Chabot Space & Science Center',pageUrl:scienceNatureUrls.chabot,dataUrl:scienceNatureUrls.chabot,parse:parseChabotEvents,minRecords:1},
   {id:'arboretum-events',publisher:'Los Angeles County Arboretum & Botanic Garden',pageUrl:scienceNatureUrls.arboretum,dataUrl:scienceNatureUrls.arboretum,parse:parseArboretumEvents,minRecords:1},
   {id:'lacounty-events',publisher:'LA County Library',pageUrl:communityUrls.laCounty,dataUrl:communityUrls.laCounty,parse:parseLaCountyEvents,minRecords:1},

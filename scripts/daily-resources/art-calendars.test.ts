@@ -5,6 +5,12 @@ import {buildDailySnapshot} from './publication';
 const hammer=(date='Sat Nov 21',title='Art Lab',url='/programs-events/2026/art-lab')=>`<input name="start_date" value="11/15/2026"><article><a class="result-item--program" href="${url}"><h3 class="result-item__title">${title}</h3><span class="category">Kids</span><div class="result-item__occurrence">${date} <span class="occurrence__time">1:00 PM</span></div></a></article>`;
 const detail=(text='For visitors of all ages. Children must be accompanied by guardians at all times.',ticket='This free program is not ticketed.',when='SCHEDULED SATURDAYS, 1–4PM',title='Art Lab')=>`<div class="page__top--program"><h1>${title}</h1><div class="occurrence">${when}</div></div><div class="page__content"><div class="field--name-field-paragraph-text">${text}</div><div class="field--name-field-program-credit"><p>Ticketing: ${ticket}</p><p>Parking: $9</p><p>The Hammer is dedicated to providing a comfortable and engaging experience for all ages.</p></div></div>`;
 const ctx=(body:string)=>({get:async()=>({body})});
+test('Hammer keeps optional member ticket benefits alongside public admission',async()=>{
+ const body=detail().replace('<p>Parking:', '<p>Member Benefit: Members receive priority ticketing subject to availability.</p><p>Parking:');
+ const [row]=await parseHammerEvents(hammer(),ctx(body));
+ expect(row.conditions).toContain('priority ticketing subject to availability');
+ expect(row.event?.priceKind).toBe('free');
+});
 test('Hammer verifies recurring all-ages art sessions, guardian conditions, free admission and end time',async()=>{
  const [r]=await parseHammerEvents(hammer(),ctx(detail()));expect(r.event?.startsAt).toBe('2026-11-21T13:00:00-08:00');expect(r.event?.endsAt).toBe('2026-11-21T16:00:00-08:00');expect(r.event?.audiences).toEqual(['all-ages']);expect(r.event?.priceKind).toBe('free');expect(r.event?.booking).toBe('not_required');expect(r.conditions).toContain('guardians');
 });
@@ -31,6 +37,11 @@ test('OMCA handles date-only ranges, membership restrictions and explicitly all-
  const [r]=await parseOmcaEvents(omca({date:'2026-12-05',start:'December 5',end:'December 6',cost:'Free for Members',tags:'All ages\nMembers'}));
  expect(r.event?.startsAt).toBeNull();expect(r.event?.endDate).toBe('2026-12-06');expect(r.event?.priceKind).toBe('mixed');expect(r.eligibility).toContain('会员');expect(r.event?.audiences).toEqual(['all-ages']);
 });
+test('OMCA omits a listing without a venue and keeps other verified locations',async()=>{
+ const missingVenue=omca({title:'Unconfirmed location',url:'/event/unconfirmed/'}).replace(/<address[^>]*>.*?<\/address>/,'');
+ const rows=await parseOmcaEvents(missingVenue+omca());
+ expect(rows.map(row=>row.title)).toEqual(['Gallery Chats']);
+});
 test('OMCA skips shopping and reciprocity benefits, rejects changed venue/date/host and keeps unknown price unknown',async()=>{
  expect(await parseOmcaEvents(omca({title:'Semi-Annual Member Shop Sale'})+omca({title:'Member Bonus Reciprocity Week at Asian Art Museum'}))).toHaveLength(0);
  for(const change of [{date:'2026-02-30'},{venue:'New York'},{url:'https://evil.example/event/a'},{start:'December 18 from 1:00 pm'},{end:'25:00 pm'}])await expect(parseOmcaEvents(omca(change))).rejects.toThrow();
@@ -45,4 +56,13 @@ test('art events retain cancellation and registration status and obey publicatio
 test('Hammer detail cancellation and ticket sellouts override a scheduled calendar card',async()=>{
  const [cancelled]=await parseHammerEvents(hammer(),ctx(detail('This event has been cancelled.')));expect(cancelled.event?.status).toBe('cancelled');
  const [sold]=await parseHammerEvents(hammer(),ctx(detail('For visitors of all ages.','Tickets are sold out.')));expect(sold.event?.status).toBe('sold_out');
+});
+
+test('Hammer Today filter uses an explicit detail year and omits unanchored recurrences', async()=>{
+ const calendar=hammer().replace('11/15/2026','Today');
+ const single=detail('Artists will lead the workshop.','This free program is not ticketed.','Saturday Nov 21, 2026 1:00 PM');
+ const [row]=await parseHammerEvents(calendar,ctx(single));
+ expect(row.event?.startsAt).toBe('2026-11-21T13:00:00-08:00');
+ expect(await parseHammerEvents(calendar,ctx(detail()))).toEqual([]);
+ await expect(parseHammerEvents(calendar,ctx(single.replace('Nov 21','Nov 28')))).rejects.toThrow();
 });

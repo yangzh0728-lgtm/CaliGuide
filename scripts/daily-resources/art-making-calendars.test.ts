@@ -32,3 +32,41 @@ test('SFMOMA virtual schema contradicting visible museum room is quarantined',as
 test('explicit event 21+ keeps adult restriction and member guest privileges',async()=>{const [r]=await parseSfmomaEvents(sfCard(),ctx(sfDetail('This event is 21+; regular member guest privileges apply.','Free for Members with RSVP.')),now);expect(r.event?.audiences).toEqual(['adults']);expect(r.event?.ageLabel).toContain('21+');expect(r.conditions).toContain('guest privileges');});
 test('member discounts do not claim member exclusivity; explicit exclusivity remains',async()=>{const [discount]=await parseSfmomaEvents(sfCard(),ctx(sfDetail('Make art.','Free for members; $20 general admission')),now);expect(discount.event?.priceKind).toBe('mixed');expect(discount.eligibility).not.toContain('仅限会员');const [exclusive]=await parseSfmomaEvents(sfCard(),ctx(sfDetail('Members only.','Free')),now);expect(exclusive.eligibility).toContain('仅限会员');expect(exclusive.event?.priceKind).toBe('mixed');});
 test('age recommendations retain the applicable subprogram and caregivers',async()=>{const [r]=await parseSfmomaEvents(sfCard(),ctx(sfDetail('Enjoy Co-Lab. Join the Family Art Walk, designed for children ages 4–11 and their caregivers.')),now);expect(r.event?.ageLabel).toContain('Family Art Walk');expect(r.event?.ageLabel).toContain('caregivers');});
+
+test('LACMA accepts matching start-only schedules and rejects inconsistent ends', async () => {
+ const single = laDetail().replace('11:00\\n - Sun, 12/13/2026 - 14:00', '11:00');
+ const startOnly = single.replace('Time: 11 AM – 2 PM', 'Time: 11 AM');
+ const [row] = await parseLacmaEvents(laCard(), ctx(startOnly), now);
+ expect(row.event?.startsAt).toBe('2026-12-13T11:00:00-08:00');
+ expect(row.event?.endsAt).toBeNull();
+ await expect(parseLacmaEvents(laCard(), ctx(single), now)).rejects.toThrow();
+ await expect(parseLacmaEvents(laCard(), ctx(startOnly.replace('12/13/2026 - 11:00','12/13/2026 - 12:00')), now)).rejects.toThrow();
+});
+
+test('LACMA omits an off-site screening despite generic museum venue metadata', async () => {
+ const detail = laDetail('This in-person screening will take place at an off-site theater. Location details will be shared in the email invitation.');
+ expect(await parseLacmaEvents(laCard(), ctx(detail), now)).toEqual([]);
+});
+
+test('LACMA online viewing windows are skipped before requiring an in-person time',async()=>{
+ const detail=laDetail('You will receive a link to view the film and conversation on the event date.')
+  .replace('Sun Dec 13, 2026','Dec 13 – Dec 19, 2026').replace('<li>Time: 11 AM – 2 PM</li>','');
+ expect(await parseLacmaEvents(laCard(),ctx(detail),now)).toEqual([]);
+});
+test('LACMA skips a dated range without individual session times but still validates single days',async()=>{
+ const noTime=laDetail().replace('<li>Time: 11 AM – 2 PM</li>','');
+ const range=noTime.replace('Sun Dec 13, 2026</time>','Dec 13, 2026 – Jan 15, 2027</time>');
+ expect(await parseLacmaEvents(laCard(),ctx(range),now)).toEqual([]);
+ await expect(parseLacmaEvents(laCard(),ctx(noTime),now)).rejects.toThrow('time');
+});
+
+test('SFMOMA skips shared multi-day previews with a line break in the title',async()=>{
+ const preview=sfDetail()
+  .replace('<h1>Art making','<h1>Art<br>making')
+  .replace('Sunday, Dec 13, 2026','Sunday, Dec 13, noon–5 p.m.<br>Monday, Dec 14, 10 a.m.–noon')
+  .replace('2026-12-13T14:00:00','2026-12-14T12:00:00');
+ const another=su.replace('art-making','preview');
+ const list=sfCard(another)+sfCard();
+ const rows=await parseSfmomaEvents(list,{get:async url=>({body:url===another?preview.replaceAll(su,another):sfDetail()})},now);
+ expect(rows.map(row=>row.sourceUrl)).toEqual([su]);
+});

@@ -1,0 +1,7 @@
+export const christmasEventCopy = {
+  en: {tab:'Christmas events', intro:'Explore festive markets, workshops and local celebrations from organizer calendars.', search:'Search Christmas events or venues', guide:'2026 outing guide', all:'All outings', markets:'Markets & festivals', skating:'Ice rinks', lights:'Holiday lights', source:'Organizer details', empty:'No upcoming Christmas outings match these filters.'},
+  es: {tab:'Eventos de Navidad', intro:'Descubre mercados, talleres y celebraciones en los calendarios de los organizadores.', search:'Buscar eventos navideños o lugares', guide:'Guía de salidas de 2026', all:'Todas las salidas', markets:'Mercados y festivales', skating:'Pistas de hielo', lights:'Luces navideñas', source:'Ver el evento oficial', empty:'No hay eventos navideños próximos con estos filtros.'},
+  'zh-CN': {tab:'圣诞特别活动', intro:'从主办方日历里找圣诞市集、节日手作和社区庆祝活动。', search:'搜索圣诞活动或场地', guide:'2026 圣诞出游指南', all:'全部活动', markets:'市集与节庆', skating:'滑冰场', lights:'节日灯景', source:'查看主办方详情', empty:'当前筛选条件下没有即将举行的圣诞活动。'},
+  'zh-TW': {tab:'聖誕特別活動', intro:'從主辦單位的日曆探索聖誕市集、節日手作與社區慶祝活動。', search:'搜尋聖誕活動或場地', guide:'2026 聖誕出遊指南', all:'全部活動', markets:'市集與節慶', skating:'溜冰場', lights:'節日燈景', source:'查看主辦單位資訊', empty:'目前的篩選條件下沒有即將舉辦的聖誕活動。'},
+  yue: {tab:'聖誕特別活動', intro:'喺主辦單位嘅日曆搵聖誕市集、節日手作同社區慶祝活動。', search:'搜尋聖誕活動或場地', guide:'2026 聖誕出遊指南', all:'全部活動', markets:'市集同節慶', skating:'溜冰場', lights:'聖誕燈飾', source:'睇主辦方詳情', empty:'暫時冇符合呢個篩選條件嘅聖誕活動。'},
+};

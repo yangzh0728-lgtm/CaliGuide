@@ -29,24 +29,27 @@ function age(e:DailyEvent,text:string){
 export async function parseHammerEvents(body:string,context?:EventContext):Promise<Resource[]>{
  if(!context)throw new Error('Hammer detail context required');
  const anchors=await cards(`<div class="hammer-calendar-root">${body}</div>`,'.hammer-calendar-root',{value:{selector:'input[name="start_date"]',attr:'value'}});const anchor=anchors[0]?.value?.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
- if(!anchor||anchors.length!==1)throw new Error('Hammer calendar year missing');
- validDate(`${anchor[3]}-${anchor[1].padStart(2,'0')}-${anchor[2].padStart(2,'0')}`);
+ if(anchors.length!==1 || (!anchor && anchors[0]?.value!=='Today'))throw new Error('Hammer calendar year missing');
+ const anchorDate=anchor ? validDate(`${anchor[3]}-${anchor[1].padStart(2,'0')}-${anchor[2].padStart(2,'0')}`) : null;
  const found=await cards(body,'article',{url:{selector:'a.result-item--program',attr:'href'},title:{selector:'h3.result-item__title'},when:{selector:'.result-item__occurrence'},categories:{selector:'.category'}});
  const listings=found.filter(r=>r.url);if(!listings.length||listings.length>12)throw new Error('Hammer calendar structure or request bound changed');
  const rows:Resource[]=[];
  for(const r of listings){
   const url=official(r.url,artUrls.hammer,'/programs-events/');
-  const day=writtenDate(r.when,anchor[3]);
-  // The calendar filter supplies the year, never the historic recurring-page URL or system clock.
-  if(day<`${anchor[3]}-${anchor[1].padStart(2,'0')}-${anchor[2].padStart(2,'0')}`)throw new Error('Hammer occurrence precedes calendar anchor; year requires review');
-  const weekday=new Intl.DateTimeFormat('en-US',{weekday:'short',timeZone:'America/Los_Angeles'}).format(new Date(`${day}T12:00:00Z`));if(!r.when.startsWith(weekday+' '))throw new Error('Hammer calendar weekday conflict');
-  const e=base(day,'Hammer Museum · 10899 Wilshire Blvd., Los Angeles');e.startsAt=losAngelesTime(day,time(r.when));e.timeLabel=r.when;e.status=status(r.title);
   const html=(await context.get(url)).body;
   const title=(await select(html,'.page__top--program h1'))[0]?.text;
   const occurrence=(await select(html,'.page__top--program .occurrence'))[0]?.text;
   if(title!==r.title||!occurrence)throw new Error('Hammer detail title or occurrence conflict');
+  // Some calendars show only “Today”. A recurring detail without a year cannot anchor that listing.
+  const detailYear=occurrence.match(/\b[A-Z][a-z]+\s+\d{1,2},\s*(\d{4})\b/)?.[1];
+  const year=anchor?.[3] ?? detailYear;
+  if(!year)continue;
+  const day=writtenDate(r.when,year);
+  if(anchorDate && day<anchorDate)throw new Error('Hammer occurrence precedes calendar anchor; year requires review');
+  const weekday=new Intl.DateTimeFormat('en-US',{weekday:'short',timeZone:'America/Los_Angeles'}).format(new Date(`${day}T12:00:00Z`));if(!r.when.startsWith(weekday+' '))throw new Error('Hammer calendar weekday conflict');
+  const e=base(day,'Hammer Museum · 10899 Wilshire Blvd., Los Angeles');e.startsAt=losAngelesTime(day,time(r.when));e.timeLabel=r.when;e.status=status(r.title);
   const dated=/\b\d{4}\b/.test(occurrence);
-  if(dated){if(writtenDate(occurrence,anchor[3])!==day||time(occurrence)!==time(r.when))throw new Error('Hammer detail date/time conflicts with calendar');}
+  if(dated){if(writtenDate(occurrence,year)!==day||time(occurrence)!==time(r.when))throw new Error('Hammer detail date/time conflicts with calendar');}
   else {
    const days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
    const week=new Date(`${day}T12:00:00Z`).getUTCDay();if(!occurrence.toLowerCase().includes(days[week].toLowerCase()))throw new Error('Hammer recurrence weekday conflict');
@@ -74,6 +77,8 @@ export async function parseHammerEvents(body:string,context?:EventContext):Promi
   const row=resource('hammer-events',url,r.title,e,'los-angeles');row.sourceRecordId=`${url}#${e.startsAt}`;
   const guardian=paragraphs.match(/Children must be accompanied by guardians at all times\.?/i)?.[0];
   row.conditions+=`\nTicketing: ${ticket}`+(guardian?`\n${guardian}`:'');if(guardian)row.eligibility+=` · ${guardian}`;
+  const memberBenefit=credits.match(/(?:^|\n)(Member Benefit:[^\n]+)/i)?.[1];
+  if(memberBenefit)row.conditions+='\n'+memberBenefit;
   if(/Members/i.test(r.categories)){row.eligibility+='；会员活动，需确认有效会员资格';if(e.priceKind==='free'){e.priceKind='mixed';e.priceLabel='会员活动，参加资格及额外费用请查看详情';}}
   rows.push(row);
  }
@@ -88,6 +93,7 @@ export async function parseOmcaEvents(body:string):Promise<Resource[]>{
   if(/\bMember Shop Sale\b|\bMember Bonus Reciprocity\b/i.test(r.title))continue;
   const url=official(r.url,artUrls.omca,'/event/');const day=validDate(r.date);
   if(writtenDate(r.start,day.slice(0,4))!==day)throw new Error('OMCA date conflicts with calendar');
+  if(!r.venue){console.warn(`Skipping OMCA event without a listed venue: ${url} (${day})`);continue;}
   const venue=clean(r.venue).replace(/\n/g,' · ');
   if(!/\bOMCA (?:campus|Great Hall|Gallery of California (?:History|Art|Natural Sciences))\b/.test(venue)&&!/(?:Oakland|San Francisco), California/.test(venue))throw new Error('OMCA venue requires review');
   const e=base(day,venue);e.status=status(r.title);e.timeLabel=[r.start,r.endDate||r.endTime].filter(Boolean).join(' – ');

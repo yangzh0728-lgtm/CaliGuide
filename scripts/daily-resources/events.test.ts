@@ -34,3 +34,16 @@ test('event projection retires ended/cancelled records and filters audiences wit
  expect(buildDailySnapshot([{...row,event:{...row.event!,status:'cancelled'}}],now).records).toHaveLength(0);
  expect(buildDailySnapshot([{...row,event:{...row.event!,status:'sold_out'}}],now).records).toHaveLength(0);
 });
+
+test('Petersen free listings require detail evidence and conflicting program hours stay hidden',async()=>{
+ const calendar='<article class="events-v2__card" data-date="2026-12-04" data-free="true"><h3 class="events-v2__card-title">Workshop</h3><div class="events-v2__card-meta-row"><span>11:00 AM – 1:00 PM</span><span>Petersen Automotive Museum</span></div><a class="events-v2__card-cta" href="/pages/petersen-event/workshop">View</a></article>';
+ const detail=(description:string,schedule='')=>'<h1 class="event-detail__hero-title">Workshop</h1>'+Object.entries({Date:'December 4, 2026',Time:'11:00 AM – 1:00 PM',Location:'Petersen Automotive Museum',Price:'Free'}).map(([k,v])=>'<div class="event-detail__info-item"><span class="event-detail__info-label">'+k+'</span><span class="event-detail__info-value">'+v+'</span></div>').join('')+'<div class="event-detail__description"><p>'+description+'</p></div><div class="event-detail__extras-block--schedule"><p>'+schedule+'</p></div>';
+ const parse=async(html:string)=>(await parsePetersenEvents(calendar,{get:async()=>({body:html})}))[0];
+ expect((await parsePetersenEvents(calendar))[0].event?.priceKind).toBe('unknown');
+ const conditional=await parse(detail('For kids (ages 7-11). The workshop is free with the purchase of museum admission.'));
+ expect(conditional.event?.priceKind).toBe('mixed');expect(conditional.eligibility).toContain('7-11');
+ const open=await parse(detail('This program is free and open to the community. No registration is required.'));
+ expect(open.event?.priceKind).toBe('free');expect(open.event?.booking).toBe('not_required');
+ const conflict=await parse(detail('This program is free and open to the community.','11AM - 2 PM'));
+ expect(conflict.warnings).toContain('conflicting_event_details');
+});

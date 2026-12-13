@@ -72,3 +72,22 @@ test('minimum ages keep plus restrictions and do not infer ages from group sizes
  const [kids]=await adapter.parseLawrenceEvents(lawList(),ctx(lawDetail(undefined,'For ages 5+ accompanied by an adult.')),now);expect(kids.event?.ageLabel).toBe('ages 5+');expect(kids.conditions).toContain('accompanied by an adult');
  const [group]=await adapter.parseLawrenceEvents(lawList(),ctx(lawDetail(undefined,'Groups of 10 and over should call ahead.')),now);expect(group.event?.audiences).toEqual(['unspecified']);
 });
+
+test('Lawrence keeps verified single-day events alongside an unsupported cross-month schedule',async()=>{
+ const range='Saturday 12/19/2026–01/03/2027';
+ const winterUrl='https://lawrencehallofscience.org/events/winter-weeks/';
+ const listing=lawList()+lawList(range,'').replaceAll(lawUrl,winterUrl);
+ const winter=lawDetail('Included with Admission','Science activities.','2026-12-19','2027-01-03',range,'').replaceAll(lawUrl,winterUrl);
+ const rows=await adapter.parseLawrenceEvents(listing,{get:async url=>({body:url===winterUrl?winter:lawDetail()})},now);
+ expect(rows.map(row=>row.event?.date)).toEqual(['2026-12-06']);
+});
+
+test('Lawrence omits date-only registrations and separate graph sessions without flattening them into a daily schedule',async()=>{
+ const dateOnly=lawDetail('Included with Admission','Registration link coming soon.','2026-12-06','2026-12-06','Sunday 12/06/2026','')
+  .replace('<h6>Included with Admission','<h6>Registration Required</h6><h6>Included with Admission');
+ expect(await adapter.parseLawrenceEvents(lawList('Sunday 12/06/2026',''),ctx(dateOnly),now)).toEqual([]);
+ const labels='Saturday 12/19/2026 Sunday 12/20/2026';
+ const multi=lawDetail('Included with Membership','Members only.','2026-12-19','2026-12-20',labels,'11:00 a.m.–3:00 p.m.')
+  .replace(/<script[^>]*>.*?<\/script>/, '<script type="application/ld+json">'+JSON.stringify({'@graph':['19','20'].map(day=>({'@type':'Event',url:lawUrl,name:'Science Day',startDate:'2026-12-'+day+'T11:00:00-08:00'}))})+'</script>');
+ expect(await adapter.parseLawrenceEvents(lawList(labels),ctx(multi),now)).toEqual([]);
+});

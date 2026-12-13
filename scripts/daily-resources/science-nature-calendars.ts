@@ -35,6 +35,11 @@ function terms(e:DailyEvent,copy:string,title:string,price:string){
  if(/^Member\b|members only/i.test(title)&&e.priceKind==='free')e.priceKind='mixed';
 }
 function notes(row:Resource,copy:string){
+ const memberRestriction=compact(copy).match(/\b(?:this|the) (?:event|class|program|walk) is (?:open to|for) [^.!?]{0,160}\bmembers only\b/i)?.[0];
+ if(memberRestriction){
+  row.eligibility+='；'+memberRestriction;
+  if(row.event?.priceKind==='free')row.event.priceKind='mixed';
+ }
  // Retain brief participation facts, not entire descriptive articles or refund boilerplate.
  const facts=[...new Set(copy.split(/\n|(?<=[.!?])\s+/).map(compact).filter(s=>s.length&&s.length<=600&&!/refund|Your registration confirms|donation to the garden/i.test(s)&&/\b(?:admission|tickets? (?:are |is )?(?:sold separately|include)|\d+-week|parent\/child|older siblings|accompanied|caregiver|guardian|Garden Sustainers|weather permitting|closed December|registration|required|must RSVP)\b/i.test(s)))].slice(0,8);
  row.conditions+='\n'+facts.join('\n');
@@ -72,19 +77,40 @@ async function arboretumCards(body:string){
  type RW={on(s:string,h:{element:(e:El)=>void}):RW;transform(r:Response):Response};
  const R=(globalThis as unknown as {HTMLRewriter:new()=>RW}).HTMLRewriter;let day='';
  const html=await new R().on('table.calendar td.day',{element(e){day=e.getAttribute('rel')??'';e.onEndTag(()=>{day=''});}}).on('table.calendar .event',{element(e){e.setAttribute('data-date',day);}}).transform(new Response(body)).text();
- return cards(html,'table.calendar .event',{title:{selector:'h3'},url:{selector:'h3 a',attr:'href'},time:{selector:'.time'}});
+ const found=await cards(html,'table.calendar .event',{title:{selector:'h3'},url:{selector:'h3 a',attr:'href'},time:{selector:'.time'}});
+ if(found.length>250)throw new Error('Arboretum calendar structure changed');
+ for(const r of found){r.url=official(r.url,'arboretum.org','/events/');const d=date(r['data-date']);if(!new URL(r.url).pathname.endsWith('/'+d))throw new Error('Arboretum URL/cell date conflict');}
+ return distinct(found,r=>r.url+'#'+r.time);
 }
 export async function parseArboretumEvents(body:string,context?:EventContext,now=new Date()):Promise<Resource[]>{
- if(!context)throw new Error('Arboretum detail context required');const found=await arboretumCards(body);
- if(!found.length||found.length>250)throw new Error('Arboretum calendar structure changed');
- for(const r of found){r.url=official(r.url,'arboretum.org','/events/');const d=date(r['data-date']);if(!new URL(r.url).pathname.endsWith('/'+d))throw new Error('Arboretum URL/cell date conflict');}
- const listed=distinct(found,r=>r.url+'#'+r.time).filter(r=>r['data-date']>=dailyLocalDate(now)).slice(0,12),rows:Resource[]=[];
+ if(!context)throw new Error('Arboretum detail context required');
+ const found=await arboretumCards(body),today=dailyLocalDate(now);
+ if(!found.length)throw new Error('Arboretum calendar structure changed');
+ const upcoming=found.filter(r=>r['data-date']>=today);
+ if(upcoming.length<12){
+  const links=await select(body,'a.cal-nav.cal-right');
+  if(links.length){
+   const [year,month]=today.split('-').map(Number);
+   const next=new Date(Date.UTC(year,month,1));
+   const url=official(links[0].attrs.href??'','arboretum.org','/calendar/');
+   const target=new URL(url),monthPath=target.pathname.match(/^\/calendar\/(\d{4})\/(\d{1,2})\/?$/);
+   if(links.length!==1||!monthPath||+monthPath[1]!==next.getUTCFullYear()||+monthPath[2]!==next.getUTCMonth()+1||target.search||target.hash)throw new Error('Unexpected Arboretum next month link');
+   const more=await arboretumCards((await context.get(url)).body);
+   if(!more.length||more.some(r=>!r['data-date'].startsWith(next.toISOString().slice(0,7))))throw new Error('Arboretum next month dates missing or inconsistent');
+   upcoming.push(...more);
+  }
+ }
+ const listed=distinct(upcoming,r=>r.url+'#'+r.time).slice(0,12),rows:Resource[]=[];
  for(const r of listed){
   const day=r['data-date'],[start,end]=clocks(r.time,day);const html=(await context.get(r.url)).body;
   const title=compact((await select(html,'#event-main-mobile-container h1')).map(x=>x.text).join(' '));const heading=compact((await select(html,'p.date')).map(x=>x.text).join(' '));
-  if(title!==r.title||!heading.includes(humanDate(day,false)+';'))throw new Error('Arboretum list/detail title or date conflict');
+  if(title.replace(/[‘’]/g,"'")!==r.title.replace(/[‘’]/g,"'")||!heading.includes(humanDate(day,false)+';'))throw new Error('Arboretum list/detail title or date conflict');
   const [ds,de]=clocks(heading,day);if(ds!==start||de!==end)throw new Error('Arboretum list/detail time conflict');
   const weekday=new Intl.DateTimeFormat('en-US',{timeZone:'UTC',weekday:'long'}).format(new Date(day+'T12:00:00Z'));if(!heading.startsWith(weekday+','))throw new Error('Arboretum weekday conflict');
+  if(Date.parse(end)<=Date.parse(start)){
+   console.warn(`Skipping Arboretum session with non-increasing official times: ${r.url} (${r.time})`);
+   continue;
+  }
   const content=(await select(html,'#event-detail-column')).map(x=>x.text).join('\n');if(!content)throw new Error('Arboretum event details missing');
   // A venue chosen later between Zoom and the garden cannot be presented as confirmed nearby.
   if(/\bZoom\b|online-only|virtual event/i.test(content))continue;

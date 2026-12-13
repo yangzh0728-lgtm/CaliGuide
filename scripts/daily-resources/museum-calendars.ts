@@ -53,6 +53,49 @@ export async function parseKidspace(body:string):Promise<Resource[]>{
  }
  return unique(rows);
 }
+function academyEventSchemas(detail:string){
+ return [...detail.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)].flatMap(m=>{const parsed=JSON.parse(m[1]);return Array.isArray(parsed)?parsed:parsed['@graph']??[parsed];}).filter(v=>v['@type']==='Event');
+}
+
+async function academyNightLife(url:string,title:string,day:string,start:string,context?:EventContext){
+ if(!context)throw new Error('Academy NightLife detail required');
+ const detail=(await context.get(url)).body;
+ const schemas=academyEventSchemas(detail);
+ const schema=schemas[0];
+ const end=losAngelesTime(day,'22:00');
+ const normalized=(value:string)=>value.replace(/\s+/g,' ').trim();
+ const banner=(await select(detail,'.field-content')).some(v=>normalized(v.text).includes(title+' from 6 to 10 p.m. 21+; last entry 9 p.m.'));
+ const visible=plainText(detail);
+ if(schemas.length!==1||schema.name!==title||Date.parse(schema.startDate)!==Date.parse(start)||!start.includes('T18:00:00')||
+    (schema.endDate && Date.parse(schema.endDate)!==Date.parse(end))||
+    schema.location?.name!=='California Academy of Sciences'||schema.location?.address?.addressLocality!=='San Francisco'||
+    schema.location?.address?.addressRegion!=='CA'||(await select(detail,'h1'))[0]?.text!==title||
+    !banner||!visible.includes('Buy ahead to skip the line. 21+ only.')||!visible.includes('Valid, physical photo ID required.')){
+  throw new Error('Academy NightLife date, venue or entry conditions changed');
+ }
+ const event=base(day,'California Academy of Sciences · San Francisco');
+ event.startsAt=start;
+ event.endsAt=end;
+ event.timeLabel='18:00–22:00，最晚 21:00 入场';
+ event.audiences=['adults'];
+ event.ageLabel='仅限年满 21 岁的成人，须出示有效实体照片证件';
+ event.booking='recommended';
+ event.priceLabel='夜场单独售票，实际票价、会员价格及余票请查看官方购票页';
+ event.status=titleStatus(visible);
+ if(schema.eventStatus && schema.eventStatus!=='https://schema.org/EventScheduled'){
+  if(schema.eventStatus!=='https://schema.org/EventCancelled')throw new Error('Academy NightLife status requires review');
+  event.status='cancelled';
+ }
+ if(schema.offers && event.status==='scheduled'){
+  const offers=Array.isArray(schema.offers)?schema.offers:[schema.offers];
+  if(offers.length && offers.every((offer:{availability?:string})=>offer.availability?.endsWith('/SoldOut')))event.status='sold_out';
+  else if(offers.some((offer:{availability?:string})=>offer.availability && !offer.availability.endsWith('/InStock')))throw new Error('Academy NightLife ticket availability requires review');
+ }
+ const row=resource('calacademy-events',url,title,event,'bay-area');
+ row.sourceRecordId=url+'#'+start;
+ row.exactEndAt=losAngelesTime(day,'21:00');
+ return row;
+}
 async function academyPage(body:string,context?:EventContext){
  const dates=[...body.matchAll(/<h3\b[^>]*data-date=["'](\d{4}-\d{2}-\d{2})["']/g)];if(dates.length!==1)throw new Error('Academy explicit calendar date missing');const day=date(dates[0][1]);
  const rows:Resource[]=[];
@@ -65,10 +108,16 @@ async function academyPage(body:string,context?:EventContext){
   if(!entries.length){if((await select(tr[1],'.events-container > .museum-hours')).length)continue;throw new Error('Academy event card structure changed');}
   for(const r of entries){
    if(/^(Museum Opens|Museum Closes)$/.test(r.title))continue;
+   const path=new URL(r.url,museumUrls.academy).pathname;
+   if(/^\/nightlife\/nightlife-[a-z0-9-]+$/.test(path)&&r.title.startsWith('NightLife:')&&!r.restriction){
+    rows.push(await academyNightLife(official(r.url,museumUrls.academy,'/nightlife/'),r.title,day,start,context));
+    continue;
+   }
    const url=official(r.url,museumUrls.academy,'/events/');
    const sensory=new URL(url).pathname==='/events/special-events/sensory-inclusive-science-morning';
    const memberPreview=new URL(url).pathname==='/events/special-events/wowsabout-first-look-first-wow';
-   if(!sensory&&!memberPreview&&!/^\/events\/(programs|planetarium-show)\//.test(new URL(url).pathname))throw new Error('Academy event category requires review');
+   const memberBookTalk=path==='/events/special-events/book-talk-with-obi-kaufmann';
+   if(!sensory&&!memberPreview&&!memberBookTalk&&!/^\/events\/(programs|planetarium-show)\//.test(new URL(url).pathname))throw new Error('Academy event category requires review');
    const e=base(day,`California Academy of Sciences · ${r.venue||'具体场地请查看详情'}`);e.startsAt=start;e.timeLabel=label!;e.status=titleStatus(r.title);
    if(/Unless otherwise noted, all events and programs below are included with admission\./.test(plainText(body)))e.priceLabel='需确认入馆门票；日历说明通常包含活动，另行收费项目以详情为准';
    if(sensory){
@@ -78,19 +127,33 @@ async function academyPage(body:string,context?:EventContext){
     if(!detail.includes(expectedDate)||!detail.includes('Sensory Inclusive Science Morning')||!start.includes('T10:00:00')||!/10\s*[–—-]\s*11 a\.m\.:\s*Quiet hour, open to Academy members and event attendees/.test(detail)||!/11 a\.m\.\s*[–—-]\s*1 p\.m\.:\s*Open to the public/.test(detail)||!detail.includes('Daytime Admission or Academy membership are required for entry'))throw new Error('Academy sensory detail conflicts with calendar or restrictions');
     e.endsAt=losAngelesTime(day,'13:00');e.timeLabel='10:00–13:00；10:00–11:00 安静时段有参加条件';e.priceKind='mixed';e.priceLabel='须持日间入馆门票或有效科学馆会员资格；不等于无条件免费';
    }
-   if(memberPreview){
-    if(!context)throw new Error('Academy member preview detail required');
+   if(memberPreview || memberBookTalk){
+    if(!context)throw new Error('Academy member event detail required');
     const detail=(await context.get(url)).body;
-    const schemas=[...detail.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)].flatMap(m=>{const parsed=JSON.parse(m[1]);return Array.isArray(parsed)?parsed:parsed['@graph']??[parsed];}).filter(v=>v['@type']==='Event');
+    const schemas=academyEventSchemas(detail);
     const schema=schemas[0],cta=(await select(detail,'.field-name-field-cta-buttons')).map(v=>v.text).join(' ');
     const expectedDate=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',weekday:'long',month:'long',day:'numeric'}).format(new Date(`${day}T12:00:00Z`));
-    if(schemas.length!==1||schema.name!==r.title||Date.parse(schema.startDate)!==Date.parse(start)||schema.location?.name!=='California Academy of Sciences'||schema.location?.address?.addressLocality!=='San Francisco'||schema.location?.address?.addressRegion!=='CA'||r.restriction!=='Member Event'||(await select(detail,'.field-name-field-special-restriction'))[0]?.text!=='Member Event'||(await select(detail,'h1'))[0]?.text!==r.title||!cta.includes(expectedDate)||!start.includes('T18:00:00')||!/6\s*[–—-]\s*9 p\.m\./.test(cta)||!cta.includes('Membership will be confirmed at check-in')||!cta.includes('Reserve your tickets'))throw new Error('Academy member preview detail conflicts with calendar or restrictions');
-    e.endsAt=losAngelesTime(day,'21:00');e.timeLabel='18:00–21:00';e.booking='required';e.priceKind='mixed';
+    if(schemas.length!==1||schema.name!==r.title||Date.parse(schema.startDate)!==Date.parse(start)||schema.location?.name!=='California Academy of Sciences'||schema.location?.address?.addressLocality!=='San Francisco'||schema.location?.address?.addressRegion!=='CA'||r.restriction!=='Member Event'||(await select(detail,'.field-name-field-special-restriction'))[0]?.text!=='Member Event'||(await select(detail,'h1'))[0]?.text!==r.title||!cta.includes(expectedDate))throw new Error('Academy member event detail conflicts with calendar or restrictions');
+    e.status=titleStatus([r.title,cta,schema.eventStatus].join(' '));
+    if(memberPreview){
+     if(!start.includes('T18:00:00')||!/6\s*[–—-]\s*9 p\.m\./.test(cta)||!cta.includes('Membership will be confirmed at check-in')||!cta.includes('Reserve your tickets'))throw new Error('Academy member preview conflicts with published terms');
+     e.endsAt=losAngelesTime(day,'21:00');e.timeLabel='18:00–21:00';e.booking='required';
+    }else{
+     if(r.venue!=='Boardroom'||!start.includes('T15:00:00')||!cta.includes(expectedDate+' | 3:00 p.m.')||!cta.includes('In-Person or online'))throw new Error('Academy book talk conflicts with time or participation format');
+     if(e.status==='scheduled'&&!cta.includes('Reserve your free tickets'))throw new Error('Academy book talk ticket terms changed');
+     e.booking='recommended';
+    }
+    e.priceKind='mixed';
    }
    const row=resource('calacademy-events',url,r.title,e,'bay-area');
    if(r.restriction){row.eligibility=`${row.eligibility} · ${r.restriction}`;row.conditions+=` 来源参加限制：${r.restriction}。`;if(/member/i.test(r.restriction)){e.priceKind='mixed';e.priceLabel='会员活动，需确认有效会员资格及额外费用';}}
    if(sensory){row.eligibility+='；10:00–11:00 仅 Academy 会员或该活动参加者';row.conditions+=' 10:00–11:00 安静时段仅会员或活动参加者；11:00–13:00 向公众开放，但仍须日间门票或有效会员资格。';}
    if(memberPreview){row.eligibility+='；入场核验会员资格';row.conditions+=' 须在官方页面预约门票，入场核验会员资格；餐饮和购物另付，不代表公众免费入馆。';}
+   if(memberBookTalk){
+    e.priceLabel='限科学馆会员，活动票免费';
+    row.eligibility+='；需有效科学馆会员资格';
+    row.conditions+=' 可选择馆内 Boardroom 或线上参加，官方提供会员免费票预约入口。可预约人数以主办方页面为准。';
+   }
    row.sourceRecordId=`${url}#${start}`;
    row.conditions+=' 请确认该场次年龄限制及入场安排；天文馆等项目可能另有年龄要求。';rows.push(row);
   }

@@ -38,8 +38,18 @@ test('scope excludes off-site accordion age restriction; families are not all ag
 test('does not follow off-host detail URLs or publish off-site locations',async()=>{
  let called=false;await expect(parseFleetEvents(list().replace('/events/test','https://example.org/events/test'),{get:async()=>{called=true;return {body:''}}},now)).rejects.toThrow();expect(called).toBe(false);
  expect(await parse(detail({venue:'New York Museum'}))).toHaveLength(0);
+ const truncatedSubject=(html:string)=>html.replace('subject=Science%20day','subject=Science');
+ expect(await parse(truncatedSubject(detail({venue:'Barley & Sword Brewing North Park'})))).toHaveLength(0);
+ await expect(parse(truncatedSubject(detail()))).rejects.toThrow('Fleet calendar title conflict');
 });
 test('sold-out records cannot enter publication',async()=>{
  const [r]=await parse(detail({state:'sold-out'}));expect(r.event?.status).toBe('sold_out');expect(buildDailySnapshot([finalize(r,{fetchedAt:now.toISOString(),today:'2026-11-26'})],now).records).toHaveLength(0);
 });
 test('missing calendar structure fails instead of refreshing old records',async()=>{await expect(parseFleetEvents('<main>Changed</main>',{get:async()=>({body:''})},now)).rejects.toThrow();await expect(parse('<h1>Science day</h1>')).rejects.toThrow();});
+
+test('a Fleet listing can show only the next date of a longer program',async()=>{
+ const later=detail({start:'2027-01-04T15:00:00',end:'2027-01-04T21:00:00',time:'Jan 4 at 3:00–9:00pm'});
+ const dates=later.slice(later.indexOf('<div class="view-dates-and-times-eva">'));
+ const rows=await parse(detail()+dates);
+ expect(rows.map(row=>row.event?.date)).toEqual(['2026-12-04']);
+});

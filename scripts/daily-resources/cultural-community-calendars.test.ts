@@ -41,9 +41,25 @@ test('Skirball rejects ambiguous years, changed detail schedules, invalid weekda
 const cu='https://curiodyssey.org/event/science-night/2026-12-04/';
 const cc=(title='Science Night',price='',href=cu)=>`<article class="tribe-events-calendar-list__event"><a class="tribe-events-calendar-list__event-title-link" href="${href}">${title}</a><time class="tribe-events-calendar-list__event-datetime" datetime="2026-12-04"><span class="tribe-event-date-start">December 4 @ 4:30 PM</span> - <span class="tribe-event-time">8:00 PM</span></time><span class="tribe-events-c-small-cta__price">${price}</span></article>`;
 const cd=(title='Science Night',price='',copy='Parents and kids celebrate together at CuriOdyssey.',extra:Record<string,unknown>={})=>`<h1 class="tribe-events-single-event-title">${title}</h1><div id="post-1" class="tribe_events"><div class="tribe-events-schedule"><span class="tribe-events-schedule__date--start">December 4</span><span class="tribe-events-schedule__time--start">4:30 PM</span><span class="tribe-events-schedule__time--end">8:00 PM</span></div><p>${copy}</p><div class="tribe-block__event-price"><span class="tribe-block__event-price__cost">${price}</span><span class="tribe-block__event-price__description">Note: $6 vehicle entrance fee</span></div></div><footer>1651 Coyote Point Drive<br>San Mateo, CA 94401</footer><script type="application/ld+json">${JSON.stringify({'@graph':[{'@type':'Event',url:cu,name:title,startDate:'2026-12-04T16:30:00-08:00',endDate:'2026-12-04T20:00:00-08:00',eventAttendanceMode:'https://schema.org/OfflineEventAttendanceMode',eventStatus:'https://schema.org/EventScheduled',...extra}]})}</script>`;
+test('CuriOdyssey omits an advance announcement while required tickets are not yet released',async()=>{
+ const copy='RSVP is required to attend. Ticketing for this event will be available in January.';
+ expect(await parseCuriodysseyEvents(cc(),ctx(cd('Science Night','',copy)),now)).toHaveLength(0);
+});
 test('CuriOdyssey cross-checks current occurrences and omits closures without fetching their pages',async()=>{
- let calls=0;const rows=await parseCuriodysseyEvents(cc()+cc('Closed for Thanksgiving'),{get:async()=>{calls++;return {body:cd()};}},now);
+ let calls=0;const rows=await parseCuriodysseyEvents(cc()+cc('Closed for Thanksgiving')+cc('Open Martin Luther King, Jr. Day'),{get:async()=>{calls++;return {body:cd()};}},now);
  expect(calls).toBe(1);expect(rows).toHaveLength(1);expect(rows[0].regions).toEqual(['bay-area']);expect(rows[0].event?.startsAt).toBe('2026-12-04T16:30:00-08:00');expect(rows[0].event?.priceKind).toBe('unknown');expect(rows[0].conditions).toContain('$6');expect(rows[0].event?.audiences).not.toContain('all-ages');
+});
+test('CuriOdyssey keeps museum events when the calendar also lists a wetlands hike with external RSVP links',async()=>{
+ const hikeUrl='https://curiodyssey.org/event/winter-bird-count-hike/2026-12-04/';
+ const hike=cd('Winter Bird Count Hike','','Join our educators for a guided hike through Coyote Point’s wetlands.')
+   .replace(cu,hikeUrl).replace('</p>','</p><div class="tribe-block__event-website"><a href="https://example.org/first">RSVP</a><a href="https://example.org/second">RSVP</a></div>');
+ const calls:string[]=[];
+ const rows=await parseCuriodysseyEvents(cc('Winter Bird Count Hike','',hikeUrl)+cc(),{get:async url=>{
+   calls.push(url);
+   return {body:url===hikeUrl?hike:cd()};
+ }},now);
+ expect(calls).toEqual([hikeUrl,cu]);
+ expect(rows.map(row=>row.title)).toEqual(['Science Night']);
 });
 test('CuriOdyssey admission-dependent and members-only free offers are not public free events',async()=>{
  for(const price of ['Free with the price of admission','Free for members']){const [r]=await parseCuriodysseyEvents(cc('Science Night',price),ctx(cd('Science Night',price)),now);expect(r.event?.priceKind).not.toBe('free');expect(r.event?.priceLabel).toContain(price);}
@@ -95,4 +111,11 @@ test('Skirball accepts shared-year course ranges without treating their end as a
  for(const when of ['Sundays, November 1–December 6, 2026, 2:00–3:00 pm','Sundays, November 1–29, 2026, 2:00–3:00 pm']){
  const [r]=await parseSkirballEvents(list(group('Sunday Nov 22',card('Art Studio',when))),ctx(detail('Art Studio',when)),now);expect(r.event?.date).toBe('2026-11-22');}
  const when='Sundays, December 20–January 10, 2027, 2:00–3:00 pm';const [r]=await parseSkirballEvents(list(group('Sunday Dec 27',card('Art Studio',when)),'2026-12-27'),ctx(detail('Art Studio',when)),now);expect(r.event?.date).toBe('2026-12-27');
+});
+
+test('Skirball skips term-only listings with different online and in-person groups',async()=>{
+ const term='September 2026–January 2027';
+ const program=detail('Book Groups',term+'</p><p>GROUP 1: Tuesdays, 10:00 am–12:00 pm (IN PERSON)</p><p>GROUP 2: Fridays, 1:00–3:00 pm (ONLINE)','$160 General; 5 sessions');
+ const rows=await parseSkirballEvents(list(group('Tuesday Dec 15',card('Book Groups',term)),'2026-12-15'),ctx(program),now);
+ expect(rows).toEqual([]);
 });

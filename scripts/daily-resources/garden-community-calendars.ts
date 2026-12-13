@@ -23,7 +23,7 @@ function terms(e:DailyEvent,title:string,copy:string,price:string,button:string)
  const range=ageCopy.match(/\bag(?:es?|ed)\s+(\d{1,2})\s*[-–]\s*(\d{1,2})\b/i),minimum=ageCopy.match(/\b(?:ages?\s+)?(\d{1,2})\s*(?:\+|and (?:up|older)|or older)\b/i);
  if(range){const a=+range[1],b=+range[2];if(a>b)throw new Error('Invalid garden age range');e.ageLabel=range[0];e.audiences=[];if(a<13)e.audiences.push('children');if(a<=17&&b>=13)e.audiences.push('teens');if(b>=18)e.audiences.push('adults');}
  else if(minimum){const a=+minimum[1];e.ageLabel=(/recommended for/i.test(ageCopy)?'Recommended for ':'')+minimum[0];e.audiences=a>=18?['adults']:a>=13?['teens','adults']:['children','teens','adults'];}
- else if(/\ball[- ]ages\b/i.test(ageCopy)){e.audiences=['all-ages'];e.ageLabel='All ages';}
+ else if(/(?:^|[.!?]\s+)(?:for )?all[- ]ages\s*(?:[.!?]|$)|(?:^|[.!?:;]\s*)all ages (?:are )?welcome\b|\b(?:participants|visitors|people|gardeners) of all ages (?:can|may|are welcome)\b|\b(?:workshop|program|event|activity) (?:is )?(?:open to|for) all ages\b/i.test(ageCopy)){e.audiences=['all-ages'];e.ageLabel='All ages';}
  // Broad family tags and instructor biographies do not establish attendance ages.
  const current=title+' '+copy+' '+button;
  if(/\bcancel(?:led|ed)\b/i.test(title)||/\b(?:this |the )?(?:event|program|class) (?:is |has been )cancel(?:led|ed)/i.test(copy))e.status='cancelled';
@@ -77,6 +77,10 @@ async function detail(url:string,listed:{title:string;label:string;day?:string},
  const region:DailyRegion=kind==='descanso'?'los-angeles':'bay-area';const row=resource(kind==='descanso'?'descanso-events':'gggp-events',url,title,e,region);
  if(venueConflict)row.warnings.push('conflicting_event_details');
  row.sourceRecordId=`${url}#${start}`;row.conditions+='\n'+copy;row.eligibility=e.ageLabel;if(end)row.exactEndAt=end;
+ if(/membership card must be present for discount/i.test(copy)){
+  row.eligibility+=' · 享受折扣须出示会员卡';
+  if(e.priceKind==='free' && /no admission required to browse/i.test(copy))e.priceLabel='到店浏览免费；购物另付，折扣限会员';
+ }
  if(/^Member /i.test(title)&&/private link/i.test(copy)||/members?[- ]only|only (?:for|to) members|exclusively for [^.]*members|included with membership/i.test(copy+' '+price))row.eligibility+=' · 仅限会员；请查看官方条件';
  row.evidence='Official calendar and linked detail identity/date/time checked. Only listed occurrences; no inferred recurrence. Ticket inventory not accessed.';
  return end?Date.parse(end)>now.getTime()?row:null:(endDate??day)>=dailyLocalDate(now)?row:null;
@@ -100,6 +104,10 @@ export async function parseDescansoEvents(body:string,context?:EventContext,now=
  const rows:Resource[]=[],seen=new Set<string>();
  for(const r of found.sort((a,b)=>a.day.localeCompare(b.day))){date(r.day);const url=official(r.url,'www.descansogardens.org');if(r.day<dailyLocalDate(now)||seen.has(r.title))continue;if(seen.size===12)break;
   // One next listed occurrence per program keeps exhibitions from consuming the request budget.
+  if(/@\s*(?:1[0-2]|[1-9]):[0-5]\d\s*(am|pm)$/i.test(r.label)){
+   console.warn(`Skipping Descanso session with no listed end time: ${url} (${r.label})`);
+   continue;
+  }
   if(Date.parse(span(r.label,r.day)[1])<=now.getTime())continue;seen.add(r.title);const row=await detail(url,{title:r.title,label:r.label,day:r.day},(await context.get(url)).body,'descanso',now);if(row)rows.push(row);
  }
  return rows;

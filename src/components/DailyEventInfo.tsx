@@ -16,7 +16,7 @@ export function DailyEventInfo({event,language,compact=false}:{event:DailyEvent;
  return <div className="mt-4 space-y-3 rounded-xl bg-surface-container-low p-3 text-sm">
   <div><h3 className="text-xs font-semibold text-on-surface-variant">{copy.when}</h3><p className="mt-1 font-semibold">{start}{end?` – ${end}`:''}</p>{event.timeLabel&&event.timeLabel!==dates&&<p className="mt-2 text-on-surface-variant">{event.timeLabel}</p>}</div>
   <div><h3 className="text-xs font-semibold text-on-surface-variant">{copy.audience}</h3><p className="mt-1">{event.audiences.map(a=>copy[a]).join(' · ')}</p></div>
-  <div><h3 className="text-xs font-semibold text-on-surface-variant">{copy.cost}</h3><p className="mt-1">{event.priceLabel}</p>{event.priceKind==='free'&&<p className="mt-1 text-xs leading-5 text-on-surface-variant">{copy.freeNote}</p>}</div>
+  <div><h3 className="text-xs font-semibold text-on-surface-variant">{copy.cost}</h3><p className="mt-1">{event.priceLabel || card[event.priceKind]}</p>{event.priceKind==='free'&&<p className="mt-1 text-xs leading-5 text-on-surface-variant">{copy.freeNote}</p>}</div>
   <div><h3 className="text-xs font-semibold text-on-surface-variant">{copy.booking}</h3><p className="mt-1">{copy[event.booking]}</p></div>
  </div>;
 }

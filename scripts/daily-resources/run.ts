@@ -7,13 +7,13 @@ import { categories, finalize, hash, localDate, reconcile, type ResourceRecord, 
 
 const args = process.argv.slice(2);
 if (args.includes('--help')) {
-  console.log('bun --no-env-file scripts/daily-resources/run.ts [--source=SOURCE_ID] [--out=PATH] [--probes]\nSources: ' + sources.map(s => s.id).join(', '));
+  console.log('bun --no-env-file scripts/daily-resources/run.ts [--source=SOURCE_ID ...] [--out=PATH] [--probes]\nSources: ' + sources.map(s => s.id).join(', '));
   process.exit(0);
 }
 for (const arg of args) if (!/^--(?:source=.+|out=.+|probes)$/.test(arg)) throw new Error(`Unknown argument: ${arg}`);
-const sourceId = args.find(a => a.startsWith('--source='))?.slice(9);
-const selected = sourceId ? sources.filter(s => s.id === sourceId) : sources;
-if (!selected.length) throw new Error('Unknown source ID');
+const requested = new Set(args.filter(a => a.startsWith('--source=')).map(a => a.slice(9)));
+const selected = requested.size ? sources.filter(s => requested.has(s.id)) : sources;
+if (requested.size && selected.length !== requested.size) throw new Error('Unknown source ID');
 const output = resolve(args.find(a => a.startsWith('--out='))?.slice(6) ?? 'artifacts/daily-resources');
 await mkdir(join(output, 'runs'), { recursive: true });
 const lockPath = join(output, '.crawl.lock');
@@ -39,7 +39,10 @@ try {
       console.log(`Fetching ${source.id}...`);
       const response = await transport.get(source.dataUrl);
       const rows = await source.parse(response.body, {get:url=>transport.get(url)});
-      const oldCount = previous.filter(row => row.sourceId === source.id && !row.warnings.includes('not_seen_in_latest_fetch')).length;
+      const oldCount = previous.filter(row =>
+        row.sourceId === source.id && !row.warnings.includes('not_seen_in_latest_fetch') &&
+        (!source.futureSessionsOnly || !row.event || row.event.date >= today)
+      ).length;
       if (rows.length < source.minRecords || (oldCount > 0 && rows.length < oldCount * 0.5)) throw new Error(`Abnormal count ${rows.length}; expected at least ${Math.max(source.minRecords, Math.ceil(oldCount * 0.5))}. Previous state retained.`);
       const fetchedAt = new Date().toISOString();
       const normalized = rows.map(row => finalize(row, { fetchedAt, today }));

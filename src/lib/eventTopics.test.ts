@@ -5,8 +5,8 @@ import { filterDailyResources, type DailyResource } from './dailyResources';
 test('groups common event titles without using a library venue as a learning signal', () => {
   expect(getEventTopics('STEM Night')).toEqual(['science']);
   expect(getEventTopics('Drop-In Computer Help')).toEqual(['science']);
-  expect(getEventTopics('Stories and Crafts at the Venice Farmer’s Market')).toEqual(['arts', 'learning']);
-  expect(getEventTopics('Seated Yoga and Exercises')).toEqual(['outdoors']);
+  expect(getEventTopics('Stories and Crafts at the Venice Farmer’s Market')).toEqual(['markets', 'arts', 'learning']);
+  expect(getEventTopics('Seated Yoga and Exercises')).toEqual(['sports']);
   expect(getEventTopics('Leona Canyon Native Plant Restoration')).toEqual(['outdoors']);
   expect(getEventTopics('English Conversation Class')).toEqual(['learning']);
   expect(getEventTopics('Q.Me Free Legal Clinic')).toEqual(['community']);

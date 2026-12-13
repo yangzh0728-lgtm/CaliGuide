@@ -27,9 +27,9 @@ export function losAngelesTime(date:string,time:string):string{
  const result=`${date}T${time}:00${offset}`;if(!Number.isFinite(Date.parse(result)))throw new Error('Invalid event time');return result;
 }
 function timeRange(label:string,date:string):[string|null,string|null]{
- const m=label.match(/(\d{1,2}):(\d{2})\s*(AM|PM)\s*[–—-]\s*(\d{1,2}):(\d{2})\s*(AM|PM)/i);
+ const m=label.match(/(\d{1,2})(?::(\d{2}))?\s*(AM|PM)\s*[–—-]\s*(\d{1,2})(?::(\d{2}))?\s*(AM|PM)/i);
  if(!m)return [null,null];
- const convert=(h:string,min:string,ap:string)=>`${String(Number(h)%12+(ap.toUpperCase()==='PM'?12:0)).padStart(2,'0')}:${min}`;
+ const convert=(h:string,min:string,ap:string)=>`${String(Number(h)%12+(ap.toUpperCase()==='PM'?12:0)).padStart(2,'0')}:${min??'00'}`;
  return [losAngelesTime(date,convert(m[1],m[2],m[3])),losAngelesTime(date,convert(m[4],m[5],m[6]))];
 }
 export function audience(label:string):EventAudience[]{
@@ -59,17 +59,52 @@ export async function parseSfplEvents(body:string):Promise<Resource[]>{
   return resource('sfpl-events',url.href,r.title,event,'bay-area');
  });
 }
+async function checkPetersenAdmission(row:Resource,detail:string){
+ const e=row.event!;
+ const [heading]=await select(detail,'.event-detail__hero-title');
+ const fields=await cards(detail,'.event-detail__info-item',{label:{selector:'.event-detail__info-label'},value:{selector:'.event-detail__info-value'}});
+ const info=Object.fromEntries(fields.map(f=>[f.label,f.value]));
+ const expectedDate=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',month:'long',day:'numeric',year:'numeric'}).format(new Date(e.date+'T12:00:00Z'));
+ if(!heading||!info.Date||!info.Time||!info.Price||!info.Location)throw new Error('Petersen detail fields missing');
+ if(heading.text!==row.title||info.Date!==expectedDate||info.Location!==e.venue||info.Price!=='Free'||info.Time!==e.timeLabel){
+  row.warnings.push('conflicting_event_details');return;
+ }
+ const paragraphs=await select(detail,'.event-detail__description p, .event-detail__description h6');
+ const description=paragraphs.map(p=>p.text).join('\n');
+ const restricted=/free with (?:the )?purchase of (?:museum )?admission|general admission is required/i.test(description);
+ if(restricted){
+  e.priceKind='mixed';e.priceLabel='活动不另收费，须购买或持有有效入馆门票';
+ }else if(/free and open to (?:the public|the community)/i.test(description)&&!/(?:free for members|members only|members-only|with admission)/i.test(description)){
+  e.priceKind='free';e.priceLabel='活动免费，对公众开放';
+ }
+ const age=description.match(/\bages (\d+\s*[-–]\s*\d+|\d+\+)/i);
+ if(age){
+  e.ageLabel=age[0];row.eligibility=age[0];
+  const upper=age[1].match(/[-–]\s*(\d+)$/);
+  if(upper&&Number(upper[1])<13)e.audiences=['children'];
+ }
+ if(/no registration is required/i.test(description))e.booking='not_required';
+ const restrictions=description.split(/(?<=[.!?])\s+|\n/).filter(line=>
+  /admission|ages\s+\d|guardians?|registration|required|first.come|availability lasts|members? only/i.test(line));
+ if(restrictions.length)row.conditions+='\n'+restrictions.join('\n');
+ const schedule=await select(detail,'.event-detail__extras-block--schedule p');
+ for(const part of schedule){
+  // A standalone operating interval is comparable; a list of subactivities is not.
+  if(!/^\d{1,2}(?::\d{2})?\s*(?:AM|PM)\s*[–—-]\s*\d{1,2}(?::\d{2})?\s*(?:AM|PM)$/i.test(part.text))continue;
+  const [start,end]=timeRange(part.text,e.date);
+  if(start!==e.startsAt||end!==e.endsAt){row.warnings.push('conflicting_event_details');break;}
+ }
+}
 export async function parsePetersenEvents(body:string,context?:EventContext):Promise<Resource[]>{
  const found=await cards(body,'article.events-v2__card',{title:{selector:'.events-v2__card-title'},url:{selector:'.events-v2__card-cta',attr:'href'},meta:{selector:'.events-v2__card-meta-row span'}});
  if(!found.length)throw new Error('Petersen calendar structure missing');
- const rows:Resource[]=[];
+ const rows:Resource[]=[];let detailCount=0;
  for(const r of found){
   if(!r.url)continue;const url=new URL(r.url,'https://petersen.org');
   if(url.origin!=='https://petersen.org'||!url.pathname.startsWith('/pages/petersen-event/'))continue;
   const date=r['data-date'];const lines=r.meta.split('\n');const timeLabel=lines.find(l=>/\d.*(?:AM|PM)/i.test(l))??'时间未注明';const [startsAt,endsAt]=timeRange(timeLabel,date);
-  const event:DailyEvent={date,startsAt,endsAt,timeLabel,audiences:['unspecified'],ageLabel:'来源列表未注明适合年龄',venue:lines.at(-1)||'Petersen Automotive Museum',priceKind:r['data-free']==='true'?'free':'unknown',priceLabel:r['data-free']==='true'?'免费':'请查看活动票价；未标为免费',booking:'unknown',status:r['data-sold-out']==='true'?'sold_out':/cancelled|canceled/i.test(r.title)?'cancelled':'scheduled'};
+  const event:DailyEvent={date,startsAt,endsAt,timeLabel,audiences:['unspecified'],ageLabel:'来源列表未注明适合年龄',venue:lines.at(-1)||'Petersen Automotive Museum',priceKind:'unknown',priceLabel:r['data-free']==='true'?'日历标注活动免费；入馆费用和适用条件待确认':'请查看活动票价；未标为免费',booking:'unknown',status:r['data-sold-out']==='true'?'sold_out':/cancelled|canceled/i.test(r.title)?'cancelled':'scheduled'};
   if(!['Petersen Automotive Museum','Entire Museum','Penthouse','Discovery Center'].includes(event.venue))continue;
-  if(event.priceKind==='free')event.priceLabel='活动日历标注免费；入馆门票及会员要求请查看详情';
   if(/MEMBERS ONLY/i.test(r.title)){event.priceKind='mixed';event.priceLabel='会员专属；需有效会员，活动日历标注不另收活动费';}
   // This featured source has explicit family/price terms on a separate official page.
   // Failure propagates so old evidence is retained without renewing its check time.
@@ -83,6 +118,10 @@ export async function parsePetersenEvents(body:string,context?:EventContext):Pro
    if(/Get Tickets Today|Secure your spot/i.test(text))event.booking='recommended';
   }
   const row=resource('petersen-events',url.href,r.title,event,'los-angeles');
+  if(context&&r['data-free']==='true'&&event.priceKind==='unknown'&&event.status==='scheduled'&&detailCount<12&&url.pathname!=='/pages/petersen-event/stem-nights'){
+   detailCount++;
+   await checkPetersenAdmission(row,(await context.get(url.href)).body);
+  }
   if(/MEMBERS ONLY/i.test(r.title))row.eligibility='仅限有效 Petersen 会员；年龄条件请查看主办方详情。';
   rows.push(row);
  }

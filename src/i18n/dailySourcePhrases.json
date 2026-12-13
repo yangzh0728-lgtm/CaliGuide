@@ -40,5 +40,355 @@
     "es": "De 10:00 a 16:00",
     "en": "10:00 am - 4:00 pm",
     "yue": "朝早 10 點至下晝 4 點"
+  },
+  "Road Race · Rockin' Shamrock": {
+    "zh-CN": "路跑 · Rockin' Shamrock",
+    "zh-TW": "路跑 · Rockin' Shamrock",
+    "es": "Carrera · Rockin' Shamrock",
+    "en": "Road Race · Rockin' Shamrock",
+    "yue": "路跑 · Rockin' Shamrock"
+  },
+  "Road Race · Happy Holidays": {
+    "zh-CN": "路跑 · Happy Holidays",
+    "zh-TW": "路跑 · Happy Holidays",
+    "es": "Carrera · Happy Holidays",
+    "en": "Road Race · Happy Holidays",
+    "yue": "路跑 · Happy Holidays"
+  },
+  "Road Race · Super Valentine": {
+    "zh-CN": "路跑 · Super Valentine",
+    "zh-TW": "路跑 · Super Valentine",
+    "es": "Carrera · Super Valentine",
+    "en": "Road Race · Super Valentine",
+    "yue": "路跑 · Super Valentine"
+  },
+  "Road Race · Long Beach Reindeer Run": {
+    "zh-CN": "路跑 · Long Beach Reindeer Run",
+    "zh-TW": "路跑 · Long Beach Reindeer Run",
+    "es": "Carrera · Long Beach Reindeer Run",
+    "en": "Road Race · Long Beach Reindeer Run",
+    "yue": "路跑 · Long Beach Reindeer Run"
+  },
+  "Road Race · Run in the New Year": {
+    "zh-CN": "路跑 · Run in the New Year",
+    "zh-TW": "路跑 · Run in the New Year",
+    "es": "Carrera · Run in the New Year",
+    "en": "Road Race · Run in the New Year",
+    "yue": "路跑 · Run in the New Year"
+  },
+  "Road Race · Happy New Year": {
+    "zh-CN": "路跑 · Happy New Year",
+    "zh-TW": "路跑 · Happy New Year",
+    "es": "Carrera · Happy New Year",
+    "en": "Road Race · Happy New Year",
+    "yue": "路跑 · Happy New Year"
+  },
+  "Road Race · Griffith Park Reindeer Run": {
+    "zh-CN": "路跑 · Griffith Park Reindeer Run",
+    "zh-TW": "路跑 · Griffith Park Reindeer Run",
+    "es": "Carrera · Griffith Park Reindeer Run",
+    "en": "Road Race · Griffith Park Reindeer Run",
+    "yue": "路跑 · Griffith Park Reindeer Run"
+  },
+  "Running Race · Victory · 10K, 5K, Half Marathon": {
+    "zh-CN": "跑步赛事 · Victory · 10K, 5K, 半程马拉松",
+    "zh-TW": "跑步賽事 · Victory · 10K, 5K, 半程馬拉松",
+    "es": "Carrera · Victory · 10K, 5K, Media maratón",
+    "en": "Running Race · Victory · 10K, 5K, Half Marathon",
+    "yue": "跑步賽事 · Victory · 10K, 5K, 半程馬拉松"
+  },
+  "Running Race · Summit Rock · 10K, 5K, Half Marathon": {
+    "zh-CN": "跑步赛事 · Summit Rock · 10K, 5K, 半程马拉松",
+    "zh-TW": "跑步賽事 · Summit Rock · 10K, 5K, 半程馬拉松",
+    "es": "Carrera · Summit Rock · 10K, 5K, Media maratón",
+    "en": "Running Race · Summit Rock · 10K, 5K, Half Marathon",
+    "yue": "跑步賽事 · Summit Rock · 10K, 5K, 半程馬拉松"
+  },
+  "Running Race · Diablo Trails Challenge · 10K, 50K, 5K, Half Marathon": {
+    "zh-CN": "跑步赛事 · Diablo Trails Challenge · 10K, 50K, 5K, 半程马拉松",
+    "zh-TW": "跑步賽事 · Diablo Trails Challenge · 10K, 50K, 5K, 半程馬拉松",
+    "es": "Carrera · Diablo Trails Challenge · 10K, 50K, 5K, Media maratón",
+    "en": "Running Race · Diablo Trails Challenge · 10K, 50K, 5K, Half Marathon",
+    "yue": "跑步賽事 · Diablo Trails Challenge · 10K, 50K, 5K, 半程馬拉松"
+  },
+  "Running Race · New Year's Day · 10K, 5K, Half Marathon": {
+    "zh-CN": "跑步赛事 · New Year's Day · 10K, 5K, 半程马拉松",
+    "zh-TW": "跑步賽事 · New Year's Day · 10K, 5K, 半程馬拉松",
+    "es": "Carrera · New Year's Day · 10K, 5K, Media maratón",
+    "en": "Running Race · New Year's Day · 10K, 5K, Half Marathon",
+    "yue": "跑步賽事 · New Year's Day · 10K, 5K, 半程馬拉松"
+  },
+  "Running Race · Coyote Hills · 10K, 5K, Half Marathon": {
+    "zh-CN": "跑步赛事 · Coyote Hills · 10K, 5K, 半程马拉松",
+    "zh-TW": "跑步賽事 · Coyote Hills · 10K, 5K, 半程馬拉松",
+    "es": "Carrera · Coyote Hills · 10K, 5K, Media maratón",
+    "en": "Running Race · Coyote Hills · 10K, 5K, Half Marathon",
+    "yue": "跑步賽事 · Coyote Hills · 10K, 5K, 半程馬拉松"
+  },
+  "Running Race · New Year's Eve · 13K, 5K, Half Marathon": {
+    "zh-CN": "跑步赛事 · New Year's Eve · 13K, 5K, 半程马拉松",
+    "zh-TW": "跑步賽事 · New Year's Eve · 13K, 5K, 半程馬拉松",
+    "es": "Carrera · New Year's Eve · 13K, 5K, Media maratón",
+    "en": "Running Race · New Year's Eve · 13K, 5K, Half Marathon",
+    "yue": "跑步賽事 · New Year's Eve · 13K, 5K, 半程馬拉松"
+  },
+  "Running Race · Western Pacific · 10K, 5K, Half Marathon": {
+    "zh-CN": "跑步赛事 · Western Pacific · 10K, 5K, 半程马拉松",
+    "zh-TW": "跑步賽事 · Western Pacific · 10K, 5K, 半程馬拉松",
+    "es": "Carrera · Western Pacific · 10K, 5K, Media maratón",
+    "en": "Running Race · Western Pacific · 10K, 5K, Half Marathon",
+    "yue": "跑步賽事 · Western Pacific · 10K, 5K, 半程馬拉松"
+  },
+  "Calabasas Farmers Market": {
+    "zh-CN": "Calabasas 农夫市集",
+    "zh-TW": "Calabasas 農夫市集",
+    "es": "Mercado agrícola de Calabasas",
+    "en": "Calabasas Farmers Market",
+    "yue": "Calabasas 農夫市集"
+  },
+  "Larchmont Village Farmers Market": {
+    "zh-CN": "Larchmont Village 农夫市集",
+    "zh-TW": "Larchmont Village 農夫市集",
+    "es": "Mercado agrícola de Larchmont Village",
+    "en": "Larchmont Village Farmers Market",
+    "yue": "Larchmont Village 農夫市集"
+  },
+  "La Canada Farmers Market": {
+    "zh-CN": "La Canada 农夫市集",
+    "zh-TW": "La Canada 農夫市集",
+    "es": "Mercado agrícola de La Canada",
+    "en": "La Canada Farmers Market",
+    "yue": "La Canada 農夫市集"
+  },
+  "Downey Farmers Market": {
+    "zh-CN": "Downey 农夫市集",
+    "zh-TW": "Downey 農夫市集",
+    "es": "Mercado agrícola de Downey",
+    "en": "Downey Farmers Market",
+    "yue": "Downey 農夫市集"
+  },
+  "Palmdale Farmers Market": {
+    "zh-CN": "Palmdale 农夫市集",
+    "zh-TW": "Palmdale 農夫市集",
+    "es": "Mercado agrícola de Palmdale",
+    "en": "Palmdale Farmers Market",
+    "yue": "Palmdale 農夫市集"
+  },
+  "Bunker Hill Farmers Market": {
+    "zh-CN": "Bunker Hill 农夫市集",
+    "zh-TW": "Bunker Hill 農夫市集",
+    "es": "Mercado agrícola de Bunker Hill",
+    "en": "Bunker Hill Farmers Market",
+    "yue": "Bunker Hill 農夫市集"
+  },
+  "Porter Ranch Farmers Market": {
+    "zh-CN": "Porter Ranch 农夫市集",
+    "zh-TW": "Porter Ranch 農夫市集",
+    "es": "Mercado agrícola de Porter Ranch",
+    "en": "Porter Ranch Farmers Market",
+    "yue": "Porter Ranch 農夫市集"
+  },
+  "Warner Center Farmers Market": {
+    "zh-CN": "Warner Center 农夫市集",
+    "zh-TW": "Warner Center 農夫市集",
+    "es": "Mercado agrícola de Warner Center",
+    "en": "Warner Center Farmers Market",
+    "yue": "Warner Center 農夫市集"
+  },
+  "Monrovia Farmers Market": {
+    "zh-CN": "Monrovia 农夫市集",
+    "zh-TW": "Monrovia 農夫市集",
+    "es": "Mercado agrícola de Monrovia",
+    "en": "Monrovia Farmers Market",
+    "yue": "Monrovia 農夫市集"
+  },
+  "Westlake Village Farmers Market": {
+    "zh-CN": "Westlake Village 农夫市集",
+    "zh-TW": "Westlake Village 農夫市集",
+    "es": "Mercado agrícola de Westlake Village",
+    "en": "Westlake Village Farmers Market",
+    "yue": "Westlake Village 農夫市集"
+  },
+  "Melrose Place Farmers Market": {
+    "zh-CN": "Melrose Place 农夫市集",
+    "zh-TW": "Melrose Place 農夫市集",
+    "es": "Mercado agrícola de Melrose Place",
+    "en": "Melrose Place Farmers Market",
+    "yue": "Melrose Place 農夫市集"
+  },
+  "Claremont Farmers & Artisans Market": {
+    "zh-CN": "Claremont 农夫与手作市集",
+    "zh-TW": "Claremont 農夫與手作市集",
+    "es": "Mercado agrícola y artesanal de Claremont",
+    "en": "Claremont Farmers & Artisans Market",
+    "yue": "Claremont 農夫與手作市集"
+  },
+  "Ferry Plaza Farmers Market · Thursday": {
+    "zh-CN": "Ferry Plaza 农夫市集 · 周四",
+    "zh-TW": "Ferry Plaza 農夫市集 · 週四",
+    "es": "Mercado agrícola de Ferry Plaza · jueves",
+    "en": "Ferry Plaza Farmers Market · Thursday",
+    "yue": "Ferry Plaza 農夫市集 · 週四"
+  },
+  "Alemany Farmers Market": {
+    "zh-CN": "Alemany 农夫市集",
+    "zh-TW": "Alemany 農夫市集",
+    "es": "Mercado agrícola de Alemany",
+    "en": "Alemany Farmers Market",
+    "yue": "Alemany 農夫市集"
+  },
+  "Ferry Plaza Farmers Market · Tuesday": {
+    "zh-CN": "Ferry Plaza 农夫市集 · 周二",
+    "zh-TW": "Ferry Plaza 農夫市集 · 週二",
+    "es": "Mercado agrícola de Ferry Plaza · martes",
+    "en": "Ferry Plaza Farmers Market · Tuesday",
+    "yue": "Ferry Plaza 農夫市集 · 週二"
+  },
+  "Ferry Plaza Farmers Market · Saturday": {
+    "zh-CN": "Ferry Plaza 农夫市集 · 周六",
+    "zh-TW": "Ferry Plaza 農夫市集 · 週六",
+    "es": "Mercado agrícola de Ferry Plaza · sábado",
+    "en": "Ferry Plaza Farmers Market · Saturday",
+    "yue": "Ferry Plaza 農夫市集 · 週六"
+  },
+  "Little Italy Mercato Farmers Market · Saturday": {
+    "zh-CN": "Little Italy Mercato 农夫市集 · 周六",
+    "zh-TW": "Little Italy Mercato 農夫市集 · 週六",
+    "es": "Mercado agrícola de Little Italy Mercato · sábado",
+    "en": "Little Italy Mercato Farmers Market · Saturday",
+    "yue": "Little Italy Mercato 農夫市集 · 週六"
+  },
+  "Little Italy Mercato Farmers Market · Wednesday": {
+    "zh-CN": "Little Italy Mercato 农夫市集 · 周三",
+    "zh-TW": "Little Italy Mercato 農夫市集 · 週三",
+    "es": "Mercado agrícola de Little Italy Mercato · miércoles",
+    "en": "Little Italy Mercato Farmers Market · Wednesday",
+    "yue": "Little Italy Mercato 農夫市集 · 週三"
+  },
+  "Chula Vista Farmers Market": {
+    "zh-CN": "Chula Vista 农夫市集",
+    "zh-TW": "Chula Vista 農夫市集",
+    "es": "Mercado agrícola de Chula Vista",
+    "en": "Chula Vista Farmers Market",
+    "yue": "Chula Vista 農夫市集"
+  },
+  "Road Race · O’side Turkey Trot": {
+    "zh-CN": "路跑 · O’side Turkey Trot",
+    "zh-TW": "路跑 · O’side Turkey Trot",
+    "es": "Carrera · O’side Turkey Trot",
+    "en": "Road Race · O’side Turkey Trot",
+    "yue": "路跑 · O’side Turkey Trot"
+  },
+  "Road Race · Pacific Beach Half Marathon & 5K": {
+    "zh-CN": "路跑 · Pacific Beach 半程马拉松 & 5K",
+    "zh-TW": "路跑 · Pacific Beach 半程馬拉松 & 5K",
+    "es": "Carrera · Pacific Beach Media maratón & 5K",
+    "en": "Road Race · Pacific Beach Half Marathon & 5K",
+    "yue": "路跑 · Pacific Beach 半程馬拉松 & 5K"
+  },
+  "Road Race · San Diego Resolution Run Half Marathon, 10K, 5K": {
+    "zh-CN": "路跑 · San Diego Resolution Run 半程马拉松, 10K, 5K",
+    "zh-TW": "路跑 · San Diego Resolution Run 半程馬拉松, 10K, 5K",
+    "es": "Carrera · San Diego Resolution Run Media maratón, 10K, 5K",
+    "en": "Road Race · San Diego Resolution Run Half Marathon, 10K, 5K",
+    "yue": "路跑 · San Diego Resolution Run 半程馬拉松, 10K, 5K"
+  },
+  "Road Race · San Diego Leprechaun Run": {
+    "zh-CN": "路跑 · San Diego Leprechaun Run",
+    "zh-TW": "路跑 · San Diego Leprechaun Run",
+    "es": "Carrera · San Diego Leprechaun Run",
+    "en": "Road Race · San Diego Leprechaun Run",
+    "yue": "路跑 · San Diego Leprechaun Run"
+  },
+  "Junior Badminton · 2027 DAVE FREEMAN JR. SOCAL OLC": {
+    "zh-CN": "青少年羽毛球赛 · 2027 DAVE FREEMAN JR. SOCAL OLC",
+    "zh-TW": "青少年羽毛球賽 · 2027 DAVE FREEMAN JR. SOCAL OLC",
+    "es": "Bádminton juvenil · 2027 DAVE FREEMAN JR. SOCAL OLC",
+    "en": "Junior Badminton · 2027 DAVE FREEMAN JR. SOCAL OLC",
+    "yue": "青少年羽毛球賽 · 2027 DAVE FREEMAN JR. SOCAL OLC"
+  },
+  "Junior Badminton · 2027 YONEX SOCAL ORC": {
+    "zh-CN": "青少年羽毛球赛 · 2027 YONEX SOCAL ORC",
+    "zh-TW": "青少年羽毛球賽 · 2027 YONEX SOCAL ORC",
+    "es": "Bádminton juvenil · 2027 YONEX SOCAL ORC",
+    "en": "Junior Badminton · 2027 YONEX SOCAL ORC",
+    "yue": "青少年羽毛球賽 · 2027 YONEX SOCAL ORC"
+  },
+  "YONEX LA International Series 2026 · Badminton Finals 洛杉矶羽毛球国际赛决赛": {
+    "zh-CN": "YONEX 洛杉矶羽毛球国际赛 2026 · 决赛",
+    "zh-TW": "YONEX 洛杉磯羽球國際賽 2026 · 決賽",
+    "es": "Finales de bádminton · YONEX LA International Series 2026",
+    "en": "YONEX LA International Series 2026 · Badminton Finals",
+    "yue": "YONEX 洛杉磯羽球國際賽 2026 · 決賽"
+  },
+  "按主办方每周公布的时段推算下一场。节假日或天气可能影响开市，出发前请查看原始公告。现场购物另付费。": {
+    "zh-CN": "按主办方每周公布的时段推算下一场。节假日或天气可能影响开市，出发前请查看原始公告。现场购物另付费。",
+    "zh-TW": "下一場日期依主辦方每週時段推算。假日或天氣可能影響開市，出發前請確認公告。購物另付費。",
+    "es": "La fecha se calcula según el horario semanal. Confirma posibles cambios por festivos o mal tiempo. Las compras se pagan aparte.",
+    "en": "The next date is based on the weekly schedule. Check for holiday or weather changes before going. Purchases cost extra.",
+    "yue": "下一場日期依主辦方每週時段推算。假日或天氣可能影響開市，出發前請確認公告。購物另付費。"
+  },
+  "参赛须报名。组别、年龄限制、费用、剩余名额和起跑时间请查看主办方赛事页。": {
+    "zh-CN": "参赛须报名。组别、年龄限制、费用、剩余名额和起跑时间请查看主办方赛事页。",
+    "zh-TW": "參賽須報名。組別、年齡限制、費用、剩餘名額和起跑時間請查看主辦方賽事頁。",
+    "es": "Se requiere inscripción para competir. Consulta las categorías, edades, tarifas, plazas y horarios con el organizador.",
+    "en": "Registration is required to race. Check the organizer for divisions, age limits, fees, availability and start times.",
+    "yue": "參賽須報名。組別、年齡限制、費用、剩餘名額和起跑時間請查看主辦方賽事頁。"
+  },
+  "美国羽协青少年暂定赛程。参赛资格、报名期限和观众入场规定请向主办方确认。": {
+    "zh-CN": "美国羽协青少年暂定赛程。参赛资格、报名期限和观众入场规定请向主办方确认。",
+    "zh-TW": "美國羽協青少年暫定賽程。參賽資格、報名期限與觀眾入場規定請向主辦方確認。",
+    "es": "Calendario juvenil provisional de USA Badminton. Confirma los requisitos, plazos de inscripción y acceso del público.",
+    "en": "Tentative USA Badminton junior schedule. Confirm eligibility, entry deadlines and spectator access with the organizer.",
+    "yue": "美國羽協青少年暫定賽程。參賽資格、報名期限與觀眾入場規定請向主辦方確認。"
+  },
+  "男单、女单、男双、女双和混双决赛。赛程可能调整，出发前请确认观众席、门票和实际开赛时间。此链接为赛事规程，不提供选手报名。": {
+    "zh-CN": "男单、女单、男双、女双和混双决赛。赛程可能调整，出发前请确认观众席、门票和实际开赛时间。此链接为赛事规程，不提供选手报名。",
+    "zh-TW": "男女單打、男女雙打及混雙決賽。時間可能調整，請先確認座位、票價與開賽時間。連結為賽事規程，無法報名參賽。",
+    "es": "Finales individuales, de dobles y dobles mixtos. Confirma asientos, entradas y horarios. El enlace abre el reglamento y no permite inscripciones.",
+    "en": "Finals for singles, doubles and mixed doubles. Confirm seating, tickets and start times before visiting. The link leads to the prospectus, not player registration.",
+    "yue": "男女單打、男女雙打及混雙決賽。時間可能調整，請先確認座位、票價與開賽時間。連結為賽事規程，無法報名參賽。"
+  },
+  "观众票价待确认": {
+    "zh-CN": "观众票价待确认",
+    "zh-TW": "觀眾票價待確認",
+    "es": "Precio de entrada por confirmar",
+    "en": "Spectator price unconfirmed",
+    "yue": "觀眾票價待確認"
+  },
+  "决赛暂定时段": {
+    "zh-CN": "决赛暂定时段",
+    "zh-TW": "決賽暫定時段",
+    "es": "Horario provisional de las finales",
+    "en": "Tentative finals schedule",
+    "yue": "決賽暫定時段"
+  },
+  "本条为决赛赛程。观众入场条件和年龄限制请向场馆确认。": {
+    "zh-CN": "本条为决赛赛程。观众入场条件和年龄限制请向场馆确认。",
+    "zh-TW": "決賽賽程。觀眾入場條件與年齡限制請向場館確認。",
+    "es": "Confirma con el recinto las condiciones de acceso y las edades permitidas para las finales.",
+    "en": "Confirm spectator admission and age restrictions for the finals with the venue.",
+    "yue": "決賽賽程。觀眾入場條件與年齡限制請向場館確認。"
+  },
+  "票价及余票请查看官方页面": {
+    "zh-CN": "票价及余票请查看官方页面",
+    "zh-TW": "票價與餘票請查看官方頁面",
+    "es": "Consulta precios y disponibilidad en el sitio oficial.",
+    "en": "Check the official site for prices and availability.",
+    "yue": "票價與餘票請查看官方頁面"
+  },
+  "现场观赛，入场年龄和购票要求以场馆规定为准。": {
+    "zh-CN": "现场观赛，入场年龄和购票要求以场馆规定为准。",
+    "zh-TW": "現場觀賽，入場年齡和購票要求以場館規定為準。",
+    "es": "Evento para espectadores. Consulta las restricciones de edad y las condiciones de entrada del recinto.",
+    "en": "For spectators. Check the venue’s age and ticket requirements.",
+    "yue": "現場觀賽，入場年齡和購票要求以場館規定為準。"
+  },
+  "主队列在前面。请在购票或出发前核对开赛时间、余票及场馆规定。": {
+    "zh-CN": "主队列在前面。请在购票或出发前核对开赛时间、余票及场馆规定。",
+    "zh-TW": "主隊列在前面。請於購票或出發前核對開賽時間、餘票與場館規定。",
+    "es": "El equipo local aparece primero. Confirma el horario, las entradas y las normas del recinto antes de comprar o salir.",
+    "en": "The home team is listed first. Check start time, ticket availability and venue rules before buying tickets or traveling.",
+    "yue": "主隊列在前面。請於購票或出發前核對開賽時間、餘票與場館規定。"
   }
 }

@@ -19,7 +19,7 @@
       "account_and_location_eligibility_required"
     ],
     "evidence": "Official public terms reviewed; individual account eligibility and redemption not tested. Rechecked on 2026-11-22 UTC against the official public terms and, where referenced, supporting FAQ. Amount, eligibility, location and expiry constraints unchanged; no account access or redemption. Revisited the official public terms on 2026-11-27 UTC; rechecked US scope, amount, eligibility, exclusions and stated deadlines. Peacock and Costco supporting FAQs were also revisited. Terms remain consistent with this record; no account access or redemption.",
-    "checkedAt": "2026-11-27T04:03:59.516799+00:00",
+    "checkedAt": "2026-12-12T16:58:51+00:00",
     "redemptionUrl": "https://www.instacart.com/",
     "exactEndAt": "2026-12-31T23:59:00-08:00"
   },
@@ -38,12 +38,12 @@
     "eligibility": "合资格美国 Mastercard 信用卡持卡人可为新或现有 Instacart+ 用户；借记卡用户须在 2025-09-01 时为新会员。两单期间均须有效会员；现有会员须直接在 Instacart 网站或 App 购买，第三方购买后关联不适用。Apple Card／数字钱包不适用。",
     "conditions": "每月两笔订单均须向单一商家购买满 $10，并使用注册时相同卡种（信用卡或借记卡）；第一笔完成后，第二笔自动减 $10，须使用同一注册个人／商业资料。月券不结转，不含酒、礼卡、处方药、餐饮及税费小费。三个月试用另有资格：2025-09-01 以来未持有会员（特定例外见官方）；试用结束自动到期，除非选择付费续订，付费后自动续费。",
     "validFrom": "2025-09-01",
-    "validTo": "2027-01-31",
+    "validTo": "2028-01-31",
     "warnings": [
       "account_and_location_eligibility_required"
     ],
-    "evidence": "Official public terms reviewed; individual account eligibility and redemption not tested. Rechecked on 2026-11-22 UTC against the official public terms and, where referenced, supporting FAQ. Amount, eligibility, location and expiry constraints unchanged; no account access or redemption. Revisited the official public terms on 2026-11-27 UTC; rechecked US scope, amount, eligibility, exclusions and stated deadlines. Peacock and Costco supporting FAQs were also revisited. Terms remain consistent with this record; no account access or redemption.",
-    "checkedAt": "2026-11-27T04:03:59.516799+00:00",
+    "evidence": "Instacart program and monthly coupon terms, including 2028-01-31 end, verified against the Mastercard US Standard benefits page https://www.mastercard.com/us/en/personal/find-a-card/credit-card/standard-mastercard.html . Credit and debit eligibility, direct enrollment, monthly thresholds, wallet exclusions and trial rules checked. No individual card or account checked.",
+    "checkedAt": "2026-12-12T16:58:51+00:00",
     "redemptionUrl": "https://www.instacart.com/p/mastercard-offer"
   },
   {
@@ -65,8 +65,8 @@
     "warnings": [
       "account_and_location_eligibility_required"
     ],
-    "evidence": "Revisited the current official public announcement/terms on 2026-11-26 UTC. Amounts, account targeting, paid membership/renewal requirements, exclusions, regions and stated deadlines remain unchanged. Personal eligibility, activation, purchase and redemption not tested.",
-    "checkedAt": "2026-11-26T04:01:22.896264+00:00",
+    "evidence": "DoorDash announcement and catering footnote rechecked: first qualifying catering order, $200 minimum, $150 cap, eligible markets including LA and SF Bay Area, code and November 30 end date.",
+    "checkedAt": "2026-12-01T04:04:22.168029+00:00",
     "redemptionUrl": "https://www.doordash.com/catering"
   },
   {
@@ -111,8 +111,8 @@
     "warnings": [
       "account_and_location_eligibility_required"
     ],
-    "evidence": "Revisited the current official public announcement/terms on 2026-11-26 UTC. Amounts, account targeting, paid membership/renewal requirements, exclusions, regions and stated deadlines remain unchanged. Personal eligibility, activation, purchase and redemption not tested.",
-    "checkedAt": "2026-11-26T04:01:22.896264+00:00",
+    "evidence": "Rechecked DoorDash US public help terms: account-selected monthly members upgrading to the recurring $96 annual plan, up to $10 on each of three eligible orders, exclusions and account-specific availability.",
+    "checkedAt": "2026-12-11T04:09:33+00:00",
     "redemptionUrl": "https://www.doordash.com/dashpass"
   },
   {
@@ -134,8 +134,8 @@
     "warnings": [
       "account_and_location_eligibility_required"
     ],
-    "evidence": "Revisited the current official public announcement/terms on 2026-11-26 UTC. Amounts, account targeting, paid membership/renewal requirements, exclusions, regions and stated deadlines remain unchanged. Personal eligibility, activation, purchase and redemption not tested.",
-    "checkedAt": "2026-11-26T04:01:22.896264+00:00",
+    "evidence": "Rechecked DoorDash US public help terms: selected accounts paying by Cash App Pay, seven-day window, one delivery order of $15 or more, 15% up to $12, excluded stores and alcohol, fees, taxes and gratuity.",
+    "checkedAt": "2026-12-11T04:09:33+00:00",
     "redemptionUrl": "https://www.doordash.com/"
   },
   {
@@ -150,15 +150,15 @@
     "sourceUrl": "https://www.target.com/help/article/000071290",
     "address": null,
     "schedule": null,
-    "eligibility": "Target Circle 会员；需在生日之前或当天填写生日，且账户收到生日奖励。",
-    "conditions": "生日当天发放 5% 折扣，有效期 30 天。到 Target App 的 Wallet 或 Circle 网页查看奖励、商品排除和个人截止日；不是所有商品通用，不能据此保证叠加。",
+    "eligibility": "须为 Target Circle 会员并在生日前填写生日。生日当天新注册的会员也可在当天获发奖励，具体以账户显示为准。",
+    "conditions": "官方帮助页列出的生日优惠为一次购物减 5%，有效期 30 天。每个账户每年限一份，实际奖励可能不同。请在 Target App 的 Wallet 或 Circle 网页核对商品范围及个人截止日。",
     "validFrom": null,
     "validTo": null,
     "warnings": [
       "account_and_location_eligibility_required"
     ],
-    "evidence": "Official public eligibility and terms re-opened and compared on 2026-11-22 America/Los_Angeles; existing amounts, eligibility, limits and expiry basis confirmed unchanged. Account eligibility, tickets, pass availability and live inventory not tested.",
-    "checkedAt": "2026-11-23T04:00:13.089281+00:00",
+    "evidence": "Target help confirms birthday enrollment timing, 5%, 30 days and account-specific Wallet restrictions.",
+    "checkedAt": "2026-12-13T04:05:41+00:00",
     "redemptionUrl": "https://www.target.com/help/article/000071290"
   },
   {
@@ -180,8 +180,8 @@
     "warnings": [
       "account_and_location_eligibility_required"
     ],
-    "evidence": "Official public eligibility and terms re-opened and compared on 2026-11-22 America/Los_Angeles; existing amounts, eligibility, limits and expiry basis confirmed unchanged. Account eligibility, tickets, pass availability and live inventory not tested.",
-    "checkedAt": "2026-11-23T04:00:13.089281+00:00",
+    "evidence": "Nike US birthday terms confirm enrollment timing, eligible channels, $100 minimum, first $500, 10%, single use, exclusions and personal expiry.",
+    "checkedAt": "2026-12-13T04:05:41+00:00",
     "redemptionUrl": "https://www.nike.com/help/a/birthday-promo-terms"
   },
   {
@@ -203,8 +203,8 @@
     "warnings": [
       "account_and_location_eligibility_required"
     ],
-    "evidence": "Official public eligibility and terms re-opened and compared on 2026-11-22 America/Los_Angeles; existing amounts, eligibility, limits and expiry basis confirmed unchanged. Account eligibility, tickets, pass availability and live inventory not tested.",
-    "checkedAt": "2026-11-23T04:00:13.089281+00:00",
+    "evidence": "California Everyday Discounts lists 15% off full adult fare, ages 13–25 with student ID, eligible state routes and excluded long-distance services.",
+    "checkedAt": "2026-12-13T04:05:41+00:00",
     "redemptionUrl": "https://www.amtrak.com/california-everyday-discounts"
   },
   {
@@ -226,8 +226,8 @@
     "warnings": [
       "account_and_location_eligibility_required"
     ],
-    "evidence": "Official public eligibility and terms re-opened and compared on 2026-11-22 America/Los_Angeles; existing amounts, eligibility, limits and expiry basis confirmed unchanged. Account eligibility, tickets, pass availability and live inventory not tested.",
-    "checkedAt": "2026-11-23T04:00:13.089281+00:00",
+    "evidence": "California Everyday Discounts lists 15% off regular adult fare for ages 62+, eligible state routes and excluded long-distance services.",
+    "checkedAt": "2026-12-13T04:05:41+00:00",
     "redemptionUrl": "https://www.amtrak.com/california-everyday-discounts"
   },
   {
@@ -269,14 +269,14 @@
       "days": "周六、周日"
     },
     "eligibility": "最多 3 名 17 岁及以下儿童须与持有效付费车票的成人同行；仅 Metrolink 周末服务。",
-    "conditions": "成人仍需购票；第四名及以上儿童的票价请查官网。出发前确认周末班次、线路及成人当前票价；不把该活动当作全家免费或其他铁路通用优惠。",
+    "conditions": "成人须持有效付费车票或通票。周六、周日适用，工作日节假日不适用此周末优惠。Amtrak 的 Codeshare 和 Rail 2 Rail 班次除外。超过三名儿童时，请向 Metrolink 核对其余乘客票价。",
     "validFrom": null,
     "validTo": null,
     "warnings": [
       "account_and_location_eligibility_required"
     ],
-    "evidence": "Official public eligibility and terms re-opened and compared on 2026-11-22 America/Los_Angeles; existing amounts, eligibility, limits and expiry basis confirmed unchanged. Account eligibility, tickets, pass availability and live inventory not tested.",
-    "checkedAt": "2026-11-23T04:00:13.089281+00:00",
+    "evidence": "Kids Ride Free weekend FAQ confirms up to three passengers age 17 or younger per fare-paying adult on Metrolink weekend service.",
+    "checkedAt": "2026-12-13T04:05:41+00:00",
     "redemptionUrl": "https://metrolinktrains.com/ticketsOverview/discounts/current-promotions/kids-ride-free"
   },
   {
@@ -290,7 +290,7 @@
     "warnings": [
       "confirm_availability_before_visit"
     ],
-    "checkedAt": "2026-11-23T04:00:13.089281+00:00",
+    "checkedAt": "2026-12-08T04:03:55+00:00",
     "sourceId": "review-sd-food-bank",
     "sourceRecordId": "food-locator",
     "category": "food",
@@ -298,7 +298,7 @@
     "sourceUrl": "https://www.sandiegofoodbank.org/get-food/",
     "eligibility": "需要食物援助的居民；各领取点和项目的资格要求不同。60 岁及以上可筛选长者项目，具体收入条件请查看官方说明。",
     "conditions": "在官方地图输入邮编，按日期与距离筛选；出发前确认领取点的资格、食品种类、关闭通知和登记要求。部分站点支持 Food Bank ID Card，并非所有地点都要求或提供该卡。查询协助：1-866-350-3663（周一至周五 8:00–17:00；这是咨询时间，不是统一领取时间）。",
-    "evidence": "Official public eligibility and terms re-opened and compared on 2026-11-22 America/Los_Angeles; existing amounts, eligibility, limits and expiry basis confirmed unchanged. Account eligibility, tickets, pass availability and live inventory not tested."
+    "evidence": "Food Bank locator instructions confirm ZIP/day filters, pantry-specific rules, optional site ID, 60+ filter and weekday helpline hours."
   },
   {
     "regions": [
@@ -311,7 +311,7 @@
     "warnings": [
       "confirm_availability_before_visit"
     ],
-    "checkedAt": "2026-11-23T04:00:13.089281+00:00",
+    "checkedAt": "2026-12-08T04:03:55+00:00",
     "sourceId": "review-sd-discover-go",
     "sourceRecordId": "library-passes",
     "category": "culture",
@@ -320,7 +320,7 @@
     "redemptionUrl": "https://sandiego.discoverandgo.net/",
     "eligibility": "16 岁及以上圣地亚哥居民，持状态正常的永久 San Diego Public Library 借书证；Student EXCEL 卡不适用。",
     "conditions": "用借书证登录预约；最多同时保留两笔预约，可提前最多三个月选择。名额先到先得，人数及免费／优惠范围以各场馆通行证为准。入场需有效带照片证件，姓名和日期须与通行证一致；打印或下载后不能取消预约。",
-    "evidence": "Official public eligibility and terms re-opened and compared on 2026-11-22 America/Los_Angeles; existing amounts, eligibility, limits and expiry basis confirmed unchanged. Account eligibility, tickets, pass availability and live inventory not tested."
+    "evidence": "San Diego Public Library confirms permanent cards in good standing, residency, 16+, EXCEL exclusion, two reservations, three-month window, ID and cancellation rules."
   },
   {
     "regions": [
@@ -333,7 +333,7 @@
     "warnings": [
       "confirm_availability_before_visit"
     ],
-    "checkedAt": "2026-11-23T04:00:13.089281+00:00",
+    "checkedAt": "2026-12-08T04:03:55+00:00",
     "sourceId": "review-sd-miramar",
     "sourceRecordId": "self-load-compost-mulch",
     "category": "garden",
@@ -341,7 +341,7 @@
     "sourceUrl": "https://www.sandiego.gov/environmental-services/miramar/greenery/cmw",
     "eligibility": "圣地亚哥市居民，需提供市内居住证明；县内其他城市居民不自动符合免费资格。",
     "conditions": "居民可自装最多 2 立方码的堆肥或 4 英寸覆盖物。请自备铲子、容器及篷布，运输时必须覆盖物料。工作人员代装和 wood chips 木片另收费；其他规格产品不属于这一免费项目。出发前核对供应、入口与开放时间。",
-    "evidence": "Official public eligibility and terms re-opened and compared on 2026-11-22 America/Los_Angeles; existing amounts, eligibility, limits and expiry basis confirmed unchanged. Account eligibility, tickets, pass availability and live inventory not tested."
+    "evidence": "Miramar Greenery resident self-load price table confirms compost or 4-inch mulch, two cubic yards, residency proof, covered loads and separate loading/wood chip charges."
   },
   {
     "sourceId": "review-verizon-netflix-max",
@@ -359,15 +359,15 @@
       "days": "按月付费权益；来源未注明固定结束日期，可随时终止活动"
     },
     "eligibility": "美国 50 州或华盛顿特区合法居民，年满 18 岁；需已激活的合资格 Verizon Simplicity、Unlimited Welcome／Plus／Ultimate 手机套餐，或条款列明的 5G Home、LTE Home、Home Internet Lite、Fios 网络套餐；Fios Classic Standalone 不适用。每条合资格线路／账户限一份，实际可添加权益以套餐为准。",
-    "conditions": "每月另付 $13，基础手机／网络套餐费另计；加入即开始计费，Netflix Standard with ads 和 HBO Max Basic with Ads 需分别激活。不是免费试用，也不是所有 Verizon 用户均符合。\n官方 FAQ 按当前两项单买价格合计 $19.98/月比较，节省 $6.98/月；价格可能调整。\n旧 Netflix 在完成关联前可能继续单独收费；取消该权益后，关联的旧 Netflix 账户会恢复向原支付方式收费。现有 HBO Max 需按来源说明替换；第三方代收的旧订阅不会自动取消，须自行管理。\n可通过 My Verizon 取消该权益；未代用户操作账户或确认个人资格。\n权益按月自动续费；购买后 90 天内至少激活其中一项，否则权益自动取消。当期取消不退还或按比例退还当月 $13。",
+    "conditions": "每月另付 $13，基础手机／网络套餐费另计；加入即开始计费，Netflix Standard with ads 和 HBO Max Basic with Ads 需分别激活。不是免费试用，也不是所有 Verizon 用户均符合。\n官方 FAQ 按当前两项单买价格合计 $19.98/月比较，节省 $6.98/月；价格可能调整。\n旧 Netflix 在完成关联前可能继续单独收费；取消该权益后，关联的旧 Netflix 账户可能恢复向原支付方式收费。现有 HBO Max 需按来源说明替换；第三方代收的旧订阅不会自动取消，须自行管理。\n可通过 My Verizon 取消该权益；未代用户操作账户或确认个人资格。\n权益按月自动续费；购买后 90 天内至少激活其中一项，否则权益自动取消。当期取消不退还或按比例退还当月 $13。",
     "validFrom": null,
     "validTo": null,
     "warnings": [
       "account_and_plan_eligibility_required",
       "recurring_paid_subscription"
     ],
-    "evidence": "Official Verizon legal terms and FAQ revisited 2026-11-23: $13 monthly fee, US age 18+ and eligible plans, separate activation, 90-day activation limit, existing billing and cancellation conditions rechecked; personal eligibility not tested.",
-    "checkedAt": "2026-11-24T04:03:33.568050+00:00"
+    "evidence": "Reviewed Verizon Netflix & HBO Max perk legal terms and FAQ at https://www.verizon.com/support/netflix-max-perk-faqs/ for eligibility, $13 monthly charge, $6.98 comparison, 90-day activation, billing and cancellation.",
+    "checkedAt": "2026-12-09T03:59:40+00:00"
   },
   {
     "sourceId": "review-bofa-museums",
@@ -385,7 +385,7 @@
       "days": "每月第一个完整周末；部分场馆仅周六或仅周日。开放时间及预约须向场馆确认。"
     },
     "eligibility": "需出示本人有效的 Bank of America、Merrill 或 Bank of America Private Bank 信用卡／借记卡，以及政府签发的有效带照片证件；每位合资格持卡人限本人一份常规入场权益，不包含同行家人或朋友。",
-    "conditions": "仅限官方名单中的参与场馆；不可转让、不可与其他优惠叠加，且不保证入场。特别展览、独立售票展览、增值体验及募款活动不包含，相关费用另付。\n官方当前名单包括洛杉矶 Autry Museum、LACMA、Skirball；湾区包括 Computer History Museum、Oakland Museum of California、de Young、Legion of Honor。San José Museum of Art 仅周日参与。名单与入场程序可能变动，出发前查看官方地图中的场馆说明。\n来源未注明项目固定结束日期；未操作账户、申请银行卡、预订门票或确认个人资格。",
+    "conditions": "限参与场馆的常规门票。特别展览、独立售票项目、额外体验及募款活动需另行确认或付费。权益仅供持卡人本人使用，同行宾客另行购票。\n洛杉矶参与场馆包括 Autry、LACMA 和 Skirball，湾区包括 Computer History Museum、Oakland Museum of California、de Young 和 Legion of Honor。各馆开放日、预约和名额可能不同，请在官方名单中选择场馆核对。",
     "validFrom": null,
     "validTo": null,
     "warnings": [
@@ -393,8 +393,8 @@
       "museum_and_date_restrictions",
       "admission_not_guaranteed"
     ],
-    "evidence": "Official Bank of America eligibility terms and museum list revisited 2026-11-23: active card and photo ID, one general admission for cardholder only, first full weekend, LA/Bay venues, San Jose Sunday-only and exhibition exclusions rechecked. No booking.",
-    "checkedAt": "2026-11-24T04:03:33.568050+00:00"
+    "evidence": "Checked Bank of America program terms and California partner roster at https://about.bankofamerica.com/en/making-an-impact/museums-on-us-partners . Removed the concluded December 5–6 San José example.",
+    "checkedAt": "2026-12-09T03:59:40+00:00"
   },
   {
     "sourceId": "review-walmart-expedia",
@@ -416,8 +416,8 @@
     "warnings": [
       "account_and_location_eligibility_required"
     ],
-    "evidence": "Revisited official Walmart+ terms section 2.6, Walmart+ Travel FAQ and Walmart Cash terms; US billing-address eligibility and earning rules verified. Individual account eligibility and booking not tested. Supporting FAQ: https://www.walmart.com/help/article/walmart-travel/0f75ff42ece74f9ca0bcae0c1e73e86d Rechecked on 2026-11-22 UTC against the official public terms and, where referenced, supporting FAQ. Amount, eligibility, location and expiry constraints unchanged; no account access or redemption.",
-    "checkedAt": "2026-11-22T03:58:58.156322+00:00"
+    "evidence": "Walmart+ terms §§1 and 2.6 (US billing address, membership at booking, 2% airfare and 10% other eligible bookings excluding fees, timing and changes) and the linked Cash terms and official Travel FAQ were reviewed. https://www.walmart.com/help/article/walmart-travel/0f75ff42ece74f9ca0bcae0c1e73e86d",
+    "checkedAt": "2026-12-08T04:03:55+00:00"
   },
   {
     "sourceId": "review-instacart-peacock",
@@ -440,7 +440,7 @@
       "account_and_location_eligibility_required"
     ],
     "evidence": "Official Peacock benefit terms and current Instacart partnership FAQ actually revisited; US eligibility, account-owner and existing-subscriber restrictions preserved. No login, subscription cancellation or activation performed. FAQ: https://www.instacart.com/help/section/107169420/340164528 Rechecked on 2026-11-22 UTC against the official public terms and, where referenced, supporting FAQ. Amount, eligibility, location and expiry constraints unchanged; no account access or redemption. Revisited the official public terms on 2026-11-27 UTC; rechecked US scope, amount, eligibility, exclusions and stated deadlines. Peacock and Costco supporting FAQs were also revisited. Terms remain consistent with this record; no account access or redemption.",
-    "checkedAt": "2026-11-27T04:03:59.516799+00:00"
+    "checkedAt": "2026-12-12T17:26:10+00:00"
   },
   {
     "category": "coupons",
@@ -452,7 +452,7 @@
     "schedule": null,
     "validFrom": null,
     "validTo": null,
-    "checkedAt": "2026-11-24T04:03:33.568050+00:00",
+    "checkedAt": "2026-12-09T03:59:40+00:00",
     "sourceId": "review-rei-alltrails",
     "sourceRecordId": "rei-plus-peak-member-pricing",
     "title": "REI × AllTrails：Plus $24.99／年，Peak $49.99／年",
@@ -464,7 +464,7 @@
       "account_and_plan_eligibility_required",
       "recurring_paid_subscription"
     ],
-    "evidence": "Official AllTrails REI partnership FAQ and full terms revisited 2026-11-23: US verified individual members, $24.99 Plus/$49.99 Peak, dedicated checkout, annual opt-in and $35.99/$79.99 fallback renewal rates rechecked. No account accessed."
+    "evidence": "AllTrails REI help and full US terms verified for the $24.99/$49.99 annual rates, US individual membership verification, dedicated checkout, annual opt-in and standard renewal rates."
   },
   {
     "category": "coupons",
@@ -514,8 +514,8 @@
       "account_activation_required",
       "base_membership_fee_applies"
     ],
-    "evidence": "Official Walmart+ terms sections 1 and 2.4 and Streaming Benefits FAQ revisited 2026-11-23: US billing/active membership, one ad-supported service at a time, 90-day switching, prior subscription expiry and paid-upgrade eligibility rechecked. No account accessed.",
-    "checkedAt": "2026-11-24T04:03:33.568050+00:00"
+    "evidence": "Reviewed Walmart+ terms sections 1 and 2.4: US billing address, activation of one ad-supported plan, existing subscription timing, 90-day switching window and paid upgrades.",
+    "checkedAt": "2026-12-09T03:59:40+00:00"
   },
   {
     "sourceId": "review-costco-instacart",
@@ -538,7 +538,7 @@
       "account_and_location_eligibility_required"
     ],
     "evidence": "Actually reviewed Instacart US Executive Member terms and Costco official FAQ on 2026-11-22 UTC. One monthly credit shared per membership, exclusions, US scope and ZIP-dependent availability verified. Supporting source: https://customerservice.costco.com/app/answers/answer_view/a_id/1016591 . No login, account linkage, purchase or redemption performed. Revisited the official public terms on 2026-11-27 UTC; rechecked US scope, amount, eligibility, exclusions and stated deadlines. Peacock and Costco supporting FAQs were also revisited. Terms remain consistent with this record; no account access or redemption.",
-    "checkedAt": "2026-11-27T04:03:59.516799+00:00"
+    "checkedAt": "2026-12-12T17:26:10+00:00"
   },
   {
     "sourceId": "review-chase-lyft-credit",
@@ -559,8 +559,8 @@
     "warnings": [
       "account_and_location_eligibility_required"
     ],
-    "evidence": "Lyft full program terms and Chase official benefit terms actually reviewed on 2026-11-26 UTC and agree on eligible cards, $10/calendar month, eligible ride modes, payment exclusions, monthly expiry, territory and 2027-09-30 end date. No account linking, activation, ride or redemption performed.",
-    "checkedAt": "2026-11-26T04:02:16.373955+00:00",
+    "evidence": "Rechecked Lyft and Chase Sapphire terms on 2026-12-05, including card-level eligibility, direct payment, US use, eligible ride types, exclusions, non-stacking, monthly expiry and September 30, 2027 deadline. https://www.chase.com/personal/credit-cards/offerdetails/chasesapphire",
+    "checkedAt": "2026-12-11T04:09:33+00:00",
     "redemptionUrl": "https://www.lyft.com/chase?chasewebview=false"
   },
   {
@@ -583,7 +583,1122 @@
     "warnings": [
       "account_and_order_eligibility_required"
     ],
-    "evidence": "Actually reviewed Shutterfly public welcome page full promotion terms, Shutterfly US FAQ and current Costco Photo partner page on 2026-11-26 UTC. Discount, current US membership, $30 after-discount shipping threshold, exclusions and US territory verified; historical $49 shipping threshold is not used. No personal eligibility, account or checkout action tested.",
-    "checkedAt": "2026-11-26T16:05:24.587201+00:00"
+    "evidence": "Rechecked Shutterfly US Costco program terms, the US support FAQ (three linked accounts per member number) and Costco US Photo on December 6. Confirmed 51% on eligible regular-price items, exclusions, US economy shipping at $30 after discounts and before tax, and no fixed end date. https://support.shutterfly.com/s/article/costco-partnership-benefits",
+    "checkedAt": "2026-12-11T18:35:53+00:00"
+  },
+  {
+    "sourceId": "review-aaa-shell",
+    "sourceRecordId": "northern-california-fuel-rewards",
+    "category": "coupons",
+    "regions": [
+      "bay-area"
+    ],
+    "title": "AAA × Shell 加油优惠：每加仑省 5 美分，符合条件的新用户首次省 30 美分",
+    "sourceUrl": "https://mwg.aaa.com/membership/discounts/gas-driving-deals",
+    "redemptionUrl": "https://mwg.aaa.com/membership/discounts/gas-driving-deals",
+    "address": null,
+    "schedule": null,
+    "eligibility": "须持有效 AAA 会员资格并通过合作入口关联 Fuel Rewards 账户。本条依据北加州 AAA 公布的条款，仅适用于美国参与活动的 Shell 加油站。首笔优惠仅限通过指定入口新注册 Fuel Rewards 的会员。",
+    "conditions": "日常优惠为每加仑 5 美分；符合条件的新会员首笔共省 30 美分，已含日常优惠。首次奖励于获得后的下一个月月底到期。\n每辆车每笔最多 20 加仑，Shell 或付款卡限制可能更低。加油时使用已关联的卡或输入 Alt ID；单次未用足的优惠加仑数作废。非品牌柴油及替代燃料可能不适用。\n同类等级奖励不可叠加，部分交易不能合并其他奖励。活动可提前调整或结束，个人奖励和参加站点以账户及油站实际显示为准。",
+    "validFrom": null,
+    "validTo": "2027-12-31",
+    "warnings": [
+      "account_and_location_eligibility_required"
+    ],
+    "evidence": "Northern California AAA gas and driving discounts, footnote 2, and member benefits page https://mwg.aaa.com/membership/my-membership confirmed first-fill conditions, individual expiry, ongoing rate, volume limit, US participating stations and offer period. Southern California dates were not independently confirmed.",
+    "checkedAt": "2026-12-08T04:03:55+00:00"
+  },
+  {
+    "sourceId": "review-aaa-ups-packing",
+    "sourceRecordId": "aaa-ups-store-packing-2026",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area",
+      "san-diego"
+    ],
+    "title": "AAA × The UPS Store：门店打包服务减 20%",
+    "sourceUrl": "https://www.theupsstore.com/corporate-services/membership-discounts/aaa",
+    "redemptionUrl": "https://www.theupsstore.com/corporate-services/membership-discounts/aaa",
+    "address": null,
+    "schedule": null,
+    "eligibility": "持有效 AAA 会员卡，在参与活动的美国 The UPS Store 门店出示。洛杉矶、湾区和圣地亚哥读者请先向拟到访的门店确认参与情况。",
+    "conditions": "优惠适用于符合条件的打包服务，不含运费。请在付款前确认哪些打包项目参加、材料是否另计，以及能否与其他折扣同用。各门店的服务和价格可能不同。",
+    "validFrom": null,
+    "validTo": "2026-12-31",
+    "warnings": [
+      "membership_and_participating_store_required"
+    ],
+    "evidence": "The UPS Store US AAA membership page lists a 20% packing-services promotion through December 31, 2026, with local restrictions. AAA Northern California confirms in-store membership card presentation at https://mwg.aaa.com/membership/discounts/shipping-printing . No individual store participation assumed.",
+    "checkedAt": "2026-12-08T16:33:49+00:00"
+  },
+  {
+    "sourceId": "review-spotify-hulu-student",
+    "sourceRecordId": "us-student-hulu-with-ads",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area",
+      "san-diego"
+    ],
+    "title": "Spotify 学生会员 × Hulu 广告版：两项合计每月 $6.99",
+    "sourceUrl": "https://www.spotify.com/us/student/",
+    "redemptionUrl": "https://www.spotify.com/us/student/",
+    "address": null,
+    "schedule": null,
+    "eligibility": "美国学生方案。官网列明申请者须超过 18 岁，在符合美国 Title IV 资格的高校就读并通过 SheerID 在读验证。限本人一个 Spotify 账户。首月免费另限此前从未试用或订阅 Premium 且账户获此优惠者。",
+    "conditions": "学生价每月 $6.99，另加适用税费；须从 Spotify 账户开通 Hulu 广告版。每 12 个月重新验证一次，最多 4 年。学生资格期满未续验或达到年限后，会自动转为当时全价的个人方案按月扣费，可提前取消。\n已有 Hulu 账户须为 Hulu 直接计费、没有付费附加包的广告版，并将计费转至 Spotify。无广告版、Live TV 或第三方计费不适用；旧订阅可能继续扣费，原计费月不按比例退款。\n官网未列统一结束日。Hulu 权益取决于当前套餐、地区及账户状态，以账户页面确认。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "account_and_membership_verification_required"
+    ],
+    "evidence": "Verified Spotify US offer, Hulu activation FAQ https://support.spotify.com/us/article/hulu-premium-bundle/ and US Paid Subscription Terms §§2.3.1–2.3.4 at https://www.spotify.com/us/legal/paid-subscription-terms/PP/ for student verification, price, trial, account-specific exclusions, duration and renewal. US coverage includes California.",
+    "checkedAt": "2026-12-09T03:59:40+00:00"
+  },
+  {
+    "sourceId": "review-aaa-hertz-young",
+    "sourceRecordId": "aaa-young-renter-fee-us",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area",
+      "san-diego"
+    ],
+    "title": "AAA × Hertz：20–24 岁会员可免年轻驾驶人附加费",
+    "sourceUrl": "https://www.hertz.com/us/en/products-and-services/value-added-services/united-states/young-renters",
+    "redemptionUrl": "https://www.hertz.com/us/en/products-and-services/value-added-services/united-states/young-renters",
+    "address": null,
+    "schedule": null,
+    "eligibility": "适用于在美国参与门店取车的合资格 AAA 会员，取车时须为 20–24 岁。预订时填写所属 AAA 俱乐部折扣代码（CDP），按会员条款至少提前 24 小时预订，取车时出示会员卡、本人名下的信用卡及有效且状态良好超过一年的驾驶执照。",
+    "conditions": "减免项目为 Young Renter Fee，金额随取车门店而变。租金、税费、保险及其他附加项目仍按合同计费。仅限符合门店租赁条件的车型；Dream Car、Prestige、Adrenaline 及部分特殊车型不适用。\n订车前核对所选门店、日期、车型和总价，确认订单中已应用会员权益。官网未为该附加费减免列出统一截止日期。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "membership_and_participating_location_required"
+    ],
+    "evidence": "Hertz US young-renter page confirms California minimum age and location-specific fee waiver, license and vehicle limits. AAA Northern California membership footnote 2 confirms participating locations, 24-hour advance booking, CDP and credit card: https://mwg.aaa.com/membership/my-membership . Auto Club confirms age 20–24: https://www.ace.aaa.com/travel/book-a-trip/cmp/hertz-15-percent.html . No fixed dollar savings or rental availability assumed.",
+    "checkedAt": "2026-12-09T16:00:38+00:00"
+  },
+  {
+    "sourceId": "review-delta-uber-rides",
+    "sourceRecordId": "us-skymiles-eligible-rides",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area",
+      "san-diego"
+    ],
+    "title": "Delta SkyMiles × Uber：指定行程每美元可积 1–3 英里",
+    "sourceUrl": "https://www.delta.com/us/en/skymiles/how-to-earn-miles/skymiles-partners-offers",
+    "redemptionUrl": "https://www.uber.com/us/en/u/delta/",
+    "address": null,
+    "schedule": null,
+    "eligibility": "须持本人名下、状态正常的美国 SkyMiles 会员账户和美国 Uber 账户，在 Uber App 内关联，并在乘车前选 Delta 为主要奖励伙伴。Delta 商业账户不适用。",
+    "conditions": "在美国完成指定行程后可积航空里程。UberX 往返有 Uber 服务的机场每美元积 1 英里；UberXL、Comfort、Black、Black SUV 每美元积 2 英里；指定 Uber Reserve 预约行程每美元积 3 英里。以乘车地可用车型及账户显示为准。\n按实际支付的合资格车费计算，排除折扣、税费、其他附加费与小费。分摊车费时仅计算本人支付的部分。Family、Teen、Guest 账户及部分行程类型可能排除。每笔行程限一个奖励伙伴，切换可能需 1 小时生效。\n里程最多可能需 10 个工作日到账；官网未列固定截止日期。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "linked_account_and_eligible_ride_required"
+    ],
+    "evidence": "Delta US Uber mileage terms and Uber US partner page agree on US account linkage, primary partner selection, qualifying rides, earning rates and exclusions; no fixed program end date stated. California availability depends on the trip and profile. Ride benefit only.",
+    "checkedAt": "2026-12-11T04:09:33+00:00"
+  },
+  {
+    "sourceId": "review-aarp-consumer-cellular",
+    "sourceRecordId": "us-monthly-service-5pct",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area",
+      "san-diego"
+    ],
+    "title": "AARP × Consumer Cellular：合资格手机月费减 5%",
+    "sourceUrl": "https://www.consumercellular.com/aarp",
+    "redemptionUrl": "https://www.consumercellular.com/aarp",
+    "address": null,
+    "schedule": null,
+    "eligibility": "持有效 AARP 会员资格，并向 Consumer Cellular 核实会员资料及所选美国套餐。申请新服务须通过运营商的信用审核；覆盖范围按使用地址查询。",
+    "conditions": "减免适用于合资格的手机服务月费。官网标出的 $19 月费已含 5% 折扣；每月 $55 的双线无限量会员套餐须另行核验已满 50 岁，不能叠加此折扣。\n设备、税费及其他费用请单独核对。官网列出的套餐价格含自动付款及电子账单折让，开通网络另收每线一次性 $10。未列统一截止日，申请前以运营商报价为准。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "membership_and_plan_verification_required"
+    ],
+    "evidence": "Verified Consumer Cellular US AARP benefits and carrier plan notes on the public partner and provider pages, including monthly service scope, quoted prices, verification, fees and non-stacking. Nationwide service subject to local coverage: https://savings.consumercellular.com/seniors .",
+    "checkedAt": "2026-12-11T04:09:33+00:00"
+  },
+  {
+    "sourceId": "review-aaa-penske",
+    "sourceRecordId": "us-personal-moving-truck",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area",
+      "san-diego"
+    ],
+    "title": "AAA × Penske：个人搬家卡车租金至少减 12%",
+    "sourceUrl": "https://www.pensketruckrental.com/extras-and-supplies/discounts/aaa-discounts/",
+    "redemptionUrl": "https://www.pensketruckrental.com/extras-and-supplies/discounts/aaa-discounts/",
+    "address": null,
+    "schedule": null,
+    "eligibility": "有效 AAA 会员预订 Penske 个人搬家卡车时使用优惠码 AAA，取车时出示有效会员卡。驾驶人须满 18 岁，携带符合租赁条款的美国或加拿大实体驾照、第二份身份证明，以及本人名下可用的信用卡或借记卡。",
+    "conditions": "合资格卡车租金至少减 12%，搬家用品减 12%。不能与其他促销叠加，车型和车辆供应按取车门店及日期确认。\n加州门店目录列有洛杉矶、旧金山及圣地亚哥。预订前核对当地报价、里程、税费及保障项目。官网未列该常规会员优惠的统一截止日。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "membership_and_vehicle_availability_required"
+    ],
+    "evidence": "Verified regular AAA promotion, code, non-stacking, rental requirements and California locations. Standard eligibility: https://www.pensketruckrental.com/important-rental-information/ . Regional directory: https://www.pensketruckrental.com/locations/us/california/ . Seasonal and expired promo codes excluded.",
+    "checkedAt": "2026-12-11T18:35:53+00:00"
+  },
+  {
+    "sourceId": "review-lapl-kanopy",
+    "sourceRecordId": "lapl-kanopy",
+    "category": "culture",
+    "regions": [
+      "los-angeles"
+    ],
+    "title": "洛杉矶市图书馆 × Kanopy：持卡免费在线观看电影",
+    "sourceUrl": "https://www.lapl.org/digital-library/kanopy",
+    "redemptionUrl": "https://www.kanopy.com/lapl/",
+    "address": null,
+    "schedule": null,
+    "eligibility": "须持有效洛杉矶市公共图书馆（LAPL）读者卡，通过卡号及 PIN 或密码关联 Kanopy。 新建账户须按 Kanopy 注册页要求确认年龄超过 18 岁。",
+    "conditions": "一般影片按片名扣除观影点数，并有观看时限。每月一日重置，余额不结转；本馆具体额度以账户显示为准。 馆方未列项目截止日期。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "account_and_location_eligibility_required"
+    ],
+    "evidence": "Library and provider pages checked for card requirements, included streaming, monthly tickets and account registration. https://www.kanopy.com/lapl/ https://help.kanopy.com/en-us/4260.htm https://help.kanopy.com/en-us/4171.htm",
+    "checkedAt": "2026-12-12T17:26:10+00:00"
+  },
+  {
+    "sourceId": "review-sfpl-kanopy",
+    "sourceRecordId": "sfpl-kanopy",
+    "category": "culture",
+    "regions": [
+      "bay-area"
+    ],
+    "title": "旧金山公共图书馆 × Kanopy：每月 30 个免费观影点数",
+    "sourceUrl": "https://sfpl.libanswers.com/faq/206281",
+    "redemptionUrl": "https://www.kanopy.com/en/sfpl",
+    "address": null,
+    "schedule": null,
+    "eligibility": "须持有效旧金山公共图书馆（SFPL）读者卡，用 14 位卡号及 PIN 或密码关联 Kanopy。 新建账户须按 Kanopy 注册页要求确认年龄超过 18 岁。",
+    "conditions": "每月发放 30 个观影点数，各影片所需点数与观看时限见片名详情。每月一日重置，余额不结转。Kanopy Kids 片目不扣点。 馆方未列项目截止日期。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "account_and_location_eligibility_required"
+    ],
+    "evidence": "Library and provider pages checked for card requirements, included streaming, monthly tickets and account registration. https://sfpl.org/node/25637 https://help.kanopy.com/en-us/4260.htm https://help.kanopy.com/en-us/4171.htm",
+    "checkedAt": "2026-12-12T17:26:10+00:00"
+  },
+  {
+    "sourceId": "review-rei-machine-wax-manhattan-beach",
+    "sourceRecordId": "rei-machine-wax-manhattan-beach",
+    "category": "services",
+    "regions": [
+      "los-angeles"
+    ],
+    "title": "REI 曼哈顿海滩：会员滑雪板免费机器打蜡",
+    "sourceUrl": "https://www.rei.com/stores/manhattan-beach/ski-snowboard-shop",
+    "redemptionUrl": "https://www.rei.com/stores/manhattan-beach/ski-snowboard-shop",
+    "address": "1800 Rosecrans Ave, Manhattan Beach, CA 90266",
+    "schedule": null,
+    "eligibility": "仅限 REI Co-op 会员，携双板或单板前往本门店。新办终身会籍需一次性支付 $30。",
+    "conditions": "基础机器打蜡会员价 $0，非会员价 $25，可多次使用。热蜡、磨刃、修补和整套保养另行计价。\n可致电 310-727-0728 查询预约和取件时间。官网未列固定截止日。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "membership_and_shop_availability_required"
+    ],
+    "checkedAt": "2026-12-12T16:58:51+00:00",
+    "evidence": "Rechecked the local shop price table, address and appointment number, and the national membership terms at https://www.rei.com/membership ."
+  },
+  {
+    "sourceId": "review-rei-machine-wax-san-francisco",
+    "sourceRecordId": "rei-machine-wax-san-francisco",
+    "category": "services",
+    "regions": [
+      "bay-area"
+    ],
+    "title": "REI 旧金山：会员滑雪板免费机器打蜡",
+    "sourceUrl": "https://www.rei.com/stores/san-francisco/ski-snowboard-shop",
+    "redemptionUrl": "https://www.rei.com/stores/san-francisco/ski-snowboard-shop",
+    "address": "840 Brannan St, San Francisco, CA 94103",
+    "schedule": null,
+    "eligibility": "仅限 REI Co-op 会员，携双板或单板前往本门店。新办终身会籍需一次性支付 $30。",
+    "conditions": "基础机器打蜡会员价 $0，非会员价 $25，可多次使用。热蜡、磨刃、修补和整套保养另行计价。\n可致电 415-934-1938 查询预约和取件时间。官网未列固定截止日。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "membership_and_shop_availability_required"
+    ],
+    "checkedAt": "2026-12-12T16:58:51+00:00",
+    "evidence": "Rechecked the local shop price table, address and appointment number, and the national membership terms at https://www.rei.com/membership ."
+  },
+  {
+    "sourceId": "review-lapl-linkedin-learning",
+    "sourceRecordId": "lapl-linkedin-learning",
+    "category": "services",
+    "regions": [
+      "los-angeles"
+    ],
+    "title": "洛杉矶市公共图书馆 × LinkedIn Learning：持卡免费上职业技能课",
+    "sourceUrl": "https://www.lapl.org/digital-library/linkedin",
+    "redemptionUrl": "https://www.lapl.org/digital-library/linkedin",
+    "address": null,
+    "schedule": null,
+    "eligibility": "须持有效的洛杉矶市公共图书馆读者证，并通过该馆入口输入证号及 PIN。",
+    "conditions": "可在线学习商业、技术与创意技能课程，馆方提供访问权限，无需另购课程。使用移动应用时选择图书馆登录，Library ID 填 lapl。部分课程提供普通话及西班牙语等语言版本。 馆方未列统一截止日。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "library_card_required"
+    ],
+    "evidence": "Verified library access, credentials and mobile library ID on the linked official instructions and https://www.lapl.org/digital-library/online-learning-and-classes.",
+    "checkedAt": "2026-12-08T04:03:55+00:00"
+  },
+  {
+    "sourceId": "review-sfpl-linkedin-learning",
+    "sourceRecordId": "sfpl-linkedin-learning",
+    "category": "services",
+    "regions": [
+      "bay-area"
+    ],
+    "title": "旧金山公共图书馆 × LinkedIn Learning：持卡免费上职业技能课",
+    "sourceUrl": "https://sfpl.libanswers.com/faq/270525",
+    "redemptionUrl": "https://sfpl.libanswers.com/faq/270525",
+    "address": null,
+    "schedule": null,
+    "eligibility": "须持有效的旧金山公共图书馆读者证，并通过该馆入口输入证号及 PIN。",
+    "conditions": "可在线学习商业、技术与创意技能课程，馆方提供访问权限，无需另购课程。使用移动应用时选择图书馆登录，Library ID 填 sfpl。使用 14 位读者证号。馆方订阅的课程结业证书不打印学员姓名。 馆方未列统一截止日。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "library_card_required"
+    ],
+    "evidence": "Verified library access, credentials and mobile library ID on the linked official instructions and https://sfpl.org/books-and-media/elibrary/elearning.",
+    "checkedAt": "2026-12-08T04:03:55+00:00"
+  },
+  {
+    "sourceId": "review-lyft-atmos",
+    "sourceRecordId": "lyft-atmos-ride-points",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area",
+      "san-diego"
+    ],
+    "title": "Lyft × Atmos Rewards：合资格车费每 $1 赚 2 或 3 点航空积分",
+    "sourceUrl": "https://help.lyft.com/hc/en-us/all/articles/4546040548-alaska-airlines",
+    "redemptionUrl": "https://www.alaskalyft.com/",
+    "address": null,
+    "schedule": null,
+    "eligibility": "乘车前关联本人的 Lyft 和 Atmos Rewards 账户，并选择 Atmos 为当前 Lyft 旅行奖励伙伴。须由本人叫车并付款；同一时间只可选一个旅行伙伴。",
+    "conditions": "Standard、Priority Pickup 和 XL 的合资格基础车费每 $1 赚 2 点；合资格机场行程或 Extra Comfort、Black、Black SUV 每 $1 赚 3 点。Wait & Save 不计。\n税费、过路费、小费、Lyft 抵用金和礼卡支付金额不计，关联前行程不补发。积分用于 Atmos Rewards，不抵当次车费。\n通常在行程完成后 24–48 小时记入，最长可达 10 个工作日。官网未列固定截止日，实际车型和资格以当地行程为准。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "account_and_location_eligibility_required"
+    ],
+    "evidence": "Lyft help and Alaska partner terms verified for linked accounts, eligible modes and base-fare exclusions, with both rates advertised by Lyft at LAX, SFO and SAN: https://www.alaskaair.com/atmosrewards/content/partners/car-rental ; https://www.lyft.com/rider/airports/lax ; https://www.lyft.com/rider/airports/sfo ; https://www.lyft.com/rider/airports/san .",
+    "checkedAt": "2026-12-08T16:33:49+00:00"
+  },
+  {
+    "sourceId": "review-prime-woot-shipping",
+    "sourceRecordId": "prime-woot-shipping-us",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area",
+      "san-diego"
+    ],
+    "title": "Amazon Prime × Woot：合资格订单免标准运费",
+    "sourceUrl": "https://www.woot.com/prime",
+    "redemptionUrl": "https://www.woot.com/prime",
+    "address": null,
+    "schedule": null,
+    "eligibility": "须使用带有效 Prime 会员资格的 Amazon 账户登录 Woot。加州属于美国本土配送范围，具体商品须支持收件地址。",
+    "conditions": "Woot 合资格订单免标准运费，Shirt.Woot 合资格订单另享免费加急配送。运费优惠在结账时显示，商品价格及适用税费另计。\n国际地址不适用。个别商品或促销设有州别、地址及配送限制，以下单前显示为准；来源未列统一截止日期。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "membership_required",
+      "item_and_address_restrictions"
+    ],
+    "evidence": "Woot Prime benefits page and https://www.woot.com/faq revisited for eligible accounts, free standard/express options, domestic coverage and item-level exclusions. No item price or Black Friday campaign discount verified.",
+    "checkedAt": "2026-12-09T03:59:40+00:00"
+  },
+  {
+    "sourceId": "review-aaa-hertz-child-seat",
+    "sourceRecordId": "aaa-hertz-one-child-seat",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area",
+      "san-diego"
+    ],
+    "title": "AAA × Hertz：租车时可免费借用一张儿童安全座椅",
+    "sourceUrl": "https://www.aaa.com/aaa/common/travel/car/hertz/hertzaaamemberbenefits.html",
+    "redemptionUrl": "https://www.hertz.com/us/en/deals-and-offers/aaa-deals",
+    "address": null,
+    "schedule": null,
+    "eligibility": "有效 AAA 会员在美国参与活动的 Hertz 门店租车，至少提前 24 小时预订，并在订单中使用所属 AAA 俱乐部的折扣代码（CDP）。",
+    "conditions": "每次合资格租车可免一张儿童安全座椅的使用费。取车时须出示会员卡。预订时请提出座椅需求，具体类型及库存由取车门店确认。车辆租金、税费与其他附加项目另计。\n未公布统一截止日期。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "membership_and_participating_location_required",
+      "subject_to_availability"
+    ],
+    "evidence": "AAA national Hertz member benefits and California club pages https://travel.calstate.aaa.com/car and https://www.ace.aaa.com/travel/book-a-trip/cmp/hertz-15-percent.html cross-checked. One seat, CDP, 24-hour advance reservation, participating US rentals and availability; no fixed savings, rental or inventory guaranteed.",
+    "checkedAt": "2026-12-09T16:00:38+00:00"
+  },
+  {
+    "sourceId": "review-lapl-nyt",
+    "sourceRecordId": "lapl-nyt-72h",
+    "category": "culture",
+    "regions": [
+      "los-angeles"
+    ],
+    "title": "洛杉矶公共图书馆 ×《纽约时报》：免费阅读 72 小时",
+    "sourceUrl": "https://www.lapl.org/digital-library/new-york-times-digital",
+    "redemptionUrl": "https://www.lapl.org/digital-library/new-york-times-digital",
+    "address": null,
+    "schedule": null,
+    "eligibility": "远程访问须持有效洛杉矶公共图书馆借书证和 PIN，并登录或创建《纽约时报》账户。",
+    "conditions": "从图书馆官方页面进入，每次可免费阅读数字报 72 小时。图书馆同时可发放的通行证数量有限。 官方未列项目截止日期。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "library_card_required"
+    ],
+    "evidence": "Official library instructions specify the 72-hour digital pass, card authentication and NYT account requirements.",
+    "checkedAt": "2026-12-10T16:35:19+00:00"
+  },
+  {
+    "sourceId": "review-sfpl-nyt",
+    "sourceRecordId": "sfpl-nyt-72h",
+    "category": "culture",
+    "regions": [
+      "bay-area"
+    ],
+    "title": "旧金山公共图书馆 ×《纽约时报》：免费阅读 72 小时",
+    "sourceUrl": "https://sfpl.libanswers.com/faq/166904",
+    "redemptionUrl": "https://sfpl.libanswers.com/faq/166904",
+    "address": null,
+    "schedule": null,
+    "eligibility": "在美国境内远程访问，须持有效旧金山公共图书馆借书证和 PIN 或密码，并登录或创建《纽约时报》账户。",
+    "conditions": "从图书馆的专用链接领取访问码，兑换成功后可免费使用 72 小时。有效期以兑换确认页面为准。 官方未列项目截止日期。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "library_card_required"
+    ],
+    "evidence": "Official library instructions specify the 72-hour digital pass, card authentication and NYT account requirements.",
+    "checkedAt": "2026-12-10T16:35:19+00:00"
+  },
+  {
+    "sourceId": "review-chase-stubhub",
+    "sourceRecordId": "reserve-semiannual-ticket-credit",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "Chase Reserve × StubHub：合资格购票每半年最多抵扣 $150",
+    "sourceUrl": "https://www.chase.com/personal/credit-cards/offerdetails/chasesapphire",
+    "redemptionUrl": "https://www.chase.com/personal/credit-cards/offerdetails/chasesapphire",
+    "address": null,
+    "schedule": null,
+    "eligibility": "仅限符合条件的 Chase Sapphire Reserve 或 J.P. Morgan Reserve 个人卡账户。先在 Chase 官网或 App 激活，购买时须有可用额度，抵扣入账时账户须开放且无违约。",
+    "conditions": "主卡人或授权用户须用该卡直接在 StubHub 或 viagogo 的指定官网或 App 消费。每账户 1–6 月及 7–12 月各最多抵扣 $150，每自然年合计最多 $300；无最低消费额。各期于最后一天美国东部时间 23:59 截止，商户延迟入账可能影响归属期。\n礼品卡和通过 stubhub.co.uk 购买的英国活动不适用。通常 3 个工作日内入账，最长可能需 4 周；退票、取消、更改订单或抵扣后 90 天内销户可能导致抵扣撤回。",
+    "validFrom": null,
+    "validTo": "2027-12-31",
+    "exactEndAt": "2028-01-01T05:00:00Z",
+    "warnings": [
+      "eligible_card_activation_and_available_credit_required"
+    ],
+    "evidence": "Chase Sapphire partner terms, $300 Annual StubHub Credit section. US platform lists Los Angeles and SF Bay Area venues. The credit depends on eligible direct spend and the account balance for that half-year.",
+    "checkedAt": "2026-12-11T04:09:33+00:00"
+  },
+  {
+    "sourceId": "review-aaa-lenscrafters",
+    "sourceRecordId": "aaa-complete-pair-2026",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "AAA × LensCrafters：整副配镜，指定镜框减 20%、镜片减 50%",
+    "sourceUrl": "https://www.lenscrafters.com/lc-us/content/aaa",
+    "redemptionUrl": "https://www.lenscrafters.com/lc-us/content/aaa",
+    "address": null,
+    "schedule": null,
+    "eligibility": "须有有效 AAA 会籍及配镜处方，同单购买合资格镜框和镜片。适用于美国官网或门店的处方眼镜和处方太阳镜。网购使用会员优惠码，到店出示会员卡。",
+    "conditions": "折扣分别按镜框、镜片的标签价计算。验光费另计。不可与其他折扣、视力保险叠加，也不适用于已完成的购买。\n排除老花成镜、非处方太阳镜、Stellest 镜片、智能眼镜和指定品牌镜框（包括 Cartier、Chanel、Oakley、Prada、Ray-Ban 等）。具体型号与结账价格由门店或官网确认。",
+    "validFrom": null,
+    "validTo": "2026-12-31",
+    "warnings": [
+      "membership_and_product_eligibility_required"
+    ],
+    "evidence": "Current LensCrafters US AAA complete-pair terms and eligibility, brand exclusions and Dec 31 2026 end date. California club coverage cross-checked at https://mwg.aaa.com/membership/discounts/shopping-deals and the Auto Club LensCrafters partner listing. Discounts apply separately to eligible components.",
+    "checkedAt": "2026-12-11T04:09:33+00:00"
+  },
+  {
+    "sourceId": "review-prime-uber-delivery",
+    "sourceRecordId": "amazon-us-restaurant-delivery-fee",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "Amazon Prime × Uber Eats：合资格餐厅订单满 $25 免配送费",
+    "sourceUrl": "https://help.uber.com/en/ubereats/restaurants/article/amazon-partnership-faq?nodeId=54236f35-db1e-487e-afba-2f32fca5b1c0",
+    "redemptionUrl": "https://www.amazon.com/ubereats",
+    "address": null,
+    "schedule": null,
+    "eligibility": "美国 Prime 会员从 Amazon 网站或 Amazon Shopping App 进入 Uber Eats，在可配送的地址向参与餐厅下单。订单须达到 $25 门槛。",
+    "conditions": "结账时查看配送费是否显示为 $0。餐费、服务费、税、小费及其他适用费用另计。此权益限餐厅配送，杂货和零售订单不适用。\n直接从 Uber Eats 下单不享这项 Prime 权益，Uber One 权益也不适用于通过 Amazon 下的订单。官方未公布统一截止日期，参加餐厅及优惠可调整。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "prime_and_eligible_order_required"
+    ],
+    "evidence": "Uber US Amazon Partnership FAQ and Amazon US launch terms https://press.aboutamazon.com/2026/11/amazon-launches-partnership-with-uber-eats-featuring-0-delivery-fee-for-prime-members confirm the channel, fee line and threshold. Amazon names Los Angeles and San Francisco. Only the ongoing delivery-fee benefit is included.",
+    "checkedAt": "2026-12-11T18:35:53+00:00"
+  },
+  {
+    "sourceId": "review-lapl-freegal",
+    "sourceRecordId": "lapl-freegal",
+    "category": "culture",
+    "regions": [
+      "los-angeles"
+    ],
+    "title": "洛杉矶公共图书馆 × Freegal：免费听歌，每周可下载 5 首",
+    "sourceUrl": "https://www.lapl.org/digital-library/freegal",
+    "redemptionUrl": "https://lapl.freegalmusic.com/",
+    "address": null,
+    "schedule": null,
+    "eligibility": "持有效洛杉矶市公共图书馆借书证，在馆方 Freegal 入口使用卡号和 PIN 登录。",
+    "conditions": "馆藏音乐可不限次在线播放，每周最多下载 5 首。可使用电脑或移动设备，曲目以服务目录为准。馆方未列统一截止日期。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "library_card_required"
+    ],
+    "evidence": "Library eMusic service page verified for catalog scope, fees and separate streaming and download eligibility. No account accessed.",
+    "checkedAt": "2026-12-12T04:04:51+00:00"
+  },
+  {
+    "sourceId": "review-sfpl-bay-beats",
+    "sourceRecordId": "sfpl-bay-beats",
+    "category": "culture",
+    "regions": [
+      "bay-area"
+    ],
+    "title": "旧金山公共图书馆 Bay Beats：免费听湾区音乐，持卡可下载专辑",
+    "sourceUrl": "https://sfpl.org/research-learn/elibrary/streaming-music",
+    "redemptionUrl": "https://baybeats.sfpl.org/",
+    "address": null,
+    "schedule": null,
+    "eligibility": "任何人都可以在线收听。下载专辑须持有效旧金山公共图书馆借书证。",
+    "conditions": "限 Bay Beats 收录的本地音乐，收听和持卡下载均免费。馆方未列统一截止日期。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [],
+    "evidence": "Library eMusic service page verified for catalog scope, fees and separate streaming and download eligibility. No account accessed.",
+    "checkedAt": "2026-12-12T04:04:51+00:00"
+  },
+  {
+    "sourceId": "review-arboretum-ebt",
+    "sourceRecordId": "arboretum-daytime-ebt",
+    "category": "culture",
+    "regions": [
+      "los-angeles"
+    ],
+    "title": "洛杉矶县植物园：持加州 EBT 卡可免费日间入园",
+    "sourceUrl": "https://arboretum.org/visit/hours-and-admission/",
+    "redemptionUrl": "https://arboretum.org/visit/hours-and-admission/",
+    "address": "301 N Baldwin Ave, Arcadia, CA",
+    "schedule": null,
+    "eligibility": "持加州 Golden State Advantage EBT 卡及与卡上姓名一致的加州带照片身份证件，在入口售票处出示。最多涵盖 2 位成人及 4 位未满 18 岁的持卡人子女或孙辈。",
+    "conditions": "可直接到场，无需提前预约或网购票。未成年人须由成人或监护人陪同。限常规日间入园，特别活动及课程另计。园方未列统一截止日期。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "benefits_card_and_matching_id_required"
+    ],
+    "evidence": "Organizer daytime admissions page, EBT Card and SNAP/EBT sections. Both sets of household, ID and daytime restrictions applied.",
+    "checkedAt": "2026-12-12T16:58:51+00:00"
+  },
+  {
+    "sourceId": "review-hilton-lyft-points",
+    "sourceRecordId": "honors-lyft-earning-redemption",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "Hilton Honors × Lyft：指定行程每 $1 积 3 分，积分可换乘车金",
+    "sourceUrl": "https://www.hilton.com/en/offers/lyft-2000000056/",
+    "redemptionUrl": "https://www.hilton.com/en/offers/lyft-2000000056/",
+    "address": null,
+    "schedule": null,
+    "eligibility": "先关联本人同名的 Hilton Honors 和 Lyft 账户，选择 Hilton 作为 Lyft 当前唯一的旅行奖励伙伴。本人须在 Lyft App 中叫车、付费并完成美国或加拿大的合资格行程。",
+    "conditions": "指定普通、高级或多座车型每 $1 合资格车费积 3 分，合资格拼车每 $1 积 2 分。税费、通行费、小费等不计入，每日历年最多按 $10,000 合资格车费计分，分摊车费时仅叫车人可积。\n18 岁及以上会员可按官方提供的面额用积分兑换 Lyft 乘车金，每 450 分兑换 $1，每天最多兑换 45,000 分。乘车金限 App 内合资格消费，不能付小费、转让、兑现或与其他优惠叠加。官方未列统一结束日期。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "linked_accounts_and_eligible_rides_required"
+    ],
+    "evidence": "Hilton offer terms for US/Canada earning, eligible spend, and ride credit redemption; Lyft confirms payer and one-partner limit at https://help.lyft.com/hc/en-us/all/articles/360020588473 . Optional new-rider credits not included.",
+    "checkedAt": "2026-12-08T04:03:55+00:00"
+  },
+  {
+    "sourceId": "review-exploratorium-for-all",
+    "sourceRecordId": "exploratorium-for-all-admission",
+    "category": "culture",
+    "regions": [
+      "bay-area"
+    ],
+    "title": "旧金山探索馆：持合资格福利卡可买 $5 门票，最多 4 张",
+    "sourceUrl": "https://www.exploratorium.edu/visit/reduced-rates",
+    "redemptionUrl": "https://www.exploratorium.edu/visit/reduced-rates",
+    "address": "Exploratorium · Pier 15, Embarcadero at Green Street, San Francisco, CA 94111",
+    "schedule": null,
+    "eligibility": "持 EBT／SNAP／CalFresh、Medi-Cal、WIC 卡或 Lifeline Pass，携带姓名相符的带照片身份证件，到馆内售票处购票。P-EBT 卡及 EBT Sun Bucks 卡不适用。",
+    "conditions": "每张 $5，每次最多购买 4 张。适用于日间入馆或仅限 18 岁及以上参加的 After Dark。此票仅在现场出售，名额与开放时间请向场馆确认。馆方未列统一截止日。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "benefits_card_and_matching_photo_id_required"
+    ],
+    "evidence": "Current Exploratorium for All admission page specifies $5, a four-ticket limit, onsite purchase, matching ID, excluded cards and 18+ After Dark. Venue verified on same page.",
+    "checkedAt": "2026-12-08T04:03:55+00:00"
+  },
+  {
+    "sourceId": "review-mint-new-6gb",
+    "sourceRecordId": "three-month-6gb-intro",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "Mint Mobile 新客：每月 6GB，前三个月共 $30",
+    "sourceUrl": "https://www.mintmobile.com/deals/",
+    "redemptionUrl": "https://www.mintmobile.com/phone-plans/3-month-plans/",
+    "address": null,
+    "schedule": null,
+    "eligibility": "限符合条件的美国新客户选购 3 个月的 6GB 手机套餐。自带手机须与网络兼容；请先按实际地址和设备核对覆盖情况。",
+    "conditions": "须预付三个月共 $30，相当于每月 $10，税费另计。按服务条款，须在购买后 45 天内激活。前三个月结束后按所选常规定价续订。官网标注限时，未注明统一购买截止日。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "new_customer_and_coverage_required"
+    ],
+    "evidence": "DealNews discovery independently verified at official deals and linked plan page. Terms section 4.3 supplies 45-day activation limit. https://www.mintmobile.com/plan-terms-and-conditions/ . US coverage varies by address and device: https://www.mintmobile.com/coverage/ .",
+    "checkedAt": "2026-12-08T04:11:29+00:00"
+  },
+  {
+    "sourceId": "review-metro-life",
+    "sourceRecordId": "metro-life",
+    "category": "services",
+    "regions": [
+      "los-angeles"
+    ],
+    "title": "洛杉矶县 Metro LIFE：合资格乘客每月可领 20 次免费乘车",
+    "sourceUrl": "https://www.metro.net/fares/life-program/",
+    "redemptionUrl": "https://www.metro.net/fares/life-program/",
+    "address": null,
+    "schedule": null,
+    "eligibility": "面向洛杉矶县符合收入条件的居民。由 Metro 审核资格。可按家庭人数核对收入门槛，或提供符合条件的公共援助证明，如 CalFresh 或 Medi-Cal。已通过 GoPass、College U-Pass 或 Employer Pass 等获得 Metro 乘车补贴者不能同时加入。",
+    "conditions": "新参加者可先享 90 天免费乘车。之后每月可选 20 次免费乘车，或参与运营方的折扣票。须加载到 TAP 卡，可选择每月自动加载。20 次按上车次数计算，跨运营方换乘可能需补差价。K–12 学生可作为受抚养人随合资格成人申请。官方未列统一申请截止日。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "income_and_approved_enrollment_required"
+    ],
+    "evidence": "LA Metro LIFE program and benefits guide, including exclusion for other Metro subsidies, TAP loading rules and transfer limitations: https://www.metro.net/fares/life-program/life-benefits-guide/ .",
+    "checkedAt": "2026-12-08T16:33:49+00:00"
+  },
+  {
+    "sourceId": "review-clipper-start",
+    "sourceRecordId": "clipper-start",
+    "category": "services",
+    "regions": [
+      "bay-area"
+    ],
+    "title": "湾区 Clipper START：合资格成人的单程公交票价减半",
+    "sourceUrl": "https://www.sfmta.com/fares/clipper-start",
+    "redemptionUrl": "https://www.sfmta.com/fares/clipper-start",
+    "address": null,
+    "schedule": null,
+    "eligibility": "湾区居民，19 至 64 岁，家庭年收入不超过联邦贫困线的 200%。需提交收入或合资格福利证明，由项目审核。已有 Clipper Access（原 RTC）残障优惠卡者不适用。",
+    "conditions": "获批后，使用本人 Clipper START 卡乘搭接受该计划的公交、BART 等，可按成人单程票价享五折。旧金山 Muni 缆车不适用。申请及所需证明见官方入口，未列统一申请截止日。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "income_residence_and_approved_card_required"
+    ],
+    "evidence": "Verified SFMTA fare, age, income, supporting documents and cable-car exception. Cross-checked BART fare and regional MTC eligibility guidance, including the RTC card exclusion. https://www.bart.gov/tickets/discounts .",
+    "checkedAt": "2026-12-08T16:33:49+00:00"
+  },
+  {
+    "sourceId": "review-apple-music-student-tv",
+    "sourceRecordId": "apple-music-student-tv",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "Apple Music 学生订阅：每月 $6.99，限时附 Apple TV 观看权益",
+    "sourceUrl": "https://support.apple.com/en-us/106008",
+    "redemptionUrl": "https://www.apple.com/apple-music/",
+    "address": null,
+    "schedule": null,
+    "eligibility": "适用于通过 Apple 学生身份验证、在合资格高校修读副学士、学士、研究生或同等课程的美国订阅者。每年须重新验证，学生价最长 48 个月。",
+    "conditions": "美国学生套餐每月 $6.99。在 Apple TV App 用同一账户观看所含内容，无需另付 Apple TV 订阅费。此项权益限个人，不能通过家庭共享转给他人。未按时验证、失去学生资格或达到 48 个月后，Apple Music 会转为个人订阅并按个人价续费，除非取消。Apple 未列这项联动权益的统一截止日。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "verified_student_subscription_required"
+    ],
+    "evidence": "US student verification and TV benefit terms plus US retail price checked at https://www.apple.com/apple-music/ . No introductory free period assumed.",
+    "checkedAt": "2026-12-08T16:33:49+00:00"
+  },
+  {
+    "sourceId": "review-aaa-ups-shipping",
+    "sourceRecordId": "aaa-ups-shipping-in-store",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "AAA × The UPS Store：国内及国际 UPS 运费减 5%",
+    "sourceUrl": "https://www.theupsstore.com/corporate-services/membership-discounts/aaa",
+    "redemptionUrl": "https://www.theupsstore.com/corporate-services/membership-discounts/aaa",
+    "address": null,
+    "schedule": null,
+    "eligibility": "持有效 AAA 会员卡，在参加活动的美国 The UPS Store 门店寄件时出示。洛杉矶和湾区各门店的参与情况请在付款前确认。",
+    "conditions": "合资格 UPS 国内及国际寄件运费可减 5%。打包、材料及其他门店服务另计。官网未列此项运费折扣的统一截止日期，适用服务与实际价格以门店报价为准。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "membership_and_participating_store_required"
+    ],
+    "evidence": "The UPS Store lists the shipping discount separately from the dated packing promotion. AAA verifies in-store card presentation at https://mwg.aaa.com/membership/discounts/shipping-printing . Official store directories cover Los Angeles and San Francisco; individual locations not guaranteed.",
+    "checkedAt": "2026-12-08T16:34:38+00:00"
+  },
+  {
+    "sourceId": "review-walmart-exxon-mobil",
+    "sourceRecordId": "walmart-exxon-mobil",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "Walmart+ × Exxon / Mobil：参与油站每加仑减 10 美分",
+    "sourceUrl": "https://www.exxonmobilfuels.com/en/walmart",
+    "redemptionUrl": "https://www.exxonmobilfuels.com/en/walmart",
+    "address": null,
+    "schedule": null,
+    "eligibility": "有效 Walmart+ 会员，须在参与的 Exxon 或 Mobil 油站用 Walmart App 启用加油权益并付款。",
+    "conditions": "在 Walmart App 选择会员油价，确认油枪编号和付款方式后再加油。官方列出的各档汽油均适用，每加仑减 $0.10。此笔交易不能叠加 Exxon Mobil Rewards+ 积分或折扣、Smart Card+ 或 Direct Debit+。\n官方油站名录在洛杉矶和湾区均列有支持 Walmart+ 的站点。参与情况与实际油价以当地油站和 App 当时显示为准。官网未列统一截止日。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "membership_and_participating_station_required"
+    ],
+    "evidence": "Checked partner FAQ, Walmart fuel help, and Walmart+ participation in the station listings https://www.exxonmobilfuels.com/en/find-gas-station/mobil-losangeles-ca-iranginc-200312957 and https://www.exxonmobilfuels.com/en/find-gas-station/exxon-redwoodcity-ca-5thstreetfuel-200323449 .",
+    "checkedAt": "2026-12-09T03:59:40+00:00"
+  },
+  {
+    "sourceId": "review-walmart-assist",
+    "sourceRecordId": "walmart-assist",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "Walmart+ Assist：符合补助资格者月费 $6.47 或年费 $49",
+    "sourceUrl": "https://www.walmart.com/plus/assist",
+    "redemptionUrl": "https://www.walmart.com/plus/assist",
+    "address": null,
+    "schedule": null,
+    "eligibility": "美国符合指定政府援助计划资格的个人，包括 SNAP、WIC、Medicaid、SSI、TANF、Tribal TANF、NSLP 或 LIHEAP。洛杉矶及湾区居民可依实际资格申请，须通过资格验证。",
+    "conditions": "会员费可选每月 $6.47 或每年 $49，另加适用税费。资格每年复核，若未通过且未在续订前取消，将按届时常规价格自动续费。通过其他公司获赠 Walmart+ 的用户须等原优惠结束后才能申请。具体配送及会员权益随地址、项目和账户而异，官网未列统一截止日。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "assistance_program_verification_required",
+      "automatic_renewal"
+    ],
+    "evidence": "Verified US Assist pricing and the official Walmart+ terms sections 1.11–1.11.1 for accepted programs, sponsored memberships, annual verification and renewal at ordinary rates: https://www.walmart.com/help/article/walmart-terms-of-use/de696dfa1dd4423bb1005668dd19b845 .",
+    "checkedAt": "2026-12-09T03:59:40+00:00"
+  },
+  {
+    "sourceId": "review-marriott-uber-rides",
+    "sourceRecordId": "marriott-uber-rides",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "Uber × 万豪旅享家：指定即时叫车每 $1 赚 3 点",
+    "sourceUrl": "https://uber.marriott.com/en-us",
+    "redemptionUrl": "https://uber.marriott.com/en-us",
+    "address": null,
+    "schedule": null,
+    "eligibility": "限美国居民，Uber 账户须使用美国手机号、主要国家为美国。两账户须状态正常并预先关联。行程须在美国完成，并在 Uber 中选万豪旅享家为当前积分伙伴。",
+    "conditions": "适用于已完成的 UberXL、Uber Black、Uber SUV 或 Uber Comfort 即时行程。按促销及折扣前的合资格车费计算，税费、强制附加费及小费不计。积分记入万豪账户。\n同一笔行程只能向一个伙伴赚分。切换伙伴可能需一小时生效，期间行程可能无法计分。家庭、青少年或代客账户及部分行程可能被排除。车型依当地 App 显示，官方未列统一结束日期。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "linked_eligible_accounts_required",
+      "eligible_ride_types_only"
+    ],
+    "evidence": "US Marriott-Uber program terms §§ eligibility, qualifying transactions and earning partner; https://www.uber.com/us/en/u/marriott-bonvoy/ . Limited to matching on-demand ride rates across both partners.",
+    "checkedAt": "2026-12-09T16:00:38+00:00"
+  },
+  {
+    "sourceId": "review-uber-one-marriott-silver",
+    "sourceRecordId": "uber-one-marriott-silver",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "Uber One 合资格年付会员可获万豪旅享家银卡",
+    "sourceUrl": "https://uber.marriott.com/en-us",
+    "redemptionUrl": "https://uber.marriott.com/en-us",
+    "address": null,
+    "schedule": null,
+    "eligibility": "限美国地区合资格 Uber One 年付会员，须使用美国手机号并关联本人的万豪旅享家账户，两账户状态正常。",
+    "conditions": "须在 Uber 的合作伙伴权益中完成账户关联，并保持关联和合资格年付会籍。基础 Uber One 年费另计。银卡权益以万豪账户显示为准，官方未列统一领取截止日。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "qualifying_annual_membership_required",
+      "linked_eligible_accounts_required"
+    ],
+    "evidence": "Marriott program terms specify an active qualifying annual subscription and maintaining the link. Verified against https://www.uber.com/us/en/u/marriott-bonvoy/ under annual plan and US eligibility.",
+    "checkedAt": "2026-12-09T16:00:38+00:00"
+  },
+  {
+    "sourceId": "review-la-metro-bikeshare",
+    "sourceRecordId": "la-metro-bikeshare",
+    "category": "coupons",
+    "regions": [
+      "los-angeles"
+    ],
+    "title": "洛杉矶 Metro Bike Share 优惠通行证：30 天 $5，365 天 $50",
+    "sourceUrl": "https://bikeshare.metro.net/reduced-fares/",
+    "redemptionUrl": "https://bikeshare.metro.net/reduced-fares/",
+    "address": null,
+    "schedule": null,
+    "eligibility": "须通过一项资格验证：62 岁及以上、合资格学生、残障、加州 EBT 卡或有效的指定优惠 TAP 卡。骑行须满 16 岁，16–17 岁须由家长或监护人购买。",
+    "conditions": "适用于洛杉矶 Metro Bike Share 服务区内的站点。每次骑行前 30 分钟包含在通行证内，超时每 30 分钟 $1.75；电动车免解锁费。\nEBT 卡用于核验资格，购买须用信用卡或借记卡。LIFE 会员按官网列出的 TAP 专用入口办理。官方未列统一截止日期，车辆供应以站点实时情况为准。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "eligibility_verification_required",
+      "service_area_only"
+    ],
+    "evidence": "Verified against the reduced-fare operator page, age FAQ https://bikeshare.metro.net/faq/how-old-do-i-have-to-be-to-ride-2/ and https://bikeshare.metro.net/how-it-works/faq/ for the Los Angeles service area.",
+    "checkedAt": "2026-12-09T16:00:38+00:00"
+  },
+  {
+    "sourceId": "review-bay-bikeshare-for-all",
+    "sourceRecordId": "bay-bikeshare-for-all",
+    "category": "coupons",
+    "regions": [
+      "bay-area"
+    ],
+    "title": "湾区 Bikeshare for All：首年 $5，之后每月 $5",
+    "sourceUrl": "https://lyftbikes.com/bike-share-for-all",
+    "redemptionUrl": "https://lyftbikes.com/bike-share-for-all",
+    "address": null,
+    "schedule": null,
+    "eligibility": "申请人须为年满 18 岁的湾区居民，并提供家庭符合 CalFresh、SFMTA Lifeline Pass、Medi-Cal 或 PG&E CARE 其中一项的证明；须经审核。",
+    "conditions": "在服务区内，普通自行车每次前 60 分钟含在会费内，超时每分钟 $0.13。电动车免解锁费，每分钟 $0.05，骑行费每次最高 $1。\n电动车还到运营方站点免停车费，服务区内公共车架另收 $2，服务区外停放或违规停车收 $25。可用预付卡、借记卡或信用卡付款，首年后按月收费，可退出。官网未列统一截止日。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "residency_and_program_verification_required",
+      "service_area_only"
+    ],
+    "evidence": "Official Bay Wheels program https://www.lyft.com/bikes/bay-wheels/bike-share-for-all redirects to this operator page. Checked age, Bay Area residency, household proof, renewal, ride fees and separate parking charges.",
+    "checkedAt": "2026-12-09T16:00:38+00:00"
+  },
+  {
+    "sourceId": "review-aaa-napa-online",
+    "sourceRecordId": "aaa-napa-online",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "AAA × NAPA：网上购买合资格正价汽车零件减 10%",
+    "sourceUrl": "https://www.napaonline.com/deals/aaa",
+    "redemptionUrl": "https://www.napaonline.com/deals/aaa",
+    "address": null,
+    "schedule": null,
+    "eligibility": "须持有效 AAA 会员卡，在 NAPA 官网核验会员身份；适用商品及所选门店须参与。",
+    "conditions": "仅计商品折扣，运费、配送、处理及服务费另计。不能叠加其他优惠；以结账时显示的会员价为准。官方未列常规折扣截止日期。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "membership_required",
+      "participation_varies"
+    ],
+    "evidence": "NAPA national member deal and https://mwg.aaa.com/membership/discounts footnote 8. LA and Bay Area store directories verified at https://www.napaonline.com/en/auto-parts-stores-near-me/ca/los-angeles and https://www.napaonline.com/en/ca/san-francisco/store/26167. Online discount only; no store participation, seasonal bonus or account-specific eligibility inferred.",
+    "checkedAt": "2026-12-10T16:35:19+00:00"
+  },
+  {
+    "sourceId": "review-lapl-tech2go-tools",
+    "sourceRecordId": "lapl-tech2go-tools",
+    "category": "borrowing",
+    "regions": [
+      "los-angeles"
+    ],
+    "title": "洛杉矶公共图书馆：借用电子维修工具或太阳能充电器",
+    "sourceUrl": "https://www.lapl.org/tech2go",
+    "redemptionUrl": "https://www.lapl.org/tech2go",
+    "address": null,
+    "schedule": null,
+    "eligibility": "限持有效洛杉矶公共图书馆借书证、账户状态良好的成年人。",
+    "conditions": "iFixit 电子维修套装和 25 瓦 USB 太阳能充电器的借期均为六周。可在馆方页面分别查询可借分馆与库存，借期结束须归还。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "library_card_required",
+      "availability_varies"
+    ],
+    "evidence": "Official LAPL Tech2go eligibility, iFixit Kits and Solar Panels sections list the six-week loans separately.",
+    "checkedAt": "2026-12-10T16:35:19+00:00"
+  },
+  {
+    "sourceId": "review-oakland-tool-library",
+    "sourceRecordId": "oakland-tool-library",
+    "category": "borrowing",
+    "regions": [
+      "bay-area"
+    ],
+    "title": "奥克兰工具图书馆：免费借用家修与园艺工具七天",
+    "sourceUrl": "https://oaklandlibrary.org/otll/lending/",
+    "redemptionUrl": "https://oaklandlibrary.org/otll/lending/",
+    "address": "5205 Telegraph Avenue, Oakland, CA",
+    "schedule": null,
+    "eligibility": "限超过 18 岁、居住在 Oakland、Piedmont、Emeryville 或在其中一市拥有房产的人。即使已有图书证也须在工具馆登记并按要求提交证明及签署借用协议。",
+    "conditions": "首次最多借两件，须在开放时间向工具馆归还。部分工具不能续借，逾期每天每件收 $1 至 $5；遗失或损坏需按馆规赔付。可向馆员查询库存或预约。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "residency_verification_required",
+      "availability_varies"
+    ],
+    "evidence": "Official loan rules https://oaklandlibrary.org/otll/rules-and-regulations/ and free service / address https://oaklandlibrary.org/locations/tla/ .",
+    "checkedAt": "2026-12-10T16:35:19+00:00"
+  },
+  {
+    "sourceId": "review-aarp-exxon-points",
+    "sourceRecordId": "aarp-exxon-extra-points",
+    "title": "AARP × Exxon Mobil：每加仑油或每消费 $1 合资格店内商品，多得 1 积分",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "sourceUrl": "https://www.exxonmobilfuels.com/en/aarp",
+    "redemptionUrl": "https://www.exxonmobilfuels.com/en/aarp",
+    "address": null,
+    "schedule": null,
+    "eligibility": "须持有效 AARP 会籍，完成 Exxon Mobil Rewards+ 注册并关联本人的会员号，在参加计划的美国 Exxon 或 Mobil 油站识别会员身份。",
+    "conditions": "合资格燃油每加仑额外积 1 分，合资格店内消费每美元额外积 1 分。每 100 分可在参加计划的油站抵扣 $1，积分不能兑换现金，一年后过期。\n每月 22 日，单笔至少 8 加仑的合资格加油交易可按会员日规则积双倍 AARP 积分，限一笔。日常奖励未列统一截止日；交易前请核对油站和商品资格。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "membership_link_required",
+      "participating_stations_only"
+    ],
+    "evidence": "Official AARP partner page and https://www.exxonmobilfuels.com/en/rewards/faqs and https://www.exxonmobilfuels.com/en/rewards/faqs/terms-conditions . Area coverage checked against the Los Angeles Irang and Redwood City 5th Street Fuel listings. No sign-up bonus or individual points award presumed.",
+    "checkedAt": "2026-12-11T04:09:33+00:00"
+  },
+  {
+    "sourceId": "review-amex-walmart-monthly",
+    "sourceRecordId": "us-consumer-platinum-walmart-monthly-credit",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "美国运通个人白金卡 × Walmart+：基础月费每月最多抵扣 $12.95，另含适用税款",
+    "sourceUrl": "https://www.walmart.com/plus/partnerenroll?programId=amexplatinum&programName=amexplatinum",
+    "redemptionUrl": "https://www.walmart.com/plus/partnerenroll?programId=amexplatinum&programName=amexplatinum",
+    "address": null,
+    "schedule": null,
+    "eligibility": "仅限合资格的美国个人白金卡账户。须在 Walmart+ 订阅基础月付方案，并使用该账户的主卡或附属卡支付。每个卡账户每月合计限一份。",
+    "conditions": "已有月付会员需确认付款卡；年付会员须在续费前改用月付。月费自动续订，年费、Plus Up 附加服务（如 InHome）和 Walmart Business+ 不适用。\n先收取月费，再返还账单抵扣，通常数日，最长可能需 6–8 周。各地址的配送资格由 Walmart 确认。官网未列统一截止日期。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "eligible_us_consumer_platinum_account_required",
+      "monthly_subscription_auto_renews"
+    ],
+    "evidence": "US Walmart partner page and issuer program terms at https://global.americanexpress.com/card-benefits/detail/walmart-platinum/platinum?linknav=en-US-oneAmex-axpSearchResults-1&searchresult=walmart+subscription . U.S. consumer card, monthly base fee only, one shared account credit, plan exclusions, auto-renewal and timing verified. No card or account used.",
+    "checkedAt": "2026-12-11T18:35:53+00:00"
+  },
+  {
+    "sourceId": "review-ybca-parol-2026",
+    "sourceRecordId": "parol-lantern-festival-2026",
+    "category": "events",
+    "regions": [
+      "bay-area"
+    ],
+    "title": "旧金山菲律宾圣诞星灯节 · 24th Annual Parol Lantern Festival",
+    "sourceUrl": "https://ybca.org/event/24th-annual-parol-lantern-festival-2026/",
+    "redemptionUrl": "https://parollaternfestival.squarespace.com/",
+    "address": "701 Mission St, San Francisco, CA 94103",
+    "schedule": null,
+    "eligibility": "免费向公众开放，欢迎家庭参加。",
+    "conditions": "网上预登记已结束，主办方接受现场签到。17:00–18:00 举行星灯巡游；15:00–17:00 的菲律宾节日点心先到先得。",
+    "validFrom": "2026-12-12",
+    "validTo": "2026-12-12",
+    "exactEndAt": "2026-12-12T20:00:00-08:00",
+    "warnings": [
+      "walk_in_check_in_required"
+    ],
+    "evidence": "Venue event page and festival organizer https://parollaternfestival.squarespace.com/ agree on date, hours and public admission. Organizer confirms walk-in registration.",
+    "checkedAt": "2026-12-12T04:04:03+00:00",
+    "event": {
+      "date": "2026-12-12",
+      "startsAt": "2026-12-12T15:00:00-08:00",
+      "endsAt": "2026-12-12T20:00:00-08:00",
+      "timeLabel": "15:00–20:00（旧金山当地时间）",
+      "venue": "Yerba Buena Center for the Arts · Grand Lobby & Forum",
+      "priceKind": "free",
+      "priceLabel": "免费入场",
+      "booking": "not_required",
+      "audiences": [
+        "unspecified"
+      ],
+      "ageLabel": "欢迎家庭参加，主办方未列具体年龄。",
+      "status": "scheduled"
+    }
+  },
+  {
+    "sourceId": "review-isic-hard-rock",
+    "sourceRecordId": "isic-california-cafes-2026",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "ISIC 国际学生证 × Hard Rock Cafe：指定门店餐食及非酒精饮料九折",
+    "sourceUrl": "https://cafe.hardrock.com/currentpromotions.aspx",
+    "redemptionUrl": "https://cafe.hardrock.com/currentpromotions.aspx",
+    "address": null,
+    "schedule": null,
+    "eligibility": "在好莱坞大道或旧金山参与门店出示有效 ISIC 国际学生证。",
+    "conditions": "适用于餐食和非酒精饮料，不能与其他优惠叠加。请在点单前向门店出示证件并确认折扣。",
+    "validFrom": null,
+    "validTo": "2026-12-30",
+    "warnings": [
+      "eligible_card_required",
+      "participating_locations_only"
+    ],
+    "evidence": "Hard Rock promotions ISIC terms and named California locations, also verified https://cafe.hardrock.com/hollywood-on-hollywood-blvd/ and https://cafe.hardrock.com/san-francisco/. Limited to ISIC as explicitly included in proof-of-card terms.",
+    "checkedAt": "2026-12-12T04:04:03+00:00"
+  },
+  {
+    "sourceId": "review-delta-starbucks-travel-day",
+    "sourceRecordId": "us-delta-travel-day-double-stars",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "达美 × 星巴克：合资格航班出发日消费可获双倍星星",
+    "sourceUrl": "https://www.deltastarbucks.com/content/starbucks/en/terms-and-conditions.html",
+    "redemptionUrl": "https://www.deltastarbucks.com/",
+    "address": null,
+    "schedule": null,
+    "eligibility": "须为美国会员，已一对一关联本人的 Delta SkyMiles 和 Starbucks Rewards（Green、Gold 或 Reserve 级别）账户。行程须含本人的 SkyMiles 号码，搭乘达美销售、航班号以 DL 开头的合资格航班，并至少提前 72 小时订票。",
+    "conditions": "按首段航班出发地的当地日期计算，00:01 至当日午夜有效；跨日转机仍按首段出发日计算。在参加 Starbucks Rewards 的美国门店购买合资格餐食、饮料或商品，按该交易的星星奖励计算双倍。礼卡、酒类、税费与小费不计入。请在点单前确认门店可积星。\n航司对代理出票、特殊折扣票、包机及未实际搭乘的行程另有规定。官方未列统一截止日。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "linked_accounts_and_eligible_itinerary_required",
+      "participating_stores_only"
+    ],
+    "evidence": "Joint program terms and https://www.deltastarbucks.com/content/starbucks/en/faq.html confirm US scope, eligible Starbucks Rewards tiers, qualifying purchases, DL itinerary, first segment and 72-hour booking cutoff. No individual itinerary or store transaction checked.",
+    "checkedAt": "2026-12-12T16:58:51+00:00"
+  },
+  {
+    "sourceId": "review-mastercard-peacock",
+    "sourceRecordId": "peacock-us-consumer-world-elite-legend-monthly-credit",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area"
+    ],
+    "title": "Mastercard × Peacock：合资格月付订阅每月可获 $3 账单抵扣",
+    "sourceUrl": "https://www.peacocktv.com/offer-terms/mastercard",
+    "redemptionUrl": "https://www.peacocktv.com/",
+    "address": null,
+    "schedule": null,
+    "eligibility": "年满 18 岁的美国居民，使用美国发行的合资格 World Elite 或 World Legend 个人信用卡，以美元向 Peacock 直接支付原价月费。Apple Card 不适用。",
+    "conditions": "Premium Plus 适用于新老订户。Premium 适用于新订户、从其他档位转入的订户，或改用合资格卡付款的现有 Premium 订户。年付与折扣套餐不符合原价月付条件。\n每个符合条件的月份可获 $3 账单抵扣，到账最长可能需 60 天。通过第三方订阅或使用数字钱包付款可能无法获得抵扣。活动可提前结束。",
+    "validFrom": "2026-01-01",
+    "validTo": "2027-12-31",
+    "warnings": [
+      "eligible_card_and_subscription_required",
+      "direct_monthly_billing_required"
+    ],
+    "evidence": "Verified Peacock offer terms and https://www.mastercard.com/us/en/personal/experience-mastercard/aa-offers.html . US resident and US-issued card requirements, Premium subscriber differences, exclusions, full-price monthly USD billing, statement timing and end date checked.",
+    "checkedAt": "2026-12-13T04:05:41+00:00"
+  },
+  {
+    "sourceId": "review-yonex-la-finals-2026",
+    "sourceRecordId": "yonex-la-international-2026-finals",
+    "category": "events",
+    "regions": [
+      "los-angeles"
+    ],
+    "title": "YONEX LA International Series 2026 · Badminton Finals 洛杉矶羽毛球国际赛决赛",
+    "sourceUrl": "https://www.badmintonpanam.org/la-open-2026/",
+    "redemptionUrl": "https://www.badmintonpanam.org/wp-content/uploads/2026/10/LA-International-Series-2026-Prospectus-21-OCT.pdf#page=6",
+    "address": "San Gabriel Valley Badminton Club · 9255 Telstar Ave, El Monte, CA 91731",
+    "schedule": null,
+    "eligibility": "本条为决赛赛程。观众入场条件和年龄限制请向场馆确认。",
+    "conditions": "男单、女单、男双、女双和混双决赛。赛程可能调整，出发前请确认观众席、门票和实际开赛时间。此链接为赛事规程，不提供选手报名。",
+    "validFrom": "2026-12-13",
+    "validTo": "2026-12-13",
+    "exactEndAt": "2026-12-13T17:00:00-08:00",
+    "warnings": [
+      "spectator_admission_unconfirmed"
+    ],
+    "evidence": "Badminton Pan America event listing and linked prospectus pp. 2 and 6 agree on the final day. Only the finals session is listed. No spectator ticket price confirmed.",
+    "checkedAt": "2026-12-13T07:49:01Z",
+    "event": {
+      "date": "2026-12-13",
+      "startsAt": "2026-12-13T11:00:00-08:00",
+      "endsAt": "2026-12-13T17:00:00-08:00",
+      "timeLabel": "决赛暂定时段",
+      "venue": "San Gabriel Valley Badminton Club · 9255 Telstar Ave, El Monte, CA 91731",
+      "priceKind": "unknown",
+      "priceLabel": "观众票价待确认",
+      "booking": "unknown",
+      "audiences": [
+        "unspecified"
+      ],
+      "ageLabel": "",
+      "status": "scheduled"
+    }
   }
 ]

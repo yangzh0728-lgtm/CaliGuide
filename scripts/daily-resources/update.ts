@@ -35,7 +35,7 @@ try{
  const temp=target+`.${process.pid}.tmp`;
  await writeFile(temp,JSON.stringify(snapshot,null,2)+'\n');
  await rename(temp,target);
- const report={finishedAt:now.toISOString(),crawlExit,discoveryExit,published:snapshot.records.length,archived:archive.records.length,reviewed:manual.length,output:target};
+ const report={finishedAt:now.toISOString(),lastCrawledAt:snapshot.lastCrawledAt,crawlExit,discoveryExit,published:snapshot.records.length,archived:archive.records.length,reviewed:manual.length,output:target};
  await writeFile(join(output,'publication-report.json'),JSON.stringify(report,null,2)+'\n');
  console.log(JSON.stringify(report));
  if(crawlExit||discoveryExit)process.exitCode=1;

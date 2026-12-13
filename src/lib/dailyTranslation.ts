@@ -1,3 +1,4 @@
+import {gameTitle} from '../i18n/proSports';
 import phrases from '../i18n/dailySourcePhrases.json';
 import type {LanguageCode} from '../i18n/translations';
 import type {DailyResource} from './dailyResources';
@@ -15,7 +16,7 @@ export function dailyTexts(row: DailyResource, details: boolean): string[] {
 }
 
 export function knownTranslation(text: string, language: LanguageCode) {
-  return reviewed.get(text)?.[language];
+  return reviewed.get(text)?.[language] ?? gameTitle(text,language);
 }
 
 export function translateDailyRow(source: DailyResource, language: LanguageCode, dictionary?: DailyDictionary): DailyResource {

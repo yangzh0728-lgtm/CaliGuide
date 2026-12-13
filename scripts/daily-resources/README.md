@@ -4,6 +4,8 @@
 
 ## 页面更新与自动下架
 
+日常页标题下方按洛杉矶时间显示上次采集完成时间。公开快照和发布报告中的 `lastCrawledAt` 均取自采集档案的 `finishedAt`。单独运行 `--publish-only` 或在页面点击刷新会沿用该值。各条资源的核对时间见卡片详情。
+
 ```sh
 # 完整采集、发现新线索并原子替换公开快照
 bun --no-env-file scripts/daily-resources/update.ts
@@ -23,6 +25,30 @@ bun --no-env-file scripts/daily-resources/update.ts --publish-only
 - 任一采集／发现失败使更新命令退出 `1`，但仍可发布其他成功来源和复查窗口内的旧数据。查看 `publication-report.json` 和 `latest.json` 的逐源错误；不能只看公开条目数判断成功。
 - `.update.lock` 防止完整更新重叠；异常中止后必须核对其中 PID 已退出才能删除。底层采集与发现各有独立锁。
 - DealNews 新发现线索不会自动公开。先核对官方条款，再增加官方适配器或有固定核对时间的补充记录。
+
+### 运动赛事与农夫市集
+
+直接访问 `/daily` 默认打开「附近活动」。`?topic=sports` 和 `?topic=markets` 可直接打开运动或市集，`?category=all` 保留日常资源入口，具体资源分类和圣诞活动链接仍可使用。
+
+#### 职业比赛
+
+`/daily?topic=sports&league=NBA` 可按联赛直达。只展示未来 60 天内有明确开赛时间的本地主场。主队在前，开赛后从列表隐藏，未复核的赛程仍受 48 小时采集时限约束。观赛卡片链接到球队赛历或场馆页面，未核实的票价和年龄限制保留未知。
+
+- NBA 读取[湖人](https://www.nba.com/lakers/schedule)和[快船](https://www.nba.com/clippers/schedule)赛程的公开赛事数据。勇士的公开列表未返回逐场信息，暂按 `pro-games.ts` 内的 `warriorsPages` 逐一复核 [Chase Center 单场页](https://chasecenter.com/events/20261225-gsw-vs-den/)。初始 7 个链接覆盖至 2027 年 1 月 30 日，后续需要补充场馆公布的新链接。脚本不猜测赛程或页面地址。
+- NHL 读取 [Crypto.com Arena](https://www.cryptoarena.com/events/team/kings) 和 [SAP Center](https://www.sapcenter.com/events/all) 的对阵、日期、时间和详情链接。SAP Center 同时覆盖 PWHL 圣何塞海狮。AHL 读取 [San Diego Gulls](https://www.sandiegogulls.com/games) 的主客场标注。
+- NFL 读取[公羊](https://www.therams.com/schedule/)、[闪电](https://www.chargers.com/schedule/)和 [49 人](https://www.49ers.com/schedule/)的球队赛历。逐场核对本地时间与结构化时间，跳过时间待定或不一致的比赛。
+
+#### 其他运动与市集
+
+- 运动来源包括 [USA Badminton](https://usabadminton.org/athletes/juniors/junior-tournament-schedule/)、[A Better World Running](https://www.abetterworldrunning.com/calendar-best-running-races)、[Brazen Racing](https://brazenracing.com/races/calendar/) 和 [San Diego Running Co.](https://www.sandiegorunningco.com/sdrc-events/)。青少年赛历是暂定安排。对外公布赛程不表示门票在售或符合报名条件。YONEX 洛杉矶国际赛决赛单独核对官方规程，按决赛结束时间下架。
+- 每次从 [CCFM](https://ccfm.com/locations/)、[Claremont Forum](https://www.claremontforum.org/farmers-artisans-market)、[Foodwise](https://foodwise.org/markets/ferry-plaza-farmers-market/) 和 [San Diego Markets](https://sandiegomarkets.com/markets) 核对固定时段，按洛杉矶当地时间推算每个地点每个开市日的下一场。Foodwise 已排除[公告列明](https://foodwise.org/articles/farmers-market-winter-holiday-guide/)的 2026 年 12 月 24 日及 31 日 Ferry Plaza 停市。其他临时调整需查看主办方最新通知。费用和年龄未明确时保留未知。
+- 上述来源已加入日常全量采集。定向检查可重复使用 `--source`，例如 `bun --no-env-file scripts/daily-resources/run.ts --source=ccfm-events --source=claremont-market-events --out=artifacts/daily-resources/market-check`。指定独立输出目录可避免替换全量报告。
+
+### 圣诞特别活动
+
+`/daily?view=christmas` 从同一份公开快照筛选主办方明确列出的节庆活动，沿用地区、费用、适龄、报名状态及 48 小时有效期。洛杉矶县图书馆、East Bay Regional Park District 等现有日历会随常规定时采集自动更新。`filoli-holiday-events` 另读取 [Filoli 节日日历](https://filoli.org/holidays) 及其列出的花环手作和茶会详情，逐场核对当地时段、地点、票价与会员条款。
+
+2026-12-11 复查了[小红书 robots.txt](https://www.xiaohongshu.com/robots.txt)，适用于本项目爬虫的通配规则为 `Disallow: /`。项目不向笔记、搜索结果或登录接口发起爬取请求。
 
 ## 定时更新与部署状态
 

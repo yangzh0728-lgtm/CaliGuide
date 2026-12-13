@@ -105,13 +105,24 @@ export async function parseLawrenceEvents(body:string,context?:EventContext,now=
  for(const r of found){r.url=official(r.url,'lawrencehallofscience.org','/events/');if(seen.has(r.url))throw new Error('Duplicate Lawrence event');seen.add(r.url);const [startDay,endDay]=lawDates(r.date);if(endDay<dailyLocalDate(now)||fetched>=12)continue;fetched++;
   const html=(await context.get(r.url)).body,title=await text(html,'.landing-intro-block h1'),visible=await text(html,'.landing-intro-block .event-date'),visibleTime=await text(html,'.landing-intro-block .timespan');
   if(title!==r.title||JSON.stringify(lawDates(visible))!==JSON.stringify([startDay,endDay])||compact(r.time??'')!==visibleTime)throw new Error('Lawrence list/detail date, title or time conflict');
-  const data=(await select(html,'script[type="application/ld+json"]')).map(r=>JSON.parse(r.text)).filter(v=>v['@type']==='Event');if(data.length!==1)throw new Error('Lawrence structured event missing');const j=data[0];
+  const schemas=(await select(html,'script[type="application/ld+json"]')).map(r=>JSON.parse(r.text));
+  const data=schemas.filter(v=>v['@type']==='Event');
+  // Separate occurrences in an event graph cannot be interpreted as a continuous opening window.
+  if(!data.length && startDay!==endDay && visibleTime && schemas.some(s=>Array.isArray(s['@graph']) && s['@graph'].filter((v:{'@type'?:string})=>v['@type']==='Event').length>1))continue;
+  if(data.length!==1)throw new Error('Lawrence structured event missing');const j=data[0];
   if(j.name!==title||canonical(j.url)!==canonical(r.url))throw new Error('Lawrence structured identity conflict');
   if(j.eventAttendanceMode==='https://schema.org/OnlineEventAttendanceMode')continue;
   if(j.eventAttendanceMode!=='https://schema.org/OfflineEventAttendanceMode'||j.location?.name!=='Lawrence Hall of Science'||await text(html,'.landing-intro-block .location')!=='Lawrence Hall of Science'||!/1 Centennial Drive[\s,]+Berkeley,? CA 94720/.test(await text(html,'footer #text-7')))throw new Error('Lawrence venue requires review');
+  if(startDay===endDay && !visibleTime && j.startDate===startDay && j.endDate===endDay)continue;
   const intro=await text(html,'.landing-intro-block .intro-para'),priceNodes=(await select(html,'.landing-intro-block .right-group h6')).map(r=>compact(r.text)).filter(s=>s!=='Lawrence Hall of Science');if(priceNodes.length!==1)throw new Error('Lawrence event price structure changed');const price=priceNodes[0];
   let dates=[startDay],time=visibleTime,note='';
-  if(startDay!==endDay){if(j.startDate!==startDay||j.endDate!==endDay||visibleTime)throw new Error('Lawrence multi-day date conflict');const hours=(await select(html,'footer #text-6')).map(r=>r.text).join('\n').replace(/^Hours\s*/,'');const daily=dailyHours(hours,startDay,endDay);dates=daily.dates;time=daily.time;note=daily.note;}
+  if(startDay!==endDay){
+   if(j.startDate!==startDay||j.endDate!==endDay||visibleTime)throw new Error('Lawrence multi-day date conflict');
+   // The supported opening-hours notice covers a single named month. Other ranges cannot supply verified daily sessions.
+   if(startDay.slice(0,7)!==endDay.slice(0,7))continue;
+   const hours=(await select(html,'footer #text-6')).map(r=>r.text).join('\n').replace(/^Hours\s*/,'');
+   const daily=dailyHours(hours,startDay,endDay);dates=daily.dates;time=daily.time;note=daily.note;
+  }
   else {const spans=times(time,startDay);if(spans.length!==1||j.startDate!==spans[0][0]||j.endDate!==spans[0][1])throw new Error('Lawrence structured/visible time conflict');}
   const admission=(await select(html,'main code')).map(r=>compact(r.text)).filter(s=>/^(Age|Kids|Members)\b/.test(s));
   for(const d of dates){if(d<dailyLocalDate(now))continue;const [[start,end]]=times(time,d);if(end&&Date.parse(end)<=now.getTime())continue;

@@ -8,6 +8,12 @@ import fort from './fixtures/presidio-fort.json';
 const html=(p:unknown)=>`<script id="__NEXT_DATA__" type="application/json">${JSON.stringify({props:{pageProps:{pageData:p}}})}</script>`;
 const clone=<T>(x:T):T=>JSON.parse(JSON.stringify(x));
 const now=new Date('2026-11-17T16:00:00Z');
+test('LA County ignores off-site entries without a library while preserving on-site validation',async()=>{
+ const missingBranch={...la[0],library:''};
+ const rows=await parseLaCountyData(JSON.stringify([{...missingBranch,venue_type:'external'},la[0]]),now);
+ expect(rows.map(r=>r.title)).toEqual([la[0].title]);
+ await expect(parseLaCountyData(JSON.stringify([missingBranch]),now)).rejects.toThrow('identity missing');
+});
 test('LA County keeps explicit ages, guardian and booking terms with Pacific time',async()=>{
  const rows=await parseLaCountyData(JSON.stringify(la),now);const r=rows[0];
  expect(r.event?.startsAt).toBe('2026-11-17T10:00:00-08:00');expect(r.event?.audiences).toEqual(['children']);
@@ -97,4 +103,17 @@ test('LA County month ranges are infants, not teens or adults; year ranges remai
   expect(row.event?.audiences).toEqual(['children']);expect(row.event?.ageLabel).toContain('months');expect(row.conditions).toContain('caregiver');
  }
  const [teen]=await parseLaCountyData(JSON.stringify([{...clone(la[0]),description:'For ages 13 - 17 years.'}]),now);expect(teen.event?.audiences).toEqual(['teens']);
+});
+test('Presidio reads explicit public price and volunteer ages from the event description',async()=>{
+ const p=clone(habitat);
+ p.tribe_events.event_price='';p.tribe_events.event_age_guidance='';
+ const details=p.block[0].data.long_description;
+ details.long_desc='<p>This event is free and open to the public, but registration is required.</p><p>All ages are welcome at this volunteer program! Volunteers under the age of 15 must be accompanied by an adult.</p>';
+ const read=async()=>(await parsePresidioDetail(html(p),'https://presidio.gov'+p.url))[0];
+ const row=await read();
+ expect(row.event?.audiences).toEqual(['all-ages']);expect(row.event?.priceKind).toBe('free');
+ expect(row.event?.booking).toBe('required');expect(row.conditions).toContain('under the age of 15');
+ details.long_desc='<p>This event is free for members. All experience levels are welcome.</p>';
+ const conditional=await read();
+ expect(conditional.event?.audiences).toEqual(['unspecified']);expect(conditional.event?.priceKind).not.toBe('free');
 });

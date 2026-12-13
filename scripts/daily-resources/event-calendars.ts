@@ -27,8 +27,10 @@ function booking(text:string):DailyEvent['booking']{
 }
 // Decode only for path classification; return the unchanged URL for robots checks and fetching.
 function officialUrl(value:string,base:string,path:string){
- const u=new URL(value,base);const maker=base===calendarUrls.lapl&&u.pathname==='/MonthlyMakerSpace';
- if(u.origin!==new URL(base).origin||(!maker&&!decodeURI(u.pathname).replace(/^\/index\.php\//i,'/').startsWith(path))||u.username||u.password||u.port)throw new Error(`Unexpected calendar event URL: ${u.origin}${u.pathname}`);return u.href;
+ const u=new URL(value,base);
+ const laplEvent=base===calendarUrls.lapl&&(u.pathname==='/MonthlyMakerSpace'
+  || /^\/event\/\d+$/.test(u.pathname) || /^\/es\/events\/[a-z0-9-]+\/?$/.test(u.pathname));
+ if(u.origin!==new URL(base).origin||(!laplEvent&&!decodeURI(u.pathname).replace(/^\/index\.php\//i,'/').startsWith(path))||u.username||u.password||u.port)throw new Error(`Unexpected calendar event URL: ${u.origin}${u.pathname}`);return u.href;
 }
 function unique(rows:Resource[]){const result=new Map<string,Resource>();for(const r of rows){const k=r.sourceRecordId!;const old=result.get(k);if(old&&JSON.stringify(old)!==JSON.stringify(r))throw new Error('Conflicting duplicate calendar occurrence');result.set(k,r);}return [...result.values()];}
 async function laplPage(body:string){
@@ -79,7 +81,10 @@ export async function parseEastBayParks(body:string):Promise<Resource[]>{
  if(!found.length)throw new Error('East Bay Parks calendar structure missing');
  return unique(found.map(r=>{
   if(!/^\d{4}-\d{2}-\d{2}T.*Z$/.test(r.start)||!Number.isFinite(Date.parse(r.start)))throw new Error('Invalid park event timestamp');
-  const link=new URL(r.url,calendarUrls.parks);if(!((link.origin==='https://apm.activecommunities.com'&&link.pathname.startsWith('/ebparks/Activity_Search/'))||(link.origin==='https://www.ebparks.org'&&link.pathname.startsWith('/'))))throw new Error('Unexpected park registration URL');
+  const link=new URL(r.url,calendarUrls.parks);
+  const registration=link.origin==='https://apm.activecommunities.com'&&link.pathname.startsWith('/ebparks/Activity_Search/');
+  const activityDetail=link.origin==='https://anc.apm.activecommunities.com'&&/^\/ebparks\/activity\/search\/detail\/\d+\/?$/.test(link.pathname)&&!link.search&&!link.hash;
+  if(link.username||link.password||!(registration||activityDetail||link.origin==='https://www.ebparks.org'))throw new Error('Unexpected park registration URL');
   const e=baseEvent(dailyLocalDate(new Date(r.start)));e.startsAt=r.start;e.timeLabel=r.time;e.venue=`East Bay Regional Parks · ${r.venue||'请查看活动详情'}`;e.booking=booking(r.type);e.status=state(r.title);e.priceLabel='活动费及停车／入园费用请查看官方报名页';
   const row=resource('ebparks-events',calendarUrls.parks,r.title,e,'bay-area');row.sourceRecordId=`${link.href}#${r.start}`;row.redemptionUrl=link.href;return row;
  }));

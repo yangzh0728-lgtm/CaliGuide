@@ -63,21 +63,29 @@ export async function parseFleetEvents(body:string,context?:EventContext,now=new
   const classes=await select(html,'.view-dates-and-times-eva .views-row',['class']);
   if(!found.length||found.length>100||classes.length!==found.length)throw new Error(`Fleet explicit occurrences missing or bound changed: ${url}`);
   const occurrences:Resource[]=[];
+  const unlistedDates:string[]=[];
   for(const [index,r] of found.entries()){
    if(!r.title||!r.outlook||!r.google)throw new Error(`Fleet occurrence identity/calendar links missing: ${url}`);
    // These URLs are data embedded by the official page. No Google/Outlook/ticket requests are made.
    const outlook=new URL(r.outlook),google=new URL(r.google);
    if(outlook.origin!=='https://outlook.live.com'||outlook.pathname!=='/calendar/0/deeplink/compose'||google.origin!=='https://www.google.com'||google.pathname!=='/calendar/r/eventedit')throw new Error('Fleet calendar link structure changed');
-   const start=stamp(outlook.searchParams.get('startdt')),end=stamp(outlook.searchParams.get('enddt'));
-   if(Date.parse(end)<=Date.parse(start))throw new Error('Fleet reversed times');
-   const googleStamp=(value:string)=>value.slice(0,19).replace(/[-:]/g,'')+(value.endsWith('-07:00')?'PDT':'PST');
-   if(google.searchParams.get('dates')!==`${googleStamp(start)}/${googleStamp(end)}`||compact(outlook.searchParams.get('subject')??'')!==compact(r.title))throw new Error('Fleet calendar metadata conflicts');
-   const allDay=checkVisible(r.time,start,end);
    const venue=compact(outlook.searchParams.get('location')??'');
    // Offsite events need their own venue/age review; this adapter only covers the museum.
    if(!/^Fleet Science Center,?\s+1875 El Prado,?\s+San Diego,?\s+(?:California|CA)\s+92101$/.test(venue))continue;
+   const start=stamp(outlook.searchParams.get('startdt')),end=stamp(outlook.searchParams.get('enddt'));
+   if(Date.parse(end)<=Date.parse(start))throw new Error('Fleet reversed times');
+   const googleStamp=(value:string)=>value.slice(0,19).replace(/[-:]/g,'')+(value.endsWith('-07:00')?'PDT':'PST');
+   const expectedDates=`${googleStamp(start)}/${googleStamp(end)}`;
+   const dates=google.searchParams.get('dates');
+   if(dates!==expectedDates)throw new Error(`Fleet calendar dates conflict at ${url}: Google ${dates}, Outlook ${expectedDates}`);
+   const subject=compact(outlook.searchParams.get('subject')??'');
+   if(subject!==compact(r.title))throw new Error(`Fleet calendar title conflict at ${url}: Outlook "${subject}", listing "${compact(r.title)}"`);
+   const allDay=checkVisible(r.time,start,end);
    if((allDay?start.slice(0,10)<dailyLocalDate(now):Date.parse(end)<=now.getTime()))continue;
-   if(!listHasTime(card.times,start))throw new Error(`Fleet list/detail time conflict: ${url}`);
+   if(!listHasTime(card.times,start)){
+    unlistedDates.push(start.slice(0,10));
+    continue;
+   }
    const rowText=[r.title,r.description,r.status,r.ticket,classes[index].attrs.class].join('\n');
    const status:DailyEvent['status']=/\bcancel[le]+d\b/i.test(rowText)?'cancelled':/\bsold[ -]out\b|\bwaitlist\b/i.test(rowText)?'sold_out':/registration[ -]closed|\bclosed\b/i.test(classes[index].attrs.class??'')||/registration (?:is )?closed/i.test(r.status)?'registration_closed':'scheduled';
    const ageFacts=[card.teaser,...facts.filter(p=>/\ball ages\b|\bfamilies are welcome\b|\b(?:ages?|children|teens?|adults|seniors)\b/i.test(p))].filter(p=>/\ball ages\b|\bfamilies\b|\b(?:ages?|children|teens?|adults|seniors)\b/i.test(p));
@@ -97,6 +105,9 @@ export async function parseFleetEvents(body:string,context?:EventContext,now=new
    row.evidence='Official Fleet current calendar and same-host details. Visible dates/times matched against embedded Google and Outlook calendar values; external calendar and ticket URLs not fetched. On-site San Diego venue only. Source age/fee scope preserved; no account or reservation checks.';
    occurrences.push(row);
   }
+  // The index can show just the next date of a longer program. Later detail-only dates stay out.
+  const lastListedDate=occurrences.map(row=>row.event!.date).sort().at(-1);
+  if(unlistedDates.some(day=>!lastListedDate||day<=lastListedDate))throw new Error(`Fleet list/detail time conflict: ${url}`);
   occurrences.sort((a,b)=>(a.event!.startsAt??a.event!.date).localeCompare(b.event!.startsAt??b.event!.date));
   result.push(...occurrences.slice(0,3));
  }
