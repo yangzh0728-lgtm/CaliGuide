@@ -1700,5 +1700,30 @@
       "ageLabel": "",
       "status": "scheduled"
     }
+  },
+  {
+    "sourceId": "review-aarp-dennys",
+    "sourceRecordId": "aarp-dennys-check-discount",
+    "category": "coupons",
+    "regions": [
+      "los-angeles",
+      "bay-area",
+      "san-diego"
+    ],
+    "title": "AARP × Denny’s：参与门店餐费减 15%，最高减 $10",
+    "sourceUrl": "https://dennys.com/aarp-discount",
+    "redemptionUrl": "https://www.aarp.org/membership/benefits/restaurants/dennys/",
+    "address": null,
+    "schedule": null,
+    "eligibility": "限有效 AARP 会员和参与活动的 Denny’s 餐厅。堂食结账时出示会员卡，电话下单自取时提供会员号。请先向所选门店确认是否参与。",
+    "conditions": "每天可用，单张账单最高减 $10。网上下单、酒精饮品、Everyday Value Slam、Super Slam、零售商品及礼品卡不适用。不可与 Original Grand Slam 促销、Denny’s Deals 或其他优惠叠加。官方未注明统一截止日期。",
+    "validFrom": null,
+    "validTo": null,
+    "warnings": [
+      "membership_required",
+      "participation_varies"
+    ],
+    "evidence": "Denny’s official offer and AARP benefits page agree on 15% off up to $10 and exclusions. AARP specifies card at checkout or membership number by phone for pickup. Official directories https://locations.dennys.com/ca/los-angeles, https://locations.dennys.com/ca/san-jose and https://locations.dennys.com/ca/san-diego confirm regional presence only. No individual store participation or member eligibility assumed.",
+    "checkedAt": "2026-12-13T19:29:47Z"
   }
 ]

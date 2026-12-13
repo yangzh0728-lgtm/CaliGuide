@@ -18,6 +18,7 @@ allowedSources.add('review-uber-one-marriott-silver');
 allowedSources.add('review-la-metro-bikeshare');
 allowedSources.add('review-bay-bikeshare-for-all');
 allowedSources.add('review-aaa-napa-online');
+allowedSources.add('review-aarp-dennys');
 allowedSources.add('review-aarp-exxon-points');
 allowedSources.add('review-amex-walmart-monthly');
 allowedSources.add('review-isic-hard-rock');
