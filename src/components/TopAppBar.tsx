@@ -1,3 +1,4 @@
+import { ChristmasTrim } from '../christmas/ChristmasTrim';
 import { Search, ArrowLeft, LogIn } from 'lucide-react';
 import LanguageSwitcher from './LanguageSwitcher';
 import { useLanguage } from '../context/LanguageContext';
@@ -58,6 +59,7 @@ export default function TopAppBar({
           </button>
         ) : null}
       </div>
+      <ChristmasTrim />
     </header>
   );
 }

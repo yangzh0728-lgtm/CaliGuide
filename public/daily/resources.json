@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T19:32:51.522Z",
-  "lastCrawledAt": "2026-12-13T19:32:48.122Z",
+  "generatedAt": "2026-12-18T16:39:37.846Z",
+  "lastCrawledAt": "2026-12-18T16:39:24.236Z",
   "records": [
     {
       "id": "abwr-events:2b5f8f1c4a3e4780e69b",
@@ -298,96 +298,6 @@
       }
     },
     {
-      "id": "arboretum-events:02bdf3cb6091deeb84c4",
-      "sourceId": "arboretum-events",
-      "title": "Holiday Plant Lore",
-      "category": "events",
-      "regions": [
-        "los-angeles"
-      ],
-      "sourceUrl": "https://arboretum.org/events/holiday-plant-lore/2026-12-15",
-      "redeemUrl": "https://arboretum.org/events/holiday-plant-lore/2026-12-15",
-      "address": "Los Angeles County Arboretum & Botanic Garden · 301 N Baldwin Ave, Arcadia",
-      "eligibility": [
-        "来源未注明适合年龄"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "入园、课程材料、系列课报名及具体集合地点以主办方详情为准；未检查报名账户或余位。"
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-15",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-15",
-      "checkedAt": "2026-12-13T19:29:53.633Z",
-      "hideAfter": "2026-12-15T19:29:53.633Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-15",
-        "startsAt": "2026-12-15T09:00:00-08:00",
-        "endsAt": "2026-12-15T17:00:00-08:00",
-        "timeLabel": "9:00AM - 5:00PM",
-        "venue": "Los Angeles County Arboretum & Botanic Garden · 301 N Baldwin Ave, Arcadia",
-        "audiences": [
-          "unspecified"
-        ],
-        "ageLabel": "来源未注明适合年龄",
-        "priceKind": "unknown",
-        "priceLabel": "活动及入馆费用请查看官方详情",
-        "booking": "unknown",
-        "status": "scheduled"
-      }
-    },
-    {
-      "id": "arboretum-events:0853edd2b07fc708a78f",
-      "sourceId": "arboretum-events",
-      "title": "Holiday Plant Lore",
-      "category": "events",
-      "regions": [
-        "los-angeles"
-      ],
-      "sourceUrl": "https://arboretum.org/events/holiday-plant-lore/2026-12-17",
-      "redeemUrl": "https://arboretum.org/events/holiday-plant-lore/2026-12-17",
-      "address": "Los Angeles County Arboretum & Botanic Garden · 301 N Baldwin Ave, Arcadia",
-      "eligibility": [
-        "来源未注明适合年龄"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "入园、课程材料、系列课报名及具体集合地点以主办方详情为准；未检查报名账户或余位。"
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-17",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-17",
-      "checkedAt": "2026-12-13T19:29:53.633Z",
-      "hideAfter": "2026-12-15T19:29:53.633Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-17",
-        "startsAt": "2026-12-17T09:00:00-08:00",
-        "endsAt": "2026-12-17T17:00:00-08:00",
-        "timeLabel": "9:00AM - 5:00PM",
-        "venue": "Los Angeles County Arboretum & Botanic Garden · 301 N Baldwin Ave, Arcadia",
-        "audiences": [
-          "unspecified"
-        ],
-        "ageLabel": "来源未注明适合年龄",
-        "priceKind": "unknown",
-        "priceLabel": "活动及入馆费用请查看官方详情",
-        "booking": "unknown",
-        "status": "scheduled"
-      }
-    },
-    {
       "id": "arboretum-events:19a827eb580e4f40a2f9",
       "sourceId": "arboretum-events",
       "title": "Forest Bathing: Second Sundays at Sunset",
@@ -461,8 +371,8 @@
         "basis": "official"
       },
       "startsOn": "2026-12-18",
-      "checkedAt": "2026-12-13T19:29:53.633Z",
-      "hideAfter": "2026-12-15T19:29:53.633Z",
+      "checkedAt": "2026-12-18T16:34:40.031Z",
+      "hideAfter": "2026-12-20T16:34:40.031Z",
       "confirmationRequired": false,
       "origin": "crawler",
       "event": {
@@ -506,59 +416,14 @@
         "basis": "official"
       },
       "startsOn": "2026-12-19",
-      "checkedAt": "2026-12-13T19:29:53.633Z",
-      "hideAfter": "2026-12-15T19:29:53.633Z",
+      "checkedAt": "2026-12-18T16:34:40.031Z",
+      "hideAfter": "2026-12-20T16:34:40.031Z",
       "confirmationRequired": false,
       "origin": "crawler",
       "event": {
         "date": "2026-12-19",
         "startsAt": "2026-12-19T09:00:00-08:00",
         "endsAt": "2026-12-19T17:00:00-08:00",
-        "timeLabel": "9:00AM - 5:00PM",
-        "venue": "Los Angeles County Arboretum & Botanic Garden · 301 N Baldwin Ave, Arcadia",
-        "audiences": [
-          "unspecified"
-        ],
-        "ageLabel": "来源未注明适合年龄",
-        "priceKind": "unknown",
-        "priceLabel": "活动及入馆费用请查看官方详情",
-        "booking": "unknown",
-        "status": "scheduled"
-      }
-    },
-    {
-      "id": "arboretum-events:48fe7a32c542346adced",
-      "sourceId": "arboretum-events",
-      "title": "Holiday Plant Lore",
-      "category": "events",
-      "regions": [
-        "los-angeles"
-      ],
-      "sourceUrl": "https://arboretum.org/events/holiday-plant-lore/2026-12-16",
-      "redeemUrl": "https://arboretum.org/events/holiday-plant-lore/2026-12-16",
-      "address": "Los Angeles County Arboretum & Botanic Garden · 301 N Baldwin Ave, Arcadia",
-      "eligibility": [
-        "来源未注明适合年龄"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "入园、课程材料、系列课报名及具体集合地点以主办方详情为准；未检查报名账户或余位。"
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-16",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-16",
-      "checkedAt": "2026-12-13T19:29:53.633Z",
-      "hideAfter": "2026-12-15T19:29:53.633Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-16",
-        "startsAt": "2026-12-16T09:00:00-08:00",
-        "endsAt": "2026-12-16T17:00:00-08:00",
         "timeLabel": "9:00AM - 5:00PM",
         "venue": "Los Angeles County Arboretum & Botanic Garden · 301 N Baldwin Ave, Arcadia",
         "audiences": [
@@ -614,96 +479,6 @@
         "ageLabel": "来源未注明适合年龄",
         "priceKind": "mixed",
         "priceLabel": "Free and open to the public (admission not required to shop)",
-        "booking": "unknown",
-        "status": "scheduled"
-      }
-    },
-    {
-      "id": "arboretum-events:92aad0c631265d158873",
-      "sourceId": "arboretum-events",
-      "title": "Holiday Plant Lore",
-      "category": "events",
-      "regions": [
-        "los-angeles"
-      ],
-      "sourceUrl": "https://arboretum.org/events/holiday-plant-lore/2026-12-14",
-      "redeemUrl": "https://arboretum.org/events/holiday-plant-lore/2026-12-14",
-      "address": "Los Angeles County Arboretum & Botanic Garden · 301 N Baldwin Ave, Arcadia",
-      "eligibility": [
-        "来源未注明适合年龄"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "入园、课程材料、系列课报名及具体集合地点以主办方详情为准；未检查报名账户或余位。"
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-14",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-14",
-      "checkedAt": "2026-12-13T19:29:53.633Z",
-      "hideAfter": "2026-12-15T19:29:53.633Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-14",
-        "startsAt": "2026-12-14T09:00:00-08:00",
-        "endsAt": "2026-12-14T17:00:00-08:00",
-        "timeLabel": "9:00AM - 5:00PM",
-        "venue": "Los Angeles County Arboretum & Botanic Garden · 301 N Baldwin Ave, Arcadia",
-        "audiences": [
-          "unspecified"
-        ],
-        "ageLabel": "来源未注明适合年龄",
-        "priceKind": "unknown",
-        "priceLabel": "活动及入馆费用请查看官方详情",
-        "booking": "unknown",
-        "status": "scheduled"
-      }
-    },
-    {
-      "id": "arboretum-events:9fa290d1c9692f7accf5",
-      "sourceId": "arboretum-events",
-      "title": "Holiday Plant Lore",
-      "category": "events",
-      "regions": [
-        "los-angeles"
-      ],
-      "sourceUrl": "https://arboretum.org/events/holiday-plant-lore/2026-12-13",
-      "redeemUrl": "https://arboretum.org/events/holiday-plant-lore/2026-12-13",
-      "address": "Los Angeles County Arboretum & Botanic Garden · 301 N Baldwin Ave, Arcadia",
-      "eligibility": [
-        "来源未注明适合年龄"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "入园、课程材料、系列课报名及具体集合地点以主办方详情为准；未检查报名账户或余位。"
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-13",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-13",
-      "checkedAt": "2026-12-13T19:29:53.633Z",
-      "hideAfter": "2026-12-15T19:29:53.633Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-13",
-        "startsAt": "2026-12-13T09:00:00-08:00",
-        "endsAt": "2026-12-13T17:00:00-08:00",
-        "timeLabel": "9:00AM - 5:00PM",
-        "venue": "Los Angeles County Arboretum & Botanic Garden · 301 N Baldwin Ave, Arcadia",
-        "audiences": [
-          "unspecified"
-        ],
-        "ageLabel": "来源未注明适合年龄",
-        "priceKind": "unknown",
-        "priceLabel": "活动及入馆费用请查看官方详情",
         "booking": "unknown",
         "status": "scheduled"
       }
@@ -798,53 +573,6 @@
         "ageLabel": "来源未注明适合年龄",
         "priceKind": "paid",
         "priceLabel": "4-week session: Members: $275 Non-Members: $295",
-        "booking": "required",
-        "status": "scheduled"
-      }
-    },
-    {
-      "id": "asian-art-events:192a24dc49fec4d0c9a7",
-      "sourceId": "asian-art-events",
-      "title": "The Art of Korean Gift Wrapping: Holiday Bojagi Workshop",
-      "category": "events",
-      "regions": [
-        "bay-area"
-      ],
-      "sourceUrl": "https://calendar.asianart.org/event/sunday-the-art-of-korean-gift-wrapping-holiday-bojagi-workshop/",
-      "redeemUrl": "https://calendar.asianart.org/event/sunday-the-art-of-korean-gift-wrapping-holiday-bojagi-workshop/",
-      "address": "Asian Art Museum, 200 Larkin Street, San Francisco, CA 94102",
-      "eligibility": [
-        "来源未注明适合年龄"
-      ],
-      "conditions": [
-        "Reserve Tickets",
-        "Elevate your gift-giving by learning a beautiful wrapping method with a rich history.",
-        "RSVP Required (Space is limited). This holiday workshop invites you to explore the fundamental techniques of packaging gifts using elegant Korean textiles. The patterned textiles called bojagi and their artful wrapping techniques have been a highly visible part of Korean culture for centuries, with some decorative motifs and wrapping methods originating in the nation’s royal palace. Traditionally used to cover, protect, and adorn gifts, the versatility of bojagi finds a wide range of applications throughout Korean life, from transporting everyday items like food or laundry to the preservation of the most precious Buddhist relics. Join us for this educational session led by Contemporary Bojagi Artist & Designer Judy Kim and learn how to wrap to impress! (Materials provided by SCRAP.) About the Artist Judy Kim is a Korean-American artist and designer dedicated to heritage, sustainability, and contemporary living. Born in Korea and raised in the U.S. within a family of chefs and makers, she was introduced to textiles at an early age. She learned to sew from her grandfather—a master tailor who made uniforms during the Korean War—instilling in her a lifelong appreciation for purposeful craft. After two decades in the New York fashion industry, Judy moved to San Francisco and founded BOJAGI in 2023 to honor her roots and address textile waste. Through bojagi (traditional Korean wrapping cloths), she bridges ancestral craftsmanship with a new generation. See all upcoming Sundays at the Asian Art Museum events.",
-        "活动报名及门票余量未核验；子活动可能另有年龄、材料或预约限制。"
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-20",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-20",
-      "checkedAt": "2026-12-13T18:11:00.929Z",
-      "hideAfter": "2026-12-15T18:11:00.929Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-20",
-        "startsAt": "2026-12-20T14:00:00-08:00",
-        "endsAt": null,
-        "timeLabel": "SUN, DECEMBER 20 / 2:00PM",
-        "venue": "Asian Art Museum",
-        "audiences": [
-          "unspecified"
-        ],
-        "ageLabel": "来源未注明适合年龄",
-        "priceKind": "unknown",
-        "priceLabel": "来源未注明活动费用",
         "booking": "required",
         "status": "scheduled"
       }
@@ -4330,50 +4058,6 @@
       }
     },
     {
-      "id": "ebparks-events:d951070003bd1df23c46",
-      "sourceId": "ebparks-events",
-      "title": "Old-Fashioned Christmas at the Patterson House",
-      "category": "events",
-      "regions": [
-        "bay-area"
-      ],
-      "sourceUrl": "https://www.ebparks.org/calendar",
-      "redeemUrl": "https://apm.activecommunities.com/ebparks/Activity_Search/60670",
-      "address": "East Bay Regional Parks · Ardenwood",
-      "eligibility": [
-        "来源未注明适合年龄"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。"
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-13",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-13",
-      "checkedAt": "2026-12-13T18:47:01.113Z",
-      "hideAfter": "2026-12-15T18:47:01.113Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-13",
-        "startsAt": "2026-12-13T19:00:00Z",
-        "endsAt": null,
-        "timeLabel": "Sunday, Dec. 13, 2026, 11:00 AM",
-        "audiences": [
-          "unspecified"
-        ],
-        "ageLabel": "来源未注明适合年龄",
-        "venue": "East Bay Regional Parks · Ardenwood",
-        "priceKind": "unknown",
-        "priceLabel": "活动费及停车／入园费用请查看官方报名页",
-        "booking": "not_required",
-        "status": "scheduled"
-      }
-    },
-    {
       "id": "ebparks-events:e0631373437a0d7018ba",
       "sourceId": "ebparks-events",
       "title": "Teatime Trot and Treat",
@@ -4462,54 +4146,6 @@
       }
     },
     {
-      "id": "filoli-holiday-events:173665d3fc10bc339830",
-      "sourceId": "filoli-holiday-events",
-      "title": "Flora Party: Holiday Wreaths",
-      "category": "events",
-      "regions": [
-        "bay-area"
-      ],
-      "sourceUrl": "https://filoli.org/whats-on/events/flora-party-holiday-wreaths/",
-      "redeemUrl": "https://filoli.org/whats-on/events/flora-party-holiday-wreaths/",
-      "address": "Filoli · 86 Cañada Rd, Woodside, CA",
-      "eligibility": [
-        "来源未注明适合年龄"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Members receive 10% off",
-        "Hands-on craft activities; all materials provided",
-        "Expert instruction from Filoli’s Floral Designers",
-        "Sip and snack on a curated selection of festive beverages and treats"
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-16",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-16",
-      "checkedAt": "2026-12-13T19:29:31.825Z",
-      "hideAfter": "2026-12-15T19:29:31.825Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-16",
-        "startsAt": "2026-12-16T14:00:00-08:00",
-        "endsAt": "2026-12-16T16:00:00-08:00",
-        "timeLabel": "Dec 16th 2026: 2pm - 4pm",
-        "venue": "Filoli · 86 Cañada Rd, Woodside, CA",
-        "priceKind": "paid",
-        "priceLabel": "Tickets: $160, includes General Admission to Filoli",
-        "booking": "required",
-        "audiences": [
-          "unspecified"
-        ],
-        "ageLabel": "来源未注明适合年龄",
-        "status": "scheduled"
-      }
-    },
-    {
       "id": "filoli-holiday-events:1cd0b8ec749a4ecbeb08",
       "sourceId": "filoli-holiday-events",
       "title": "Flora Party: Holiday Wreaths",
@@ -4525,7 +4161,7 @@
       ],
       "conditions": [
         "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Members receive 10% off",
+        "LAST CHANCE | Members receive 40% off",
         "Hands-on craft activities; all materials provided",
         "Expert instruction from Filoli’s Floral Designers",
         "Sip and snack on a curated selection of festive beverages and treats"
@@ -4537,8 +4173,8 @@
         "basis": "official"
       },
       "startsOn": "2026-12-18",
-      "checkedAt": "2026-12-13T19:29:31.825Z",
-      "hideAfter": "2026-12-15T19:29:31.825Z",
+      "checkedAt": "2026-12-18T16:32:42.207Z",
+      "hideAfter": "2026-12-20T16:32:42.207Z",
       "confirmationRequired": false,
       "origin": "crawler",
       "event": {
@@ -4546,54 +4182,6 @@
         "startsAt": "2026-12-18T14:00:00-08:00",
         "endsAt": "2026-12-18T16:00:00-08:00",
         "timeLabel": "Dec 18th 2026: 2pm - 4pm",
-        "venue": "Filoli · 86 Cañada Rd, Woodside, CA",
-        "priceKind": "paid",
-        "priceLabel": "Tickets: $160, includes General Admission to Filoli",
-        "booking": "required",
-        "audiences": [
-          "unspecified"
-        ],
-        "ageLabel": "来源未注明适合年龄",
-        "status": "scheduled"
-      }
-    },
-    {
-      "id": "filoli-holiday-events:1ce84adeb2c9916abe96",
-      "sourceId": "filoli-holiday-events",
-      "title": "Flora Party: Holiday Wreaths",
-      "category": "events",
-      "regions": [
-        "bay-area"
-      ],
-      "sourceUrl": "https://filoli.org/whats-on/events/flora-party-holiday-wreaths/",
-      "redeemUrl": "https://filoli.org/whats-on/events/flora-party-holiday-wreaths/",
-      "address": "Filoli · 86 Cañada Rd, Woodside, CA",
-      "eligibility": [
-        "来源未注明适合年龄"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Members receive 10% off",
-        "Hands-on craft activities; all materials provided",
-        "Expert instruction from Filoli’s Floral Designers",
-        "Sip and snack on a curated selection of festive beverages and treats"
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-15",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-15",
-      "checkedAt": "2026-12-13T19:29:31.825Z",
-      "hideAfter": "2026-12-15T19:29:31.825Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-15",
-        "startsAt": "2026-12-15T14:00:00-08:00",
-        "endsAt": "2026-12-15T16:00:00-08:00",
-        "timeLabel": "Dec 15th 2026: 2pm - 4pm",
         "venue": "Filoli · 86 Cañada Rd, Woodside, CA",
         "priceKind": "paid",
         "priceLabel": "Tickets: $160, includes General Admission to Filoli",
@@ -4634,8 +4222,8 @@
         "basis": "official"
       },
       "startsOn": "2026-12-18",
-      "checkedAt": "2026-12-13T19:29:31.825Z",
-      "hideAfter": "2026-12-15T19:29:31.825Z",
+      "checkedAt": "2026-12-18T16:32:42.207Z",
+      "hideAfter": "2026-12-20T16:32:42.207Z",
       "confirmationRequired": false,
       "origin": "crawler",
       "event": {
@@ -4643,55 +4231,6 @@
         "startsAt": "2026-12-18T15:30:00-08:00",
         "endsAt": "2026-12-18T17:00:00-08:00",
         "timeLabel": "Dec 18th 2026: 3:30pm - 5pm",
-        "venue": "Filoli · 86 Cañada Rd, Woodside, CA",
-        "priceKind": "paid",
-        "priceLabel": "Tickets: $185 per person, includes daytime admission to Holidays at Filoli",
-        "booking": "required",
-        "audiences": [
-          "unspecified"
-        ],
-        "ageLabel": "来源未注明适合年龄",
-        "status": "scheduled"
-      }
-    },
-    {
-      "id": "filoli-holiday-events:43206023bcb1ae7c2d80",
-      "sourceId": "filoli-holiday-events",
-      "title": "Holiday Teas",
-      "category": "events",
-      "regions": [
-        "bay-area"
-      ],
-      "sourceUrl": "https://filoli.org/whats-on/events/holiday-teas/",
-      "redeemUrl": "https://filoli.org/whats-on/events/holiday-teas/",
-      "address": "Filoli · 86 Cañada Rd, Woodside, CA",
-      "eligibility": [
-        "来源未注明适合年龄"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Members receive 10% off",
-        "A 90-minute seating in the exquisitely decorated Garden House",
-        "Sparking wine and tea from a curated selection",
-        "A hearty selection of sweets and savory delights",
-        "Admission to Holidays at Filoli"
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-15",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-15",
-      "checkedAt": "2026-12-13T19:29:31.825Z",
-      "hideAfter": "2026-12-15T19:29:31.825Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-15",
-        "startsAt": "2026-12-15T13:00:00-08:00",
-        "endsAt": "2026-12-15T14:30:00-08:00",
-        "timeLabel": "Dec 15th 2026: 1pm - 2:30pm",
         "venue": "Filoli · 86 Cañada Rd, Woodside, CA",
         "priceKind": "paid",
         "priceLabel": "Tickets: $185 per person, includes daytime admission to Holidays at Filoli",
@@ -4732,8 +4271,8 @@
         "basis": "official"
       },
       "startsOn": "2026-12-18",
-      "checkedAt": "2026-12-13T19:29:31.825Z",
-      "hideAfter": "2026-12-15T19:29:31.825Z",
+      "checkedAt": "2026-12-18T16:32:42.207Z",
+      "hideAfter": "2026-12-20T16:32:42.207Z",
       "confirmationRequired": false,
       "origin": "crawler",
       "event": {
@@ -4744,444 +4283,6 @@
         "venue": "Filoli · 86 Cañada Rd, Woodside, CA",
         "priceKind": "paid",
         "priceLabel": "Tickets: $185 per person, includes daytime admission to Holidays at Filoli",
-        "booking": "required",
-        "audiences": [
-          "unspecified"
-        ],
-        "ageLabel": "来源未注明适合年龄",
-        "status": "scheduled"
-      }
-    },
-    {
-      "id": "filoli-holiday-events:5b3c26864deb37e886eb",
-      "sourceId": "filoli-holiday-events",
-      "title": "Flora Party: Holiday Wreaths",
-      "category": "events",
-      "regions": [
-        "bay-area"
-      ],
-      "sourceUrl": "https://filoli.org/whats-on/events/flora-party-holiday-wreaths/",
-      "redeemUrl": "https://filoli.org/whats-on/events/flora-party-holiday-wreaths/",
-      "address": "Filoli · 86 Cañada Rd, Woodside, CA",
-      "eligibility": [
-        "来源未注明适合年龄"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Members receive 10% off",
-        "Hands-on craft activities; all materials provided",
-        "Expert instruction from Filoli’s Floral Designers",
-        "Sip and snack on a curated selection of festive beverages and treats"
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-16",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-16",
-      "checkedAt": "2026-12-13T19:29:31.825Z",
-      "hideAfter": "2026-12-15T19:29:31.825Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-16",
-        "startsAt": "2026-12-16T10:00:00-08:00",
-        "endsAt": "2026-12-16T12:00:00-08:00",
-        "timeLabel": "Dec 16th 2026: 10am - 12pm",
-        "venue": "Filoli · 86 Cañada Rd, Woodside, CA",
-        "priceKind": "paid",
-        "priceLabel": "Tickets: $160, includes General Admission to Filoli",
-        "booking": "required",
-        "audiences": [
-          "unspecified"
-        ],
-        "ageLabel": "来源未注明适合年龄",
-        "status": "scheduled"
-      }
-    },
-    {
-      "id": "filoli-holiday-events:64398640cc1402b5b27e",
-      "sourceId": "filoli-holiday-events",
-      "title": "Holiday Teas",
-      "category": "events",
-      "regions": [
-        "bay-area"
-      ],
-      "sourceUrl": "https://filoli.org/whats-on/events/holiday-teas/",
-      "redeemUrl": "https://filoli.org/whats-on/events/holiday-teas/",
-      "address": "Filoli · 86 Cañada Rd, Woodside, CA",
-      "eligibility": [
-        "来源未注明适合年龄"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Members receive 10% off",
-        "A 90-minute seating in the exquisitely decorated Garden House",
-        "Sparking wine and tea from a curated selection",
-        "A hearty selection of sweets and savory delights",
-        "Admission to Holidays at Filoli"
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-17",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-17",
-      "checkedAt": "2026-12-13T19:29:31.825Z",
-      "hideAfter": "2026-12-15T19:29:31.825Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-17",
-        "startsAt": "2026-12-17T15:30:00-08:00",
-        "endsAt": "2026-12-17T17:00:00-08:00",
-        "timeLabel": "Dec 17th 2026: 3:30pm - 5pm",
-        "venue": "Filoli · 86 Cañada Rd, Woodside, CA",
-        "priceKind": "paid",
-        "priceLabel": "Tickets: $185 per person, includes daytime admission to Holidays at Filoli",
-        "booking": "required",
-        "audiences": [
-          "unspecified"
-        ],
-        "ageLabel": "来源未注明适合年龄",
-        "status": "scheduled"
-      }
-    },
-    {
-      "id": "filoli-holiday-events:74704bf19ba2906896e3",
-      "sourceId": "filoli-holiday-events",
-      "title": "Holiday Teas",
-      "category": "events",
-      "regions": [
-        "bay-area"
-      ],
-      "sourceUrl": "https://filoli.org/whats-on/events/holiday-teas/",
-      "redeemUrl": "https://filoli.org/whats-on/events/holiday-teas/",
-      "address": "Filoli · 86 Cañada Rd, Woodside, CA",
-      "eligibility": [
-        "来源未注明适合年龄"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Members receive 10% off",
-        "A 90-minute seating in the exquisitely decorated Garden House",
-        "Sparking wine and tea from a curated selection",
-        "A hearty selection of sweets and savory delights",
-        "Admission to Holidays at Filoli"
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-16",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-16",
-      "checkedAt": "2026-12-13T19:29:31.825Z",
-      "hideAfter": "2026-12-15T19:29:31.825Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-16",
-        "startsAt": "2026-12-16T13:00:00-08:00",
-        "endsAt": "2026-12-16T14:30:00-08:00",
-        "timeLabel": "Dec 16th 2026: 1pm - 2:30pm",
-        "venue": "Filoli · 86 Cañada Rd, Woodside, CA",
-        "priceKind": "paid",
-        "priceLabel": "Tickets: $185 per person, includes daytime admission to Holidays at Filoli",
-        "booking": "required",
-        "audiences": [
-          "unspecified"
-        ],
-        "ageLabel": "来源未注明适合年龄",
-        "status": "scheduled"
-      }
-    },
-    {
-      "id": "filoli-holiday-events:8385271db2963bbac0b2",
-      "sourceId": "filoli-holiday-events",
-      "title": "Holiday Teas",
-      "category": "events",
-      "regions": [
-        "bay-area"
-      ],
-      "sourceUrl": "https://filoli.org/whats-on/events/holiday-teas/",
-      "redeemUrl": "https://filoli.org/whats-on/events/holiday-teas/",
-      "address": "Filoli · 86 Cañada Rd, Woodside, CA",
-      "eligibility": [
-        "来源未注明适合年龄"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Members receive 10% off",
-        "A 90-minute seating in the exquisitely decorated Garden House",
-        "Sparking wine and tea from a curated selection",
-        "A hearty selection of sweets and savory delights",
-        "Admission to Holidays at Filoli"
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-14",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-14",
-      "checkedAt": "2026-12-13T19:29:31.825Z",
-      "hideAfter": "2026-12-15T19:29:31.825Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-14",
-        "startsAt": "2026-12-14T13:00:00-08:00",
-        "endsAt": "2026-12-14T14:30:00-08:00",
-        "timeLabel": "Dec 14th 2026: 1pm - 2:30pm",
-        "venue": "Filoli · 86 Cañada Rd, Woodside, CA",
-        "priceKind": "paid",
-        "priceLabel": "Tickets: $185 per person, includes daytime admission to Holidays at Filoli",
-        "booking": "required",
-        "audiences": [
-          "unspecified"
-        ],
-        "ageLabel": "来源未注明适合年龄",
-        "status": "scheduled"
-      }
-    },
-    {
-      "id": "filoli-holiday-events:863966d5263142619cc7",
-      "sourceId": "filoli-holiday-events",
-      "title": "Holiday Teas",
-      "category": "events",
-      "regions": [
-        "bay-area"
-      ],
-      "sourceUrl": "https://filoli.org/whats-on/events/holiday-teas/",
-      "redeemUrl": "https://filoli.org/whats-on/events/holiday-teas/",
-      "address": "Filoli · 86 Cañada Rd, Woodside, CA",
-      "eligibility": [
-        "来源未注明适合年龄"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Members receive 10% off",
-        "A 90-minute seating in the exquisitely decorated Garden House",
-        "Sparking wine and tea from a curated selection",
-        "A hearty selection of sweets and savory delights",
-        "Admission to Holidays at Filoli"
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-17",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-17",
-      "checkedAt": "2026-12-13T19:29:31.825Z",
-      "hideAfter": "2026-12-15T19:29:31.825Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-17",
-        "startsAt": "2026-12-17T13:00:00-08:00",
-        "endsAt": "2026-12-17T14:30:00-08:00",
-        "timeLabel": "Dec 17th 2026: 1pm - 2:30pm",
-        "venue": "Filoli · 86 Cañada Rd, Woodside, CA",
-        "priceKind": "paid",
-        "priceLabel": "Tickets: $185 per person, includes daytime admission to Holidays at Filoli",
-        "booking": "required",
-        "audiences": [
-          "unspecified"
-        ],
-        "ageLabel": "来源未注明适合年龄",
-        "status": "scheduled"
-      }
-    },
-    {
-      "id": "filoli-holiday-events:8da7ba3980e5cb960003",
-      "sourceId": "filoli-holiday-events",
-      "title": "Holiday Teas",
-      "category": "events",
-      "regions": [
-        "bay-area"
-      ],
-      "sourceUrl": "https://filoli.org/whats-on/events/holiday-teas/",
-      "redeemUrl": "https://filoli.org/whats-on/events/holiday-teas/",
-      "address": "Filoli · 86 Cañada Rd, Woodside, CA",
-      "eligibility": [
-        "来源未注明适合年龄"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Members receive 10% off",
-        "A 90-minute seating in the exquisitely decorated Garden House",
-        "Sparking wine and tea from a curated selection",
-        "A hearty selection of sweets and savory delights",
-        "Admission to Holidays at Filoli"
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-16",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-16",
-      "checkedAt": "2026-12-13T19:29:31.825Z",
-      "hideAfter": "2026-12-15T19:29:31.825Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-16",
-        "startsAt": "2026-12-16T15:30:00-08:00",
-        "endsAt": "2026-12-16T17:00:00-08:00",
-        "timeLabel": "Dec 16th 2026: 3:30pm - 5pm",
-        "venue": "Filoli · 86 Cañada Rd, Woodside, CA",
-        "priceKind": "paid",
-        "priceLabel": "Tickets: $185 per person, includes daytime admission to Holidays at Filoli",
-        "booking": "required",
-        "audiences": [
-          "unspecified"
-        ],
-        "ageLabel": "来源未注明适合年龄",
-        "status": "scheduled"
-      }
-    },
-    {
-      "id": "filoli-holiday-events:980e16b23ea15d79282d",
-      "sourceId": "filoli-holiday-events",
-      "title": "Holiday Teas",
-      "category": "events",
-      "regions": [
-        "bay-area"
-      ],
-      "sourceUrl": "https://filoli.org/whats-on/events/holiday-teas/",
-      "redeemUrl": "https://filoli.org/whats-on/events/holiday-teas/",
-      "address": "Filoli · 86 Cañada Rd, Woodside, CA",
-      "eligibility": [
-        "来源未注明适合年龄"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Members receive 10% off",
-        "A 90-minute seating in the exquisitely decorated Garden House",
-        "Sparking wine and tea from a curated selection",
-        "A hearty selection of sweets and savory delights",
-        "Admission to Holidays at Filoli"
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-14",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-14",
-      "checkedAt": "2026-12-13T19:29:31.825Z",
-      "hideAfter": "2026-12-15T19:29:31.825Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-14",
-        "startsAt": "2026-12-14T15:30:00-08:00",
-        "endsAt": "2026-12-14T17:00:00-08:00",
-        "timeLabel": "Dec 14th 2026: 3:30pm - 5pm",
-        "venue": "Filoli · 86 Cañada Rd, Woodside, CA",
-        "priceKind": "paid",
-        "priceLabel": "Tickets: $185 per person, includes daytime admission to Holidays at Filoli",
-        "booking": "required",
-        "audiences": [
-          "unspecified"
-        ],
-        "ageLabel": "来源未注明适合年龄",
-        "status": "scheduled"
-      }
-    },
-    {
-      "id": "filoli-holiday-events:9d2b0cc0e20db286c827",
-      "sourceId": "filoli-holiday-events",
-      "title": "Flora Party: Holiday Wreaths",
-      "category": "events",
-      "regions": [
-        "bay-area"
-      ],
-      "sourceUrl": "https://filoli.org/whats-on/events/flora-party-holiday-wreaths/",
-      "redeemUrl": "https://filoli.org/whats-on/events/flora-party-holiday-wreaths/",
-      "address": "Filoli · 86 Cañada Rd, Woodside, CA",
-      "eligibility": [
-        "来源未注明适合年龄"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Members receive 10% off",
-        "Hands-on craft activities; all materials provided",
-        "Expert instruction from Filoli’s Floral Designers",
-        "Sip and snack on a curated selection of festive beverages and treats"
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-17",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-17",
-      "checkedAt": "2026-12-13T19:29:31.825Z",
-      "hideAfter": "2026-12-15T19:29:31.825Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-17",
-        "startsAt": "2026-12-17T14:00:00-08:00",
-        "endsAt": "2026-12-17T16:00:00-08:00",
-        "timeLabel": "Dec 17th 2026: 2pm - 4pm",
-        "venue": "Filoli · 86 Cañada Rd, Woodside, CA",
-        "priceKind": "paid",
-        "priceLabel": "Tickets: $160, includes General Admission to Filoli",
-        "booking": "required",
-        "audiences": [
-          "unspecified"
-        ],
-        "ageLabel": "来源未注明适合年龄",
-        "status": "scheduled"
-      }
-    },
-    {
-      "id": "filoli-holiday-events:a0e24273020621310799",
-      "sourceId": "filoli-holiday-events",
-      "title": "Flora Party: Holiday Wreaths",
-      "category": "events",
-      "regions": [
-        "bay-area"
-      ],
-      "sourceUrl": "https://filoli.org/whats-on/events/flora-party-holiday-wreaths/",
-      "redeemUrl": "https://filoli.org/whats-on/events/flora-party-holiday-wreaths/",
-      "address": "Filoli · 86 Cañada Rd, Woodside, CA",
-      "eligibility": [
-        "来源未注明适合年龄"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Members receive 10% off",
-        "Hands-on craft activities; all materials provided",
-        "Expert instruction from Filoli’s Floral Designers",
-        "Sip and snack on a curated selection of festive beverages and treats"
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-17",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-17",
-      "checkedAt": "2026-12-13T19:29:31.825Z",
-      "hideAfter": "2026-12-15T19:29:31.825Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-17",
-        "startsAt": "2026-12-17T10:00:00-08:00",
-        "endsAt": "2026-12-17T12:00:00-08:00",
-        "timeLabel": "Dec 17th 2026: 10am - 12pm",
-        "venue": "Filoli · 86 Cañada Rd, Woodside, CA",
-        "priceKind": "paid",
-        "priceLabel": "Tickets: $160, includes General Admission to Filoli",
         "booking": "required",
         "audiences": [
           "unspecified"
@@ -5206,7 +4307,7 @@
       ],
       "conditions": [
         "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Members receive 10% off",
+        "LAST CHANCE | Members receive 40% off",
         "Hands-on craft activities; all materials provided",
         "Expert instruction from Filoli’s Floral Designers",
         "Sip and snack on a curated selection of festive beverages and treats"
@@ -5218,8 +4319,8 @@
         "basis": "official"
       },
       "startsOn": "2026-12-18",
-      "checkedAt": "2026-12-13T19:29:31.825Z",
-      "hideAfter": "2026-12-15T19:29:31.825Z",
+      "checkedAt": "2026-12-18T16:32:42.207Z",
+      "hideAfter": "2026-12-20T16:32:42.207Z",
       "confirmationRequired": false,
       "origin": "crawler",
       "event": {
@@ -5230,299 +4331,6 @@
         "venue": "Filoli · 86 Cañada Rd, Woodside, CA",
         "priceKind": "paid",
         "priceLabel": "Tickets: $160, includes General Admission to Filoli",
-        "booking": "required",
-        "audiences": [
-          "unspecified"
-        ],
-        "ageLabel": "来源未注明适合年龄",
-        "status": "scheduled"
-      }
-    },
-    {
-      "id": "filoli-holiday-events:b8eb8e1c80358b8d408e",
-      "sourceId": "filoli-holiday-events",
-      "title": "Holiday Teas",
-      "category": "events",
-      "regions": [
-        "bay-area"
-      ],
-      "sourceUrl": "https://filoli.org/whats-on/events/holiday-teas/",
-      "redeemUrl": "https://filoli.org/whats-on/events/holiday-teas/",
-      "address": "Filoli · 86 Cañada Rd, Woodside, CA",
-      "eligibility": [
-        "来源未注明适合年龄"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Members receive 10% off",
-        "A 90-minute seating in the exquisitely decorated Garden House",
-        "Sparking wine and tea from a curated selection",
-        "A hearty selection of sweets and savory delights",
-        "Admission to Holidays at Filoli"
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-17",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-17",
-      "checkedAt": "2026-12-13T19:29:31.825Z",
-      "hideAfter": "2026-12-15T19:29:31.825Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-17",
-        "startsAt": "2026-12-17T11:00:00-08:00",
-        "endsAt": "2026-12-17T12:30:00-08:00",
-        "timeLabel": "Dec 17th 2026: 11am - 12:30pm",
-        "venue": "Filoli · 86 Cañada Rd, Woodside, CA",
-        "priceKind": "paid",
-        "priceLabel": "Tickets: $185 per person, includes daytime admission to Holidays at Filoli",
-        "booking": "required",
-        "audiences": [
-          "unspecified"
-        ],
-        "ageLabel": "来源未注明适合年龄",
-        "status": "scheduled"
-      }
-    },
-    {
-      "id": "filoli-holiday-events:c22a9681186b7f4404ef",
-      "sourceId": "filoli-holiday-events",
-      "title": "Holiday Teas",
-      "category": "events",
-      "regions": [
-        "bay-area"
-      ],
-      "sourceUrl": "https://filoli.org/whats-on/events/holiday-teas/",
-      "redeemUrl": "https://filoli.org/whats-on/events/holiday-teas/",
-      "address": "Filoli · 86 Cañada Rd, Woodside, CA",
-      "eligibility": [
-        "来源未注明适合年龄"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Members receive 10% off",
-        "A 90-minute seating in the exquisitely decorated Garden House",
-        "Sparking wine and tea from a curated selection",
-        "A hearty selection of sweets and savory delights",
-        "Admission to Holidays at Filoli"
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-14",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-14",
-      "checkedAt": "2026-12-13T19:29:31.825Z",
-      "hideAfter": "2026-12-15T19:29:31.825Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-14",
-        "startsAt": "2026-12-14T11:00:00-08:00",
-        "endsAt": "2026-12-14T12:30:00-08:00",
-        "timeLabel": "Dec 14th 2026: 11am - 12:30pm",
-        "venue": "Filoli · 86 Cañada Rd, Woodside, CA",
-        "priceKind": "paid",
-        "priceLabel": "Tickets: $185 per person, includes daytime admission to Holidays at Filoli",
-        "booking": "required",
-        "audiences": [
-          "unspecified"
-        ],
-        "ageLabel": "来源未注明适合年龄",
-        "status": "scheduled"
-      }
-    },
-    {
-      "id": "filoli-holiday-events:c92c7dabc4bbc4383ea0",
-      "sourceId": "filoli-holiday-events",
-      "title": "Holiday Teas",
-      "category": "events",
-      "regions": [
-        "bay-area"
-      ],
-      "sourceUrl": "https://filoli.org/whats-on/events/holiday-teas/",
-      "redeemUrl": "https://filoli.org/whats-on/events/holiday-teas/",
-      "address": "Filoli · 86 Cañada Rd, Woodside, CA",
-      "eligibility": [
-        "来源未注明适合年龄"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Members receive 10% off",
-        "A 90-minute seating in the exquisitely decorated Garden House",
-        "Sparking wine and tea from a curated selection",
-        "A hearty selection of sweets and savory delights",
-        "Admission to Holidays at Filoli"
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-15",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-15",
-      "checkedAt": "2026-12-13T19:29:31.825Z",
-      "hideAfter": "2026-12-15T19:29:31.825Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-15",
-        "startsAt": "2026-12-15T11:00:00-08:00",
-        "endsAt": "2026-12-15T12:30:00-08:00",
-        "timeLabel": "Dec 15th 2026: 11am - 12:30pm",
-        "venue": "Filoli · 86 Cañada Rd, Woodside, CA",
-        "priceKind": "paid",
-        "priceLabel": "Tickets: $185 per person, includes daytime admission to Holidays at Filoli",
-        "booking": "required",
-        "audiences": [
-          "unspecified"
-        ],
-        "ageLabel": "来源未注明适合年龄",
-        "status": "scheduled"
-      }
-    },
-    {
-      "id": "filoli-holiday-events:d40c99d84cc328e4d54c",
-      "sourceId": "filoli-holiday-events",
-      "title": "Flora Party: Holiday Wreaths",
-      "category": "events",
-      "regions": [
-        "bay-area"
-      ],
-      "sourceUrl": "https://filoli.org/whats-on/events/flora-party-holiday-wreaths/",
-      "redeemUrl": "https://filoli.org/whats-on/events/flora-party-holiday-wreaths/",
-      "address": "Filoli · 86 Cañada Rd, Woodside, CA",
-      "eligibility": [
-        "来源未注明适合年龄"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Members receive 10% off",
-        "Hands-on craft activities; all materials provided",
-        "Expert instruction from Filoli’s Floral Designers",
-        "Sip and snack on a curated selection of festive beverages and treats"
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-15",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-15",
-      "checkedAt": "2026-12-13T19:29:31.825Z",
-      "hideAfter": "2026-12-15T19:29:31.825Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-15",
-        "startsAt": "2026-12-15T10:00:00-08:00",
-        "endsAt": "2026-12-15T12:00:00-08:00",
-        "timeLabel": "Dec 15th 2026: 10am - 12pm",
-        "venue": "Filoli · 86 Cañada Rd, Woodside, CA",
-        "priceKind": "paid",
-        "priceLabel": "Tickets: $160, includes General Admission to Filoli",
-        "booking": "required",
-        "audiences": [
-          "unspecified"
-        ],
-        "ageLabel": "来源未注明适合年龄",
-        "status": "scheduled"
-      }
-    },
-    {
-      "id": "filoli-holiday-events:d4ee61f30345848bc371",
-      "sourceId": "filoli-holiday-events",
-      "title": "Holiday Teas",
-      "category": "events",
-      "regions": [
-        "bay-area"
-      ],
-      "sourceUrl": "https://filoli.org/whats-on/events/holiday-teas/",
-      "redeemUrl": "https://filoli.org/whats-on/events/holiday-teas/",
-      "address": "Filoli · 86 Cañada Rd, Woodside, CA",
-      "eligibility": [
-        "来源未注明适合年龄"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Members receive 10% off",
-        "A 90-minute seating in the exquisitely decorated Garden House",
-        "Sparking wine and tea from a curated selection",
-        "A hearty selection of sweets and savory delights",
-        "Admission to Holidays at Filoli"
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-15",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-15",
-      "checkedAt": "2026-12-13T19:29:31.825Z",
-      "hideAfter": "2026-12-15T19:29:31.825Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-15",
-        "startsAt": "2026-12-15T15:30:00-08:00",
-        "endsAt": "2026-12-15T17:00:00-08:00",
-        "timeLabel": "Dec 15th 2026: 3:30pm - 5pm",
-        "venue": "Filoli · 86 Cañada Rd, Woodside, CA",
-        "priceKind": "paid",
-        "priceLabel": "Tickets: $185 per person, includes daytime admission to Holidays at Filoli",
-        "booking": "required",
-        "audiences": [
-          "unspecified"
-        ],
-        "ageLabel": "来源未注明适合年龄",
-        "status": "scheduled"
-      }
-    },
-    {
-      "id": "filoli-holiday-events:ef654a3a8946f54a7155",
-      "sourceId": "filoli-holiday-events",
-      "title": "Holiday Teas",
-      "category": "events",
-      "regions": [
-        "bay-area"
-      ],
-      "sourceUrl": "https://filoli.org/whats-on/events/holiday-teas/",
-      "redeemUrl": "https://filoli.org/whats-on/events/holiday-teas/",
-      "address": "Filoli · 86 Cañada Rd, Woodside, CA",
-      "eligibility": [
-        "来源未注明适合年龄"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Members receive 10% off",
-        "A 90-minute seating in the exquisitely decorated Garden House",
-        "Sparking wine and tea from a curated selection",
-        "A hearty selection of sweets and savory delights",
-        "Admission to Holidays at Filoli"
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-16",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-16",
-      "checkedAt": "2026-12-13T19:29:31.825Z",
-      "hideAfter": "2026-12-15T19:29:31.825Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-16",
-        "startsAt": "2026-12-16T11:00:00-08:00",
-        "endsAt": "2026-12-16T12:30:00-08:00",
-        "timeLabel": "Dec 16th 2026: 11am - 12:30pm",
-        "venue": "Filoli · 86 Cañada Rd, Woodside, CA",
-        "priceKind": "paid",
-        "priceLabel": "Tickets: $185 per person, includes daytime admission to Holidays at Filoli",
         "booking": "required",
         "audiences": [
           "unspecified"
@@ -5560,8 +4368,8 @@
         "basis": "official"
       },
       "startsOn": "2026-12-18",
-      "checkedAt": "2026-12-13T19:29:31.825Z",
-      "hideAfter": "2026-12-15T19:29:31.825Z",
+      "checkedAt": "2026-12-18T16:32:42.207Z",
+      "hideAfter": "2026-12-20T16:32:42.207Z",
       "confirmationRequired": false,
       "origin": "crawler",
       "event": {
@@ -8362,53 +7170,6 @@
       }
     },
     {
-      "id": "lacounty-events:00d9fe3407c9deff0071",
-      "sourceId": "lacounty-events",
-      "title": "Mini Clay Pot Gingerbread Town",
-      "category": "events",
-      "regions": [
-        "los-angeles"
-      ],
-      "sourceUrl": "https://visit.lacountylibrary.org/event/17910551",
-      "redeemUrl": "https://visit.lacountylibrary.org/event/17910551",
-      "address": "LA County Library · Lake Los Angeles Library",
-      "eligibility": [
-        "Adults · Older Adults"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Let's get together for a painting project. We will decorate small clay pots to look like gingerbread houses. Create a set for your own tiny town! For adults."
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-14",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-14",
-      "checkedAt": "2026-12-13T18:20:07.338Z",
-      "hideAfter": "2026-12-15T18:20:07.338Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-14",
-        "startsAt": "2026-12-14T18:00:00-08:00",
-        "endsAt": "2026-12-14T19:00:00-08:00",
-        "timeLabel": "2026-12-14 6:00pm - 7:00pm (America/Los_Angeles)",
-        "audiences": [
-          "adults",
-          "seniors"
-        ],
-        "ageLabel": "Adults · Older Adults",
-        "venue": "LA County Library · Lake Los Angeles Library",
-        "priceKind": "unknown",
-        "priceLabel": "来源未注明活动费用",
-        "booking": "unknown",
-        "status": "scheduled",
-        "endDate": "2026-12-14"
-      }
-    },
-    {
       "id": "lacounty-events:00f836315611beea5978",
       "sourceId": "lacounty-events",
       "title": "Smarty Pants Storytime",
@@ -10093,52 +8854,6 @@
       }
     },
     {
-      "id": "lacounty-events:2820c4e618ad9c4bf145",
-      "sourceId": "lacounty-events",
-      "title": "Make Your Own Winter Holiday Gift Boxes, and Teen Advisory Board Meeting",
-      "category": "events",
-      "regions": [
-        "los-angeles"
-      ],
-      "sourceUrl": "https://visit.lacountylibrary.org/event/17918740",
-      "redeemUrl": "https://visit.lacountylibrary.org/event/17918740",
-      "address": "LA County Library · Duarte Library · Meeting Room",
-      "eligibility": [
-        "Teens"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Utilize your creativity to make your own Winter Holiday Gift Boxes, with Mod Podge and other supplies provided. Afterwards, you can get volunteer time by staying for a Teen Advisory Board Meeting."
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-17",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-17",
-      "checkedAt": "2026-12-13T18:20:07.338Z",
-      "hideAfter": "2026-12-15T18:20:07.338Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-17",
-        "startsAt": "2026-12-17T15:30:00-08:00",
-        "endsAt": "2026-12-17T17:00:00-08:00",
-        "timeLabel": "2026-12-17 3:30pm - 5:00pm (America/Los_Angeles)",
-        "audiences": [
-          "teens"
-        ],
-        "ageLabel": "Teens",
-        "venue": "LA County Library · Duarte Library · Meeting Room",
-        "priceKind": "unknown",
-        "priceLabel": "来源未注明活动费用",
-        "booking": "unknown",
-        "status": "scheduled",
-        "endDate": "2026-12-17"
-      }
-    },
-    {
       "id": "lacounty-events:28bf9dad96ccedf2d615",
       "sourceId": "lacounty-events",
       "title": "Three Bee Honey",
@@ -10233,53 +8948,6 @@
         "booking": "required",
         "status": "scheduled",
         "endDate": "2026-12-17"
-      }
-    },
-    {
-      "id": "lacounty-events:2be8e46af1731a1ed9ba",
-      "sourceId": "lacounty-events",
-      "title": "Topanga Actors Company presents:  Hercules Poirot and the Mystery of the Christmas Pudding",
-      "category": "events",
-      "regions": [
-        "los-angeles"
-      ],
-      "sourceUrl": "https://visit.lacountylibrary.org/event/18007132",
-      "redeemUrl": "https://visit.lacountylibrary.org/event/18007132",
-      "address": "LA County Library · Topanga Library · Meeting Room",
-      "eligibility": [
-        "Adults · Older Adults"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Agatha Christie's favorite detective is called on to solve the disappearance of a famous ruby. But why plum pudding? You may depend on Poirot to investigate every crumb in this classic tale of seasonal malfeasance. For adults."
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-13",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-13",
-      "checkedAt": "2026-12-13T18:20:07.338Z",
-      "hideAfter": "2026-12-15T18:20:07.338Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-13",
-        "startsAt": "2026-12-13T14:00:00-08:00",
-        "endsAt": "2026-12-13T15:30:00-08:00",
-        "timeLabel": "2026-12-13 2:00pm - 3:30pm (America/Los_Angeles)",
-        "audiences": [
-          "adults",
-          "seniors"
-        ],
-        "ageLabel": "Adults · Older Adults",
-        "venue": "LA County Library · Topanga Library · Meeting Room",
-        "priceKind": "unknown",
-        "priceLabel": "来源未注明活动费用",
-        "booking": "unknown",
-        "status": "scheduled",
-        "endDate": "2026-12-13"
       }
     },
     {
@@ -12060,52 +10728,6 @@
       }
     },
     {
-      "id": "lacounty-events:4ec2727e22d312f2a526",
-      "sourceId": "lacounty-events",
-      "title": "Engineer and Build Your Own Gingerbread House",
-      "category": "events",
-      "regions": [
-        "los-angeles"
-      ],
-      "sourceUrl": "https://visit.lacountylibrary.org/event/18045021",
-      "redeemUrl": "https://visit.lacountylibrary.org/event/18045021",
-      "address": "LA County Library · Avalon Library",
-      "eligibility": [
-        "Children · For ages 5 - 12"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Explore engineering and construction in a fun and wintry way as we assemble and decorate gingerbread houses. We supply the gingerbread and frosting; you bring your imagination. For ages 5 - 12."
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-15",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-15",
-      "checkedAt": "2026-12-13T18:20:07.338Z",
-      "hideAfter": "2026-12-15T18:20:07.338Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-15",
-        "startsAt": "2026-12-15T16:00:00-08:00",
-        "endsAt": "2026-12-15T18:00:00-08:00",
-        "timeLabel": "2026-12-15 4:00pm - 6:00pm (America/Los_Angeles)",
-        "audiences": [
-          "children"
-        ],
-        "ageLabel": "Children · For ages 5 - 12",
-        "venue": "LA County Library · Avalon Library",
-        "priceKind": "unknown",
-        "priceLabel": "来源未注明活动费用",
-        "booking": "unknown",
-        "status": "scheduled",
-        "endDate": "2026-12-15"
-      }
-    },
-    {
       "id": "lacounty-events:4f3fc19400c3b8628463",
       "sourceId": "lacounty-events",
       "title": "Winter Workshop",
@@ -12388,54 +11010,6 @@
       }
     },
     {
-      "id": "lacounty-events:528f2afb4ea9aa037897",
-      "sourceId": "lacounty-events",
-      "title": "All About the Christmas Tree!",
-      "category": "events",
-      "regions": [
-        "los-angeles"
-      ],
-      "sourceUrl": "https://visit.lacountylibrary.org/event/17974816",
-      "redeemUrl": "https://visit.lacountylibrary.org/event/17974816",
-      "address": "LA County Library · Los Nietos Library · Meeting Room",
-      "eligibility": [
-        "Children · ages to take home"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Learn about the history of the Christmas tree and how this popular holiday tradition began and spread worldwide. Then decorate a canvas tote bag with Christmas trees and other holiday images to take home! For ages 5 - 12 with a parent or caregiver.",
-        "Attendance is limited and advance registration is required. To sign up, see library staff, or register online at Visit.LACountyLibrary.org/Events and filter by location or event date.",
-        "请在官方页面确认报名及余位；候补名单不代表仍有名额。"
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-15",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-15",
-      "checkedAt": "2026-12-13T18:20:07.338Z",
-      "hideAfter": "2026-12-15T18:20:07.338Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-15",
-        "startsAt": "2026-12-15T17:00:00-08:00",
-        "endsAt": "2026-12-15T18:00:00-08:00",
-        "timeLabel": "2026-12-15 5:00pm - 6:00pm (America/Los_Angeles)",
-        "audiences": [
-          "children"
-        ],
-        "ageLabel": "Children · ages to take home",
-        "venue": "LA County Library · Los Nietos Library · Meeting Room",
-        "priceKind": "unknown",
-        "priceLabel": "来源未注明活动费用",
-        "booking": "required",
-        "status": "scheduled",
-        "endDate": "2026-12-15"
-      }
-    },
-    {
       "id": "lacounty-events:52b8a69a935c2ba76c76",
       "sourceId": "lacounty-events",
       "title": "Gift Making Workshop",
@@ -12579,52 +11153,6 @@
         "booking": "required",
         "status": "scheduled",
         "endDate": "2026-12-16"
-      }
-    },
-    {
-      "id": "lacounty-events:53b883750dc290da1b21",
-      "sourceId": "lacounty-events",
-      "title": "Christmas Parols",
-      "category": "events",
-      "regions": [
-        "los-angeles"
-      ],
-      "sourceUrl": "https://visit.lacountylibrary.org/event/17906281",
-      "redeemUrl": "https://visit.lacountylibrary.org/event/17906281",
-      "address": "LA County Library · Florence Library",
-      "eligibility": [
-        "Children · For ages 3 - 9 with parent or caregiver"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Christmas is worldwide! Learn about how Catholics celebrate Christmas in the Philippines and the use of star-shaped lanterns called parols. Then make a paper parol that can be hung as an ornament or handheld. For ages 3 - 9 with parent or caregiver."
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-15",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-15",
-      "checkedAt": "2026-12-13T18:20:07.338Z",
-      "hideAfter": "2026-12-15T18:20:07.338Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-15",
-        "startsAt": "2026-12-15T16:00:00-08:00",
-        "endsAt": "2026-12-15T17:00:00-08:00",
-        "timeLabel": "2026-12-15 4:00pm - 5:00pm (America/Los_Angeles)",
-        "audiences": [
-          "children"
-        ],
-        "ageLabel": "Children · For ages 3 - 9 with parent or caregiver",
-        "venue": "LA County Library · Florence Library",
-        "priceKind": "unknown",
-        "priceLabel": "来源未注明活动费用",
-        "booking": "unknown",
-        "status": "scheduled",
-        "endDate": "2026-12-15"
       }
     },
     {
@@ -12845,8 +11373,8 @@
         "basis": "official"
       },
       "startsOn": "2026-12-19",
-      "checkedAt": "2026-12-13T18:20:07.338Z",
-      "hideAfter": "2026-12-15T18:20:07.338Z",
+      "checkedAt": "2026-12-18T16:34:42.578Z",
+      "hideAfter": "2026-12-20T16:34:42.578Z",
       "confirmationRequired": false,
       "origin": "crawler",
       "event": {
@@ -13252,53 +11780,6 @@
         "booking": "required",
         "status": "scheduled",
         "endDate": "2026-12-17"
-      }
-    },
-    {
-      "id": "lacounty-events:5dbe889f365feb472012",
-      "sourceId": "lacounty-events",
-      "title": "Holiday Tree Straw Painting",
-      "category": "events",
-      "regions": [
-        "los-angeles"
-      ],
-      "sourceUrl": "https://visit.lacountylibrary.org/event/17882116",
-      "redeemUrl": "https://visit.lacountylibrary.org/event/17882116",
-      "address": "LA County Library · Lake Los Angeles Library",
-      "eligibility": [
-        "Toddlers · Preschoolers · For ages 1 - 5 with caregiver"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Ever wonder why trees are decorated during Christmas time? Join us to learn how this tradition began and enjoy sensory painting. We will be using straws to stamp textured layers to decorate a festive holiday tree. For ages 1 - 5 with caregiver.",
-        "This program is part of Smart Start at the Library, LA County Library's collection of programs and services for early learners ages 0 - 5 and their caregivers."
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-16",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-16",
-      "checkedAt": "2026-12-13T18:20:07.338Z",
-      "hideAfter": "2026-12-15T18:20:07.338Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-16",
-        "startsAt": "2026-12-16T15:30:00-08:00",
-        "endsAt": "2026-12-16T16:00:00-08:00",
-        "timeLabel": "2026-12-16 3:30pm - 4:00pm (America/Los_Angeles)",
-        "audiences": [
-          "children"
-        ],
-        "ageLabel": "Toddlers · Preschoolers · For ages 1 - 5 with caregiver",
-        "venue": "LA County Library · Lake Los Angeles Library",
-        "priceKind": "unknown",
-        "priceLabel": "来源未注明活动费用",
-        "booking": "unknown",
-        "status": "scheduled",
-        "endDate": "2026-12-16"
       }
     },
     {
@@ -14311,53 +12792,6 @@
         ],
         "ageLabel": "Babies · Toddlers · Preschoolers · Adults · ages 0 - 5 and their families",
         "venue": "LA County Library · A C Bilbrew Library · Activity Room",
-        "priceKind": "unknown",
-        "priceLabel": "来源未注明活动费用",
-        "booking": "unknown",
-        "status": "scheduled",
-        "endDate": "2026-12-16"
-      }
-    },
-    {
-      "id": "lacounty-events:7143b8153ab24548c890",
-      "sourceId": "lacounty-events",
-      "title": "Holiday Family Storytime",
-      "category": "events",
-      "regions": [
-        "los-angeles"
-      ],
-      "sourceUrl": "https://visit.lacountylibrary.org/event/17690324",
-      "redeemUrl": "https://visit.lacountylibrary.org/event/17690324",
-      "address": "LA County Library · Clifton M. Brakensiek Library · Meeting Room",
-      "eligibility": [
-        "Children · For ages 5 - 12 with caregiver"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Curious how the rest of the world celebrates the holiday season? Learn and explore holiday celebrations around the world with books and songs. Create your own do-it-yourself holiday themed art to take home. For ages 5 - 12 with caregiver.",
-        "Curious how the rest of the world celebrates the holiday season? Learn and explore holiday celebrations around the world with books and songs. Create your own do-it-yourself holiday themed art to take home. For ages 5 - 12 with caregiver."
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-16",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-16",
-      "checkedAt": "2026-12-13T18:20:07.338Z",
-      "hideAfter": "2026-12-15T18:20:07.338Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-16",
-        "startsAt": "2026-12-16T16:00:00-08:00",
-        "endsAt": "2026-12-16T17:00:00-08:00",
-        "timeLabel": "2026-12-16 4:00pm - 5:00pm (America/Los_Angeles)",
-        "audiences": [
-          "children"
-        ],
-        "ageLabel": "Children · For ages 5 - 12 with caregiver",
-        "venue": "LA County Library · Clifton M. Brakensiek Library · Meeting Room",
         "priceKind": "unknown",
         "priceLabel": "来源未注明活动费用",
         "booking": "unknown",
@@ -17554,55 +15988,6 @@
       }
     },
     {
-      "id": "lacounty-events:aa7a918cf7cb6b513d35",
-      "sourceId": "lacounty-events",
-      "title": "STEAM: Holiday LED Greeting Cards",
-      "category": "events",
-      "regions": [
-        "los-angeles"
-      ],
-      "sourceUrl": "https://visit.lacountylibrary.org/event/17746833",
-      "redeemUrl": "https://visit.lacountylibrary.org/event/17746833",
-      "address": "LA County Library · Graham Library",
-      "eligibility": [
-        "Teens · ages 12 - 18"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Come and learn about basic circuitry and electricity while also exploring library resources and books on the topic. Teens will receive supplies to create a greeting card using preselected paper-craft materials. For teens ages 12 - 18.",
-        "This program is funded by the County of Los Angeles Probation Department through the Juvenile Justice Crime Prevention Act (JJCPA). JJCPA/Probation requires the collection of data on program participants including full name, date of birth, ethnicity, gender, zip code, and signature. Guardian consent is also required to participate."
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-16",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-16",
-      "checkedAt": "2026-12-13T18:20:07.338Z",
-      "hideAfter": "2026-12-15T18:20:07.338Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-16",
-        "startsAt": "2026-12-16T16:00:00-08:00",
-        "endsAt": "2026-12-16T17:00:00-08:00",
-        "timeLabel": "2026-12-16 4:00pm - 5:00pm (America/Los_Angeles)",
-        "audiences": [
-          "children",
-          "teens",
-          "adults"
-        ],
-        "ageLabel": "Teens · ages 12 - 18",
-        "venue": "LA County Library · Graham Library",
-        "priceKind": "unknown",
-        "priceLabel": "来源未注明活动费用",
-        "booking": "unknown",
-        "status": "scheduled",
-        "endDate": "2026-12-16"
-      }
-    },
-    {
       "id": "lacounty-events:aaa05410495a6aac5ecb",
       "sourceId": "lacounty-events",
       "title": "Smarty Pants Storytime",
@@ -18134,105 +16519,6 @@
       }
     },
     {
-      "id": "lacounty-events:b0afe2601a3378e7107b",
-      "sourceId": "lacounty-events",
-      "title": "Calligraphy Holiday Cards for Teens",
-      "category": "events",
-      "regions": [
-        "los-angeles"
-      ],
-      "sourceUrl": "https://visit.lacountylibrary.org/event/17728034",
-      "redeemUrl": "https://visit.lacountylibrary.org/event/17728034",
-      "address": "LA County Library · Anthony Quinn Library · Meeting Room",
-      "eligibility": [
-        "Teens · ages 12-18"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Have you ever seen inspirational quotes in fancy writing on holiday cards and thought, “I wish I could make one of those!”? Then, come and learn basic calligraphy writing and create cards for your family and friends. For teens ages 12-18.",
-        "This program is funded by the County of Los Angeles Probation Department through the Juvenile Justice Crime Prevention Act (JJCPA). JJCPA/Probation requires the collection of data on program participants including full name, date of birth, ethnicity, gender, zip code, and signature. Guardian consent is also required to participate.",
-        "请在官方页面确认报名及余位；候补名单不代表仍有名额。"
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-16",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-16",
-      "checkedAt": "2026-12-13T18:20:07.338Z",
-      "hideAfter": "2026-12-15T18:20:07.338Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-16",
-        "startsAt": "2026-12-16T16:30:00-08:00",
-        "endsAt": "2026-12-16T17:30:00-08:00",
-        "timeLabel": "2026-12-16 4:30pm - 5:30pm (America/Los_Angeles)",
-        "audiences": [
-          "children",
-          "teens",
-          "adults"
-        ],
-        "ageLabel": "Teens · ages 12-18",
-        "venue": "LA County Library · Anthony Quinn Library · Meeting Room",
-        "priceKind": "unknown",
-        "priceLabel": "来源未注明活动费用",
-        "booking": "recommended",
-        "status": "scheduled",
-        "endDate": "2026-12-16"
-      }
-    },
-    {
-      "id": "lacounty-events:b1c2096511f2eef01273",
-      "sourceId": "lacounty-events",
-      "title": "STEAM: Holiday LED Greeting Cards",
-      "category": "events",
-      "regions": [
-        "los-angeles"
-      ],
-      "sourceUrl": "https://visit.lacountylibrary.org/event/17737346",
-      "redeemUrl": "https://visit.lacountylibrary.org/event/17737346",
-      "address": "LA County Library · Norwalk Library · Meeting Room",
-      "eligibility": [
-        "Teens · ages 12 - 18"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Come and learn about basic circuitry and electricity while also exploring library resources and books on the topic. Teens will receive supplies to create a greeting card using preselected paper-craft materials. For teens ages 12 - 18.",
-        "This program is funded by the County of Los Angeles Probation Department through the Juvenile Justice Crime Prevention Act (JJCPA). JJCPA/Probation requires the collection of data on program participants including full name, date of birth, ethnicity, gender, zip code, and signature. Guardian consent is also required to participate."
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-15",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-15",
-      "checkedAt": "2026-12-13T18:20:07.338Z",
-      "hideAfter": "2026-12-15T18:20:07.338Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-15",
-        "startsAt": "2026-12-15T16:30:00-08:00",
-        "endsAt": "2026-12-15T17:30:00-08:00",
-        "timeLabel": "2026-12-15 4:30pm - 5:30pm (America/Los_Angeles)",
-        "audiences": [
-          "children",
-          "teens",
-          "adults"
-        ],
-        "ageLabel": "Teens · ages 12 - 18",
-        "venue": "LA County Library · Norwalk Library · Meeting Room",
-        "priceKind": "unknown",
-        "priceLabel": "来源未注明活动费用",
-        "booking": "unknown",
-        "status": "scheduled",
-        "endDate": "2026-12-15"
-      }
-    },
-    {
       "id": "lacounty-events:b2b9eededf0464d033f9",
       "sourceId": "lacounty-events",
       "title": "Learn Basic Tech Digital Skills Training",
@@ -18280,55 +16566,6 @@
         "booking": "recommended",
         "status": "scheduled",
         "endDate": "2026-12-17"
-      }
-    },
-    {
-      "id": "lacounty-events:b670a3f7716cbe8a2654",
-      "sourceId": "lacounty-events",
-      "title": "Holiday Markets",
-      "category": "events",
-      "regions": [
-        "los-angeles"
-      ],
-      "sourceUrl": "https://visit.lacountylibrary.org/event/17714234",
-      "redeemUrl": "https://visit.lacountylibrary.org/event/17714234",
-      "address": "LA County Library · Castaic Library",
-      "eligibility": [
-        "Teens · ages 12 - 18"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Learn about the popular pop-up holiday markets from around the world featuring handcrafted items, then \"shop\" for your own crafts to decorate for your loved ones. For teens ages 12 - 18.",
-        "Parents and guardians, please be aware that refreshments will be served at this program. A list of ingredients will be available."
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-16",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-16",
-      "checkedAt": "2026-12-13T18:20:07.338Z",
-      "hideAfter": "2026-12-15T18:20:07.338Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-16",
-        "startsAt": "2026-12-16T15:30:00-08:00",
-        "endsAt": "2026-12-16T16:30:00-08:00",
-        "timeLabel": "2026-12-16 3:30pm - 4:30pm (America/Los_Angeles)",
-        "audiences": [
-          "children",
-          "teens",
-          "adults"
-        ],
-        "ageLabel": "Teens · ages 12 - 18",
-        "venue": "LA County Library · Castaic Library",
-        "priceKind": "unknown",
-        "priceLabel": "来源未注明活动费用",
-        "booking": "unknown",
-        "status": "scheduled",
-        "endDate": "2026-12-16"
       }
     },
     {
@@ -18599,8 +16836,8 @@
         "basis": "official"
       },
       "startsOn": "2026-12-18",
-      "checkedAt": "2026-12-13T18:20:07.338Z",
-      "hideAfter": "2026-12-15T18:20:07.338Z",
+      "checkedAt": "2026-12-18T16:34:42.578Z",
+      "hideAfter": "2026-12-20T16:34:42.578Z",
       "confirmationRequired": false,
       "origin": "crawler",
       "event": {
@@ -18764,55 +17001,6 @@
         "booking": "unknown",
         "status": "scheduled",
         "endDate": "2026-12-18"
-      }
-    },
-    {
-      "id": "lacounty-events:c0167b6d52363c72c7e9",
-      "sourceId": "lacounty-events",
-      "title": "Calligraphy Holiday Cards for Teens",
-      "category": "events",
-      "regions": [
-        "los-angeles"
-      ],
-      "sourceUrl": "https://visit.lacountylibrary.org/event/17780100",
-      "redeemUrl": "https://visit.lacountylibrary.org/event/17780100",
-      "address": "LA County Library · Baldwin Park Library · Meeting Room",
-      "eligibility": [
-        "Teens · ages 12-18"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Have you ever seen inspirational quotes in fancy writing and thought, “I wish I could make one of those!”? Then, come and learn basic calligraphy writing and create cards with inspirational reminders for your family and friends. For teens ages 12-18.",
-        "This program is funded by the County of Los Angeles Probation Department through the Juvenile Justice Crime Prevention Act (JJCPA). JJCPA/Probation requires the collection of data on program participants including full name, date of birth, ethnicity, gender, zip code, and signature. Guardian consent is also required to participate."
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-16",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-16",
-      "checkedAt": "2026-12-13T18:20:07.338Z",
-      "hideAfter": "2026-12-15T18:20:07.338Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-16",
-        "startsAt": "2026-12-16T16:00:00-08:00",
-        "endsAt": "2026-12-16T17:00:00-08:00",
-        "timeLabel": "2026-12-16 4:00pm - 5:00pm (America/Los_Angeles)",
-        "audiences": [
-          "children",
-          "teens",
-          "adults"
-        ],
-        "ageLabel": "Teens · ages 12-18",
-        "venue": "LA County Library · Baldwin Park Library · Meeting Room",
-        "priceKind": "unknown",
-        "priceLabel": "来源未注明活动费用",
-        "booking": "unknown",
-        "status": "scheduled",
-        "endDate": "2026-12-16"
       }
     },
     {
@@ -19100,55 +17288,6 @@
         ],
         "ageLabel": "Babies · Toddlers · Preschoolers · ages 0 - 5 build early learning skills and create unforgettable memories together",
         "venue": "LA County Library · Westlake Village Library",
-        "priceKind": "unknown",
-        "priceLabel": "来源未注明活动费用",
-        "booking": "unknown",
-        "status": "scheduled",
-        "endDate": "2026-12-17"
-      }
-    },
-    {
-      "id": "lacounty-events:c552739393a12e53dedc",
-      "sourceId": "lacounty-events",
-      "title": "STEAM: Holiday LED Greeting Cards",
-      "category": "events",
-      "regions": [
-        "los-angeles"
-      ],
-      "sourceUrl": "https://visit.lacountylibrary.org/event/17700464",
-      "redeemUrl": "https://visit.lacountylibrary.org/event/17700464",
-      "address": "LA County Library · Gardena Mayme Dear Library · Meeting Room",
-      "eligibility": [
-        "Teens · ages 12 - 18"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Come and learn about basic circuitry and electricity while also exploring library resources and books on the topic. Teens will receive supplies to create a greeting card using preselected paper-craft materials. For teens ages 12 - 18.",
-        "This program is funded by the County of Los Angeles Probation Department through the Juvenile Justice Crime Prevention Act (JJCPA). JJCPA/Probation requires the collection of data on program participants including full name, date of birth, ethnicity, gender, zip code, and signature. Guardian consent is also required to participate."
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-17",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-17",
-      "checkedAt": "2026-12-13T18:20:07.338Z",
-      "hideAfter": "2026-12-15T18:20:07.338Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-17",
-        "startsAt": "2026-12-17T16:00:00-08:00",
-        "endsAt": "2026-12-17T17:00:00-08:00",
-        "timeLabel": "2026-12-17 4:00pm - 5:00pm (America/Los_Angeles)",
-        "audiences": [
-          "children",
-          "teens",
-          "adults"
-        ],
-        "ageLabel": "Teens · ages 12 - 18",
-        "venue": "LA County Library · Gardena Mayme Dear Library · Meeting Room",
         "priceKind": "unknown",
         "priceLabel": "来源未注明活动费用",
         "booking": "unknown",
@@ -20803,55 +18942,6 @@
       }
     },
     {
-      "id": "lacounty-events:e4de587e11d0f2a43289",
-      "sourceId": "lacounty-events",
-      "title": "Calligraphy Holiday Cards for Teens",
-      "category": "events",
-      "regions": [
-        "los-angeles"
-      ],
-      "sourceUrl": "https://visit.lacountylibrary.org/event/17780070",
-      "redeemUrl": "https://visit.lacountylibrary.org/event/17780070",
-      "address": "LA County Library · Leland R. Weaver Library · Meeting Room",
-      "eligibility": [
-        "Teens · ages 12-18"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Have you ever seen inspirational quotes in fancy writing and thought, “I wish I could make one of those!”? Then, come and learn basic calligraphy writing and create cards with inspirational reminders for your family and friends. For teens ages 12-18.",
-        "This program is funded by the County of Los Angeles Probation Department through the Juvenile Justice Crime Prevention Act (JJCPA). JJCPA/Probation requires the collection of data on program participants including full name, date of birth, ethnicity, gender, zip code, and signature. Guardian consent is also required to participate."
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-17",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-17",
-      "checkedAt": "2026-12-13T18:20:07.338Z",
-      "hideAfter": "2026-12-15T18:20:07.338Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-17",
-        "startsAt": "2026-12-17T16:30:00-08:00",
-        "endsAt": "2026-12-17T17:30:00-08:00",
-        "timeLabel": "2026-12-17 4:30pm - 5:30pm (America/Los_Angeles)",
-        "audiences": [
-          "children",
-          "teens",
-          "adults"
-        ],
-        "ageLabel": "Teens · ages 12-18",
-        "venue": "LA County Library · Leland R. Weaver Library · Meeting Room",
-        "priceKind": "unknown",
-        "priceLabel": "来源未注明活动费用",
-        "booking": "unknown",
-        "status": "scheduled",
-        "endDate": "2026-12-17"
-      }
-    },
-    {
       "id": "lacounty-events:e5009de42569ce9b4128",
       "sourceId": "lacounty-events",
       "title": "Smarty Pants Storytime",
@@ -20995,54 +19085,6 @@
         "booking": "recommended",
         "status": "scheduled",
         "endDate": "2026-12-17"
-      }
-    },
-    {
-      "id": "lacounty-events:e60ef2c6ee8c9df6c7a1",
-      "sourceId": "lacounty-events",
-      "title": "Marbled Paper Holiday Cards",
-      "category": "events",
-      "regions": [
-        "los-angeles"
-      ],
-      "sourceUrl": "https://visit.lacountylibrary.org/event/17974036",
-      "redeemUrl": "https://visit.lacountylibrary.org/event/17974036",
-      "address": "LA County Library · Woodcrest Library",
-      "eligibility": [
-        "Adults · Older Adults"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Use common household items to create one-of-a-kind marbled holiday cards with this fun, easy marbling technique — no artistic experience required.  All materials will be provided. For adults.",
-        "请在官方页面确认报名及余位；候补名单不代表仍有名额。"
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-16",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-16",
-      "checkedAt": "2026-12-13T18:20:07.338Z",
-      "hideAfter": "2026-12-15T18:20:07.338Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-16",
-        "startsAt": "2026-12-16T17:00:00-08:00",
-        "endsAt": "2026-12-16T18:00:00-08:00",
-        "timeLabel": "2026-12-16 5:00pm - 6:00pm (America/Los_Angeles)",
-        "audiences": [
-          "adults",
-          "seniors"
-        ],
-        "ageLabel": "Adults · Older Adults",
-        "venue": "LA County Library · Woodcrest Library",
-        "priceKind": "unknown",
-        "priceLabel": "来源未注明活动费用",
-        "booking": "recommended",
-        "status": "scheduled",
-        "endDate": "2026-12-16"
       }
     },
     {
@@ -22522,52 +20564,6 @@
         ],
         "ageLabel": "Babies · Toddlers · Preschoolers · For ages 1 - 5 with an adult caregiver",
         "venue": "LA County Library · Castaic Library · Meeting Room",
-        "priceKind": "unknown",
-        "priceLabel": "来源未注明活动费用",
-        "booking": "unknown",
-        "status": "scheduled",
-        "endDate": "2026-12-16"
-      }
-    },
-    {
-      "id": "lacounty-events:ff1ad00471b2b959ae79",
-      "sourceId": "lacounty-events",
-      "title": "All About the Christmas Tree",
-      "category": "events",
-      "regions": [
-        "los-angeles"
-      ],
-      "sourceUrl": "https://visit.lacountylibrary.org/event/17963370",
-      "redeemUrl": "https://visit.lacountylibrary.org/event/17963370",
-      "address": "LA County Library · West Covina Library · Meeting Room",
-      "eligibility": [
-        "Children · For Ages 5 -12 with their parent or caregiver"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Enjoy stories about the Christmas tree and learn the origins of this beloved holiday tradition! After the reading, participants will enjoy a fun art activity inspired by the stories. For Ages 5 -12 with their parent or caregiver."
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-16",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-16",
-      "checkedAt": "2026-12-13T18:20:07.338Z",
-      "hideAfter": "2026-12-15T18:20:07.338Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-16",
-        "startsAt": "2026-12-16T15:30:00-08:00",
-        "endsAt": "2026-12-16T16:30:00-08:00",
-        "timeLabel": "2026-12-16 3:30pm - 4:30pm (America/Los_Angeles)",
-        "audiences": [
-          "children"
-        ],
-        "ageLabel": "Children · For Ages 5 -12 with their parent or caregiver",
-        "venue": "LA County Library · West Covina Library · Meeting Room",
         "priceKind": "unknown",
         "priceLabel": "来源未注明活动费用",
         "booking": "unknown",
@@ -27871,8 +25867,8 @@
         "basis": "official"
       },
       "startsOn": "2026-12-19",
-      "checkedAt": "2026-12-13T18:56:38.962Z",
-      "hideAfter": "2026-12-15T18:56:38.962Z",
+      "checkedAt": "2026-12-18T16:38:18.648Z",
+      "hideAfter": "2026-12-20T16:38:18.648Z",
       "confirmationRequired": false,
       "origin": "crawler",
       "event": {
@@ -28081,54 +26077,6 @@
       }
     },
     {
-      "id": "presidio-events:4d66d003a62e35b754fc",
-      "sourceId": "presidio-events",
-      "title": "Sports Basement Holiday Fun Run",
-      "category": "events",
-      "regions": [
-        "bay-area"
-      ],
-      "sourceUrl": "https://presidio.gov/explore/events/sports-basement-holiday-fun-run/",
-      "redeemUrl": "https://presidio.gov/explore/events/sports-basement-holiday-fun-run/",
-      "address": "Presidio, San Francisco · Sports Basement Presidio",
-      "eligibility": [
-        "来源未注明适合年龄"
-      ],
-      "conditions": [
-        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
-        "Sports Basement Presidio hosts a Holiday Fun Run on Sunday, December 13, bringing together local runners for a festive morning in the Presidio. Participants are encouraged to dress as their favorite holiday symbol or ornament, or simply come ready to enjoy a seasonal group run.",
-        "Runners will meet at Sports Basement Presidio at 9 a.m., with the group run beginning at 9:15 a.m. Following the run, participants can gather for some holiday cheer and connect with fellow members of the running community.",
-        "There is a large paid Crissy Field parking lot next to Sports Basement."
-      ],
-      "schedule": [],
-      "deadline": {
-        "date": "2026-12-13",
-        "at": null,
-        "basis": "official"
-      },
-      "startsOn": "2026-12-13",
-      "checkedAt": "2026-12-13T19:30:25.794Z",
-      "hideAfter": "2026-12-15T19:30:25.794Z",
-      "confirmationRequired": false,
-      "origin": "crawler",
-      "event": {
-        "date": "2026-12-13",
-        "startsAt": "2026-12-13T09:00:00-08:00",
-        "endsAt": "2026-12-13T23:00:00-08:00",
-        "timeLabel": "2026-12-13 09:00 am – 11:00 pm (America/Los_Angeles)",
-        "audiences": [
-          "unspecified"
-        ],
-        "ageLabel": "来源未注明适合年龄",
-        "venue": "Presidio, San Francisco · Sports Basement Presidio",
-        "priceKind": "free",
-        "priceLabel": "Free",
-        "booking": "unknown",
-        "status": "scheduled",
-        "endDate": "2026-12-13"
-      }
-    },
-    {
       "id": "presidio-events:621191623586f31f0afc",
       "sourceId": "presidio-events",
       "title": "Holiday Card Making at Presidio Field Station",
@@ -28154,8 +26102,8 @@
         "basis": "official"
       },
       "startsOn": "2026-12-18",
-      "checkedAt": "2026-12-13T19:30:25.794Z",
-      "hideAfter": "2026-12-15T19:30:25.794Z",
+      "checkedAt": "2026-12-18T16:35:08.189Z",
+      "hideAfter": "2026-12-20T16:35:08.189Z",
       "confirmationRequired": false,
       "origin": "crawler",
       "event": {
@@ -28492,8 +26440,8 @@
         "basis": "official"
       },
       "startsOn": "2026-12-24",
-      "checkedAt": "2026-12-13T19:30:25.794Z",
-      "hideAfter": "2026-12-15T19:30:25.794Z",
+      "checkedAt": "2026-12-18T16:35:08.189Z",
+      "hideAfter": "2026-12-20T16:35:08.189Z",
       "confirmationRequired": false,
       "origin": "crawler",
       "event": {
@@ -49515,6 +47463,743 @@
       "hideAfter": "2026-12-20T19:29:47.000Z",
       "confirmationRequired": true,
       "origin": "source_review"
+    },
+    {
+      "id": "arboretum-events:1b623b32220eec723126",
+      "sourceId": "arboretum-events",
+      "title": "Holiday Plant Lore",
+      "category": "events",
+      "regions": [
+        "los-angeles"
+      ],
+      "sourceUrl": "https://arboretum.org/events/holiday-plant-lore/2026-12-23",
+      "redeemUrl": "https://arboretum.org/events/holiday-plant-lore/2026-12-23",
+      "address": "Los Angeles County Arboretum & Botanic Garden · 301 N Baldwin Ave, Arcadia",
+      "eligibility": [
+        "来源未注明适合年龄"
+      ],
+      "conditions": [
+        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
+        "入园、课程材料、系列课报名及具体集合地点以主办方详情为准；未检查报名账户或余位。"
+      ],
+      "schedule": [],
+      "deadline": {
+        "date": "2026-12-23",
+        "at": null,
+        "basis": "official"
+      },
+      "startsOn": "2026-12-23",
+      "checkedAt": "2026-12-18T16:34:40.031Z",
+      "hideAfter": "2026-12-20T16:34:40.031Z",
+      "confirmationRequired": false,
+      "origin": "crawler",
+      "event": {
+        "date": "2026-12-23",
+        "startsAt": "2026-12-23T09:00:00-08:00",
+        "endsAt": "2026-12-23T17:00:00-08:00",
+        "timeLabel": "9:00AM - 5:00PM",
+        "venue": "Los Angeles County Arboretum & Botanic Garden · 301 N Baldwin Ave, Arcadia",
+        "audiences": [
+          "unspecified"
+        ],
+        "ageLabel": "来源未注明适合年龄",
+        "priceKind": "unknown",
+        "priceLabel": "活动及入馆费用请查看官方详情",
+        "booking": "unknown",
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "arboretum-events:251d91ef8efaf0de3036",
+      "sourceId": "arboretum-events",
+      "title": "Holiday Plant Lore",
+      "category": "events",
+      "regions": [
+        "los-angeles"
+      ],
+      "sourceUrl": "https://arboretum.org/events/holiday-plant-lore/2026-12-26",
+      "redeemUrl": "https://arboretum.org/events/holiday-plant-lore/2026-12-26",
+      "address": "Los Angeles County Arboretum & Botanic Garden · 301 N Baldwin Ave, Arcadia",
+      "eligibility": [
+        "来源未注明适合年龄"
+      ],
+      "conditions": [
+        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
+        "入园、课程材料、系列课报名及具体集合地点以主办方详情为准；未检查报名账户或余位。"
+      ],
+      "schedule": [],
+      "deadline": {
+        "date": "2026-12-26",
+        "at": null,
+        "basis": "official"
+      },
+      "startsOn": "2026-12-26",
+      "checkedAt": "2026-12-18T16:34:40.031Z",
+      "hideAfter": "2026-12-20T16:34:40.031Z",
+      "confirmationRequired": false,
+      "origin": "crawler",
+      "event": {
+        "date": "2026-12-26",
+        "startsAt": "2026-12-26T09:00:00-08:00",
+        "endsAt": "2026-12-26T17:00:00-08:00",
+        "timeLabel": "9:00AM - 5:00PM",
+        "venue": "Los Angeles County Arboretum & Botanic Garden · 301 N Baldwin Ave, Arcadia",
+        "audiences": [
+          "unspecified"
+        ],
+        "ageLabel": "来源未注明适合年龄",
+        "priceKind": "unknown",
+        "priceLabel": "活动及入馆费用请查看官方详情",
+        "booking": "unknown",
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "arboretum-events:571ddf0bdef9910b4ed2",
+      "sourceId": "arboretum-events",
+      "title": "Holiday Plant Lore",
+      "category": "events",
+      "regions": [
+        "los-angeles"
+      ],
+      "sourceUrl": "https://arboretum.org/events/holiday-plant-lore/2026-12-22",
+      "redeemUrl": "https://arboretum.org/events/holiday-plant-lore/2026-12-22",
+      "address": "Los Angeles County Arboretum & Botanic Garden · 301 N Baldwin Ave, Arcadia",
+      "eligibility": [
+        "来源未注明适合年龄"
+      ],
+      "conditions": [
+        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
+        "入园、课程材料、系列课报名及具体集合地点以主办方详情为准；未检查报名账户或余位。"
+      ],
+      "schedule": [],
+      "deadline": {
+        "date": "2026-12-22",
+        "at": null,
+        "basis": "official"
+      },
+      "startsOn": "2026-12-22",
+      "checkedAt": "2026-12-18T16:34:40.031Z",
+      "hideAfter": "2026-12-20T16:34:40.031Z",
+      "confirmationRequired": false,
+      "origin": "crawler",
+      "event": {
+        "date": "2026-12-22",
+        "startsAt": "2026-12-22T09:00:00-08:00",
+        "endsAt": "2026-12-22T17:00:00-08:00",
+        "timeLabel": "9:00AM - 5:00PM",
+        "venue": "Los Angeles County Arboretum & Botanic Garden · 301 N Baldwin Ave, Arcadia",
+        "audiences": [
+          "unspecified"
+        ],
+        "ageLabel": "来源未注明适合年龄",
+        "priceKind": "unknown",
+        "priceLabel": "活动及入馆费用请查看官方详情",
+        "booking": "unknown",
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "arboretum-events:88ca6527d6147cd5d35e",
+      "sourceId": "arboretum-events",
+      "title": "Holiday Plant Lore",
+      "category": "events",
+      "regions": [
+        "los-angeles"
+      ],
+      "sourceUrl": "https://arboretum.org/events/holiday-plant-lore/2026-12-24",
+      "redeemUrl": "https://arboretum.org/events/holiday-plant-lore/2026-12-24",
+      "address": "Los Angeles County Arboretum & Botanic Garden · 301 N Baldwin Ave, Arcadia",
+      "eligibility": [
+        "来源未注明适合年龄"
+      ],
+      "conditions": [
+        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
+        "入园、课程材料、系列课报名及具体集合地点以主办方详情为准；未检查报名账户或余位。"
+      ],
+      "schedule": [],
+      "deadline": {
+        "date": "2026-12-24",
+        "at": null,
+        "basis": "official"
+      },
+      "startsOn": "2026-12-24",
+      "checkedAt": "2026-12-18T16:34:40.031Z",
+      "hideAfter": "2026-12-20T16:34:40.031Z",
+      "confirmationRequired": false,
+      "origin": "crawler",
+      "event": {
+        "date": "2026-12-24",
+        "startsAt": "2026-12-24T09:00:00-08:00",
+        "endsAt": "2026-12-24T17:00:00-08:00",
+        "timeLabel": "9:00AM - 5:00PM",
+        "venue": "Los Angeles County Arboretum & Botanic Garden · 301 N Baldwin Ave, Arcadia",
+        "audiences": [
+          "unspecified"
+        ],
+        "ageLabel": "来源未注明适合年龄",
+        "priceKind": "unknown",
+        "priceLabel": "活动及入馆费用请查看官方详情",
+        "booking": "unknown",
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "arboretum-events:9593db109e06d609d366",
+      "sourceId": "arboretum-events",
+      "title": "Holiday Plant Lore",
+      "category": "events",
+      "regions": [
+        "los-angeles"
+      ],
+      "sourceUrl": "https://arboretum.org/events/holiday-plant-lore/2026-12-27",
+      "redeemUrl": "https://arboretum.org/events/holiday-plant-lore/2026-12-27",
+      "address": "Los Angeles County Arboretum & Botanic Garden · 301 N Baldwin Ave, Arcadia",
+      "eligibility": [
+        "来源未注明适合年龄"
+      ],
+      "conditions": [
+        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
+        "入园、课程材料、系列课报名及具体集合地点以主办方详情为准；未检查报名账户或余位。"
+      ],
+      "schedule": [],
+      "deadline": {
+        "date": "2026-12-27",
+        "at": null,
+        "basis": "official"
+      },
+      "startsOn": "2026-12-27",
+      "checkedAt": "2026-12-18T16:34:40.031Z",
+      "hideAfter": "2026-12-20T16:34:40.031Z",
+      "confirmationRequired": false,
+      "origin": "crawler",
+      "event": {
+        "date": "2026-12-27",
+        "startsAt": "2026-12-27T09:00:00-08:00",
+        "endsAt": "2026-12-27T17:00:00-08:00",
+        "timeLabel": "9:00AM - 5:00PM",
+        "venue": "Los Angeles County Arboretum & Botanic Garden · 301 N Baldwin Ave, Arcadia",
+        "audiences": [
+          "unspecified"
+        ],
+        "ageLabel": "来源未注明适合年龄",
+        "priceKind": "unknown",
+        "priceLabel": "活动及入馆费用请查看官方详情",
+        "booking": "unknown",
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "arboretum-events:e184bc8e11b916d2bbf9",
+      "sourceId": "arboretum-events",
+      "title": "Holiday Plant Lore",
+      "category": "events",
+      "regions": [
+        "los-angeles"
+      ],
+      "sourceUrl": "https://arboretum.org/events/holiday-plant-lore/2026-12-20",
+      "redeemUrl": "https://arboretum.org/events/holiday-plant-lore/2026-12-20",
+      "address": "Los Angeles County Arboretum & Botanic Garden · 301 N Baldwin Ave, Arcadia",
+      "eligibility": [
+        "来源未注明适合年龄"
+      ],
+      "conditions": [
+        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
+        "入园、课程材料、系列课报名及具体集合地点以主办方详情为准；未检查报名账户或余位。"
+      ],
+      "schedule": [],
+      "deadline": {
+        "date": "2026-12-20",
+        "at": null,
+        "basis": "official"
+      },
+      "startsOn": "2026-12-20",
+      "checkedAt": "2026-12-18T16:34:40.031Z",
+      "hideAfter": "2026-12-20T16:34:40.031Z",
+      "confirmationRequired": false,
+      "origin": "crawler",
+      "event": {
+        "date": "2026-12-20",
+        "startsAt": "2026-12-20T09:00:00-08:00",
+        "endsAt": "2026-12-20T17:00:00-08:00",
+        "timeLabel": "9:00AM - 5:00PM",
+        "venue": "Los Angeles County Arboretum & Botanic Garden · 301 N Baldwin Ave, Arcadia",
+        "audiences": [
+          "unspecified"
+        ],
+        "ageLabel": "来源未注明适合年龄",
+        "priceKind": "unknown",
+        "priceLabel": "活动及入馆费用请查看官方详情",
+        "booking": "unknown",
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "arboretum-events:eadfe29cc9591b662573",
+      "sourceId": "arboretum-events",
+      "title": "Holiday Plant Lore",
+      "category": "events",
+      "regions": [
+        "los-angeles"
+      ],
+      "sourceUrl": "https://arboretum.org/events/holiday-plant-lore/2026-12-21",
+      "redeemUrl": "https://arboretum.org/events/holiday-plant-lore/2026-12-21",
+      "address": "Los Angeles County Arboretum & Botanic Garden · 301 N Baldwin Ave, Arcadia",
+      "eligibility": [
+        "来源未注明适合年龄"
+      ],
+      "conditions": [
+        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
+        "入园、课程材料、系列课报名及具体集合地点以主办方详情为准；未检查报名账户或余位。"
+      ],
+      "schedule": [],
+      "deadline": {
+        "date": "2026-12-21",
+        "at": null,
+        "basis": "official"
+      },
+      "startsOn": "2026-12-21",
+      "checkedAt": "2026-12-18T16:34:40.031Z",
+      "hideAfter": "2026-12-20T16:34:40.031Z",
+      "confirmationRequired": false,
+      "origin": "crawler",
+      "event": {
+        "date": "2026-12-21",
+        "startsAt": "2026-12-21T09:00:00-08:00",
+        "endsAt": "2026-12-21T17:00:00-08:00",
+        "timeLabel": "9:00AM - 5:00PM",
+        "venue": "Los Angeles County Arboretum & Botanic Garden · 301 N Baldwin Ave, Arcadia",
+        "audiences": [
+          "unspecified"
+        ],
+        "ageLabel": "来源未注明适合年龄",
+        "priceKind": "unknown",
+        "priceLabel": "活动及入馆费用请查看官方详情",
+        "booking": "unknown",
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "ebparks-events:126003714bedd9cfc1b4",
+      "sourceId": "ebparks-events",
+      "title": "Old-Fashioned Christmas at the Patterson House",
+      "category": "events",
+      "regions": [
+        "bay-area"
+      ],
+      "sourceUrl": "https://www.ebparks.org/calendar",
+      "redeemUrl": "https://apm.activecommunities.com/ebparks/Activity_Search/60671",
+      "address": "East Bay Regional Parks · Ardenwood",
+      "eligibility": [
+        "来源未注明适合年龄"
+      ],
+      "conditions": [
+        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。"
+      ],
+      "schedule": [],
+      "deadline": {
+        "date": "2026-12-18",
+        "at": null,
+        "basis": "official"
+      },
+      "startsOn": "2026-12-18",
+      "checkedAt": "2026-12-18T16:36:09.548Z",
+      "hideAfter": "2026-12-20T16:36:09.548Z",
+      "confirmationRequired": false,
+      "origin": "crawler",
+      "event": {
+        "date": "2026-12-18",
+        "startsAt": "2026-12-18T19:00:00Z",
+        "endsAt": null,
+        "timeLabel": "Friday, Dec. 18, 2026, 11:00 AM",
+        "audiences": [
+          "unspecified"
+        ],
+        "ageLabel": "来源未注明适合年龄",
+        "venue": "East Bay Regional Parks · Ardenwood",
+        "priceKind": "unknown",
+        "priceLabel": "活动费及停车／入园费用请查看官方报名页",
+        "booking": "not_required",
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "lacounty-events:077d6f0c2494c22b7c8b",
+      "sourceId": "lacounty-events",
+      "title": "Blockbuster Book Club: A Christmas Carol",
+      "category": "events",
+      "regions": [
+        "los-angeles"
+      ],
+      "sourceUrl": "https://visit.lacountylibrary.org/event/17932887",
+      "redeemUrl": "https://visit.lacountylibrary.org/event/17932887",
+      "address": "LA County Library · Clifton M. Brakensiek Library · Meeting Room",
+      "eligibility": [
+        "Adults · Older Adults · For ages 18+"
+      ],
+      "conditions": [
+        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
+        "Join us for a club for books that have made it to the screen! This session we will watch the film The Muppets Christmas Carol. After the film, we will have a brief discussion of the book, A Christmas Carol by Charles Dickens.",
+        "For ages 18+",
+        "For ages 18+"
+      ],
+      "schedule": [],
+      "deadline": {
+        "date": "2026-12-22",
+        "at": null,
+        "basis": "official"
+      },
+      "startsOn": "2026-12-22",
+      "checkedAt": "2026-12-18T16:34:42.578Z",
+      "hideAfter": "2026-12-20T16:34:42.578Z",
+      "confirmationRequired": false,
+      "origin": "crawler",
+      "event": {
+        "date": "2026-12-22",
+        "startsAt": "2026-12-22T17:00:00-08:00",
+        "endsAt": "2026-12-22T19:00:00-08:00",
+        "timeLabel": "2026-12-22 5:00pm - 7:00pm (America/Los_Angeles)",
+        "audiences": [
+          "adults",
+          "seniors"
+        ],
+        "ageLabel": "Adults · Older Adults · For ages 18+",
+        "venue": "LA County Library · Clifton M. Brakensiek Library · Meeting Room",
+        "priceKind": "unknown",
+        "priceLabel": "来源未注明活动费用",
+        "booking": "unknown",
+        "status": "scheduled",
+        "endDate": "2026-12-22"
+      }
+    },
+    {
+      "id": "lacounty-events:1075851734068d22ef8f",
+      "sourceId": "lacounty-events",
+      "title": "Calligraphy Holiday Cards for Teens",
+      "category": "events",
+      "regions": [
+        "los-angeles"
+      ],
+      "sourceUrl": "https://visit.lacountylibrary.org/event/17751432",
+      "redeemUrl": "https://visit.lacountylibrary.org/event/17751432",
+      "address": "LA County Library · Cudahy Library",
+      "eligibility": [
+        "Teens · ages 12-18"
+      ],
+      "conditions": [
+        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
+        "Have you ever seen inspirational quotes in fancy writing on holiday cards thought, “I wish I could make one of those!”? Then, come and learn basic calligraphy writing and create cards for your family and friends. For teens ages 12-18.",
+        "This program is funded by the County of Los Angeles Probation Department through the Juvenile Justice Crime Prevention Act (JJCPA). JJCPA/Probation requires the collection of data on program participants including full name, date of birth, ethnicity, gender, zip code, and signature. Guardian consent is also required to participate."
+      ],
+      "schedule": [],
+      "deadline": {
+        "date": "2026-12-23",
+        "at": null,
+        "basis": "official"
+      },
+      "startsOn": "2026-12-23",
+      "checkedAt": "2026-12-18T16:34:42.578Z",
+      "hideAfter": "2026-12-20T16:34:42.578Z",
+      "confirmationRequired": false,
+      "origin": "crawler",
+      "event": {
+        "date": "2026-12-23",
+        "startsAt": "2026-12-23T16:00:00-08:00",
+        "endsAt": "2026-12-23T17:00:00-08:00",
+        "timeLabel": "2026-12-23 4:00pm - 5:00pm (America/Los_Angeles)",
+        "audiences": [
+          "children",
+          "teens",
+          "adults"
+        ],
+        "ageLabel": "Teens · ages 12-18",
+        "venue": "LA County Library · Cudahy Library",
+        "priceKind": "unknown",
+        "priceLabel": "来源未注明活动费用",
+        "booking": "unknown",
+        "status": "scheduled",
+        "endDate": "2026-12-23"
+      }
+    },
+    {
+      "id": "lacounty-events:67e37e6a947335735260",
+      "sourceId": "lacounty-events",
+      "title": "If You Give a Mouse a Gingerbread House...",
+      "category": "events",
+      "regions": [
+        "los-angeles"
+      ],
+      "sourceUrl": "https://visit.lacountylibrary.org/event/17995278",
+      "redeemUrl": "https://visit.lacountylibrary.org/event/17995278",
+      "address": "LA County Library · San Fernando Library · Meeting Room",
+      "eligibility": [
+        "Children · For ages 5 - 12  with parent or caregiver"
+      ],
+      "conditions": [
+        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
+        "If you give a mouse a gingerbread house, he’s going to want you to decorate one, too! For ages 5 - 12  with parent or caregiver.",
+        "Parents and Guardians: Food items will be used in this program. A list of ingredients will be available."
+      ],
+      "schedule": [],
+      "deadline": {
+        "date": "2026-12-22",
+        "at": null,
+        "basis": "official"
+      },
+      "startsOn": "2026-12-22",
+      "checkedAt": "2026-12-18T16:34:42.578Z",
+      "hideAfter": "2026-12-20T16:34:42.578Z",
+      "confirmationRequired": false,
+      "origin": "crawler",
+      "event": {
+        "date": "2026-12-22",
+        "startsAt": "2026-12-22T16:00:00-08:00",
+        "endsAt": "2026-12-22T17:00:00-08:00",
+        "timeLabel": "2026-12-22 4:00pm - 5:00pm (America/Los_Angeles)",
+        "audiences": [
+          "children"
+        ],
+        "ageLabel": "Children · For ages 5 - 12  with parent or caregiver",
+        "venue": "LA County Library · San Fernando Library · Meeting Room",
+        "priceKind": "unknown",
+        "priceLabel": "来源未注明活动费用",
+        "booking": "unknown",
+        "status": "scheduled",
+        "endDate": "2026-12-22"
+      }
+    },
+    {
+      "id": "lacounty-events:c2166a9d62e5af4d0b9a",
+      "sourceId": "lacounty-events",
+      "title": "Movie Day: The Nightmare Before Christmas (1993)",
+      "category": "events",
+      "regions": [
+        "los-angeles"
+      ],
+      "sourceUrl": "https://visit.lacountylibrary.org/event/17739295",
+      "redeemUrl": "https://visit.lacountylibrary.org/event/17739295",
+      "address": "LA County Library · Lancaster Library · Meeting Room",
+      "eligibility": [
+        "Children · For ages 7+ with an adult"
+      ],
+      "conditions": [
+        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
+        "Jack Skellington accidentally discovers Christmas Town and decides to take over the holiday with unexpected results. Learn about the tradition of hanging stockings and decorate one while watching the movie! Rated PG. For ages 7+ with an adult."
+      ],
+      "schedule": [],
+      "deadline": {
+        "date": "2026-12-22",
+        "at": null,
+        "basis": "official"
+      },
+      "startsOn": "2026-12-22",
+      "checkedAt": "2026-12-18T16:34:42.578Z",
+      "hideAfter": "2026-12-20T16:34:42.578Z",
+      "confirmationRequired": false,
+      "origin": "crawler",
+      "event": {
+        "date": "2026-12-22",
+        "startsAt": "2026-12-22T13:00:00-08:00",
+        "endsAt": "2026-12-22T15:00:00-08:00",
+        "timeLabel": "2026-12-22 1:00pm - 3:00pm (America/Los_Angeles)",
+        "audiences": [
+          "children"
+        ],
+        "ageLabel": "Children · For ages 7+ with an adult",
+        "venue": "LA County Library · Lancaster Library · Meeting Room",
+        "priceKind": "unknown",
+        "priceLabel": "来源未注明活动费用",
+        "booking": "unknown",
+        "status": "scheduled",
+        "endDate": "2026-12-22"
+      }
+    },
+    {
+      "id": "lacounty-events:cf7d5af7c1ccf9021897",
+      "sourceId": "lacounty-events",
+      "title": "Bestsellers Book Club: Bright Lights, Big Christmas by Mary Kay Andrews",
+      "category": "events",
+      "regions": [
+        "los-angeles"
+      ],
+      "sourceUrl": "https://visit.lacountylibrary.org/event/17882381",
+      "redeemUrl": "https://visit.lacountylibrary.org/event/17882381",
+      "address": "LA County Library · Stevenson Ranch Library · Meeting Room",
+      "eligibility": [
+        "Adults · Older Adults"
+      ],
+      "conditions": [
+        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
+        "Join us and enjoy a lively book discussion on this Bestseller book selection: 'Bright Lights, Big Christmas' by Mary Kay Andrews. For Adults.",
+        "It's a long way from a Christmas tree farm in North Carolina to a certain street corner in Greenwich Village, but Kerry Tolliver agrees to make the trek and live in a tiny camper with her older brother out of family loyalty. Selling Christmas trees at the family's stand on the sidewalks of New York, Kerry is startled to find herself beginning to feel at home in this quirky little corner of the city and succumbing to the charms of Patrick and his adorable son Austin. When an elderly neighbor goes missing with the holidays approaching, Kerry discovers her new friends have become family ... and maybe more."
+      ],
+      "schedule": [],
+      "deadline": {
+        "date": "2026-12-22",
+        "at": null,
+        "basis": "official"
+      },
+      "startsOn": "2026-12-22",
+      "checkedAt": "2026-12-18T16:34:42.578Z",
+      "hideAfter": "2026-12-20T16:34:42.578Z",
+      "confirmationRequired": false,
+      "origin": "crawler",
+      "event": {
+        "date": "2026-12-22",
+        "startsAt": "2026-12-22T12:00:00-08:00",
+        "endsAt": "2026-12-22T13:00:00-08:00",
+        "timeLabel": "2026-12-22 12:00pm - 1:00pm (America/Los_Angeles)",
+        "audiences": [
+          "adults",
+          "seniors"
+        ],
+        "ageLabel": "Adults · Older Adults",
+        "venue": "LA County Library · Stevenson Ranch Library · Meeting Room",
+        "priceKind": "unknown",
+        "priceLabel": "来源未注明活动费用",
+        "booking": "unknown",
+        "status": "scheduled",
+        "endDate": "2026-12-22"
+      }
+    },
+    {
+      "id": "lacounty-events:f01d586ac1d777b4d4fa",
+      "sourceId": "lacounty-events",
+      "title": "Faith, Culture, and Community: The Story of Christmas Trees",
+      "category": "events",
+      "regions": [
+        "los-angeles"
+      ],
+      "sourceUrl": "https://visit.lacountylibrary.org/event/18045025",
+      "redeemUrl": "https://visit.lacountylibrary.org/event/18045025",
+      "address": "LA County Library · Avalon Library",
+      "eligibility": [
+        "Children · For ages 5 - 12"
+      ],
+      "conditions": [
+        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
+        "Learn the origins of one of the most popular holiday traditions. And then, create your own Christmas Tree craft! For ages 5 - 12."
+      ],
+      "schedule": [],
+      "deadline": {
+        "date": "2026-12-22",
+        "at": null,
+        "basis": "official"
+      },
+      "startsOn": "2026-12-22",
+      "checkedAt": "2026-12-18T16:34:42.578Z",
+      "hideAfter": "2026-12-20T16:34:42.578Z",
+      "confirmationRequired": false,
+      "origin": "crawler",
+      "event": {
+        "date": "2026-12-22",
+        "startsAt": "2026-12-22T16:00:00-08:00",
+        "endsAt": "2026-12-22T18:00:00-08:00",
+        "timeLabel": "2026-12-22 4:00pm - 6:00pm (America/Los_Angeles)",
+        "audiences": [
+          "children"
+        ],
+        "ageLabel": "Children · For ages 5 - 12",
+        "venue": "LA County Library · Avalon Library",
+        "priceKind": "unknown",
+        "priceLabel": "来源未注明活动费用",
+        "booking": "unknown",
+        "status": "scheduled",
+        "endDate": "2026-12-22"
+      }
+    },
+    {
+      "id": "lacounty-events:f93e2b3654e80553a82f",
+      "sourceId": "lacounty-events",
+      "title": "STEAM: Holiday LED Greeting Cards",
+      "category": "events",
+      "regions": [
+        "los-angeles"
+      ],
+      "sourceUrl": "https://visit.lacountylibrary.org/event/17699684",
+      "redeemUrl": "https://visit.lacountylibrary.org/event/17699684",
+      "address": "LA County Library · Lancaster Library · Group Study Room",
+      "eligibility": [
+        "Teens · ages 12 - 18"
+      ],
+      "conditions": [
+        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。",
+        "Come and learn about basic circuitry and electricity while also exploring library resources and books on the topic. Teens will receive supplies to create a greeting card using preselected paper-craft materials. For teens ages 12 - 18.",
+        "This program is funded by the County of Los Angeles Probation Department through the Juvenile Justice Crime Prevention Act (JJCPA). JJCPA/Probation requires the collection of data on program participants including full name, date of birth, ethnicity, gender, zip code, and signature. Guardian consent is also required to participate."
+      ],
+      "schedule": [],
+      "deadline": {
+        "date": "2026-12-23",
+        "at": null,
+        "basis": "official"
+      },
+      "startsOn": "2026-12-23",
+      "checkedAt": "2026-12-18T16:34:42.578Z",
+      "hideAfter": "2026-12-20T16:34:42.578Z",
+      "confirmationRequired": false,
+      "origin": "crawler",
+      "event": {
+        "date": "2026-12-23",
+        "startsAt": "2026-12-23T16:00:00-08:00",
+        "endsAt": "2026-12-23T17:00:00-08:00",
+        "timeLabel": "2026-12-23 4:00pm - 5:00pm (America/Los_Angeles)",
+        "audiences": [
+          "children",
+          "teens",
+          "adults"
+        ],
+        "ageLabel": "Teens · ages 12 - 18",
+        "venue": "LA County Library · Lancaster Library · Group Study Room",
+        "priceKind": "unknown",
+        "priceLabel": "来源未注明活动费用",
+        "booking": "unknown",
+        "status": "scheduled",
+        "endDate": "2026-12-23"
+      }
+    },
+    {
+      "id": "sfpl-events:922f58c0c04c228b6f0a",
+      "sourceId": "sfpl-events",
+      "title": "Activity: Holiday Card Making",
+      "category": "events",
+      "regions": [
+        "bay-area"
+      ],
+      "sourceUrl": "https://sfpl.org/events/2026/12/18/activity-holiday-card-making",
+      "redeemUrl": "https://sfpl.org/events/2026/12/18/activity-holiday-card-making",
+      "address": "SFPL · Western Addition",
+      "eligibility": [
+        "All Ages"
+      ],
+      "conditions": [
+        "请在出发前查看主办方活动页，确认预约、余位、无障碍条件及临时调整。"
+      ],
+      "schedule": [],
+      "deadline": {
+        "date": "2026-12-18",
+        "at": null,
+        "basis": "official"
+      },
+      "startsOn": "2026-12-18",
+      "checkedAt": "2026-12-18T16:38:19.730Z",
+      "hideAfter": "2026-12-20T16:38:19.730Z",
+      "confirmationRequired": false,
+      "origin": "crawler",
+      "event": {
+        "startsAt": "2026-12-18T15:00:00-08:00",
+        "endsAt": "2026-12-18T16:30:00-08:00",
+        "date": "2026-12-18",
+        "timeLabel": "Friday, 12/18/2026, 3:00 - 4:30",
+        "audiences": [
+          "all-ages"
+        ],
+        "ageLabel": "All Ages",
+        "venue": "SFPL · Western Addition",
+        "priceKind": "free",
+        "priceLabel": "免费（图书馆活动日历说明）",
+        "booking": "unknown",
+        "status": "scheduled"
+      }
     }
   ]
 }

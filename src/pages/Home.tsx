@@ -1,3 +1,5 @@
+import { ChristmasCover, christmasCopy } from '../christmas/ChristmasCover';
+import { isChristmasEdition } from '../christmas/ChristmasTrim';
 import DonationCard from '../components/DonationCard';
 import { useMemo, useState } from 'react';
 import {
@@ -80,6 +82,11 @@ export default function Home({ isAuthenticated = false, onOpenBlog, onOpenRecomm
 
   return (
     <div className="mx-auto max-w-6xl pb-24 pt-20">
+      {typeof window !== 'undefined' && isChristmasEdition(window.location.hostname) && (
+        <ChristmasCover language={language}>
+          <a href="/guides">{christmasCopy[language].guides} <ChevronRight size={17} aria-hidden="true" /></a>
+        </ChristmasCover>
+      )}
       {!isAuthenticated && <section className="mb-8 px-4" aria-labelledby="public-samples-title">
         <h2 id="public-samples-title" className="text-xl font-semibold text-on-surface">{accessCopy.title}</h2>
         <p className="mt-2 max-w-3xl text-sm leading-6 text-on-surface-variant">{accessCopy.description}</p>

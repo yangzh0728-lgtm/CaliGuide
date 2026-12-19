@@ -1,7 +1,9 @@
 import {proSportsCopy} from '../i18n/proSports';
 import {SPORTS_LEAGUES,isSportsLeague,type SportsLeague} from '../lib/dailyResources';
 import { christmasEventCopy } from '../christmas/christmasEventCopy';
+import { ChristmasEvents } from '../christmas/ChristmasEvents';
 import { isChristmasEvent } from '../christmas/isChristmasEvent';
+import { isChristmasEdition } from '../christmas/ChristmasTrim';
 import type {LanguageCode} from '../i18n/translations';
 import {dailyTranslationCopy} from '../i18n/dailyTranslationCopy';
 import {useDailyTranslation} from '../components/useDailyTranslation';
@@ -31,6 +33,7 @@ function initialFilters(){
 export default function Daily(){
  const {language}=useLanguage();const copy=dailyCopy[language];const notice=dailyNotices[language];const card=dailyCardCopy[language];const ec=dailyEventCopy[language];const topicCopy=eventTopicCopy[language];
  const [filters,setFilters]=useState(initialFilters);
+ const christmasEdition=isChristmasEdition(window.location.hostname);
  const [seasonal,setSeasonal]=useState(()=>new URLSearchParams(window.location.search).get('view')==='christmas');
  const [data,setData]=useState<DailySnapshot|null>(null);
  const [error,setError]=useState(false);const [loading,setLoading]=useState(true);
@@ -98,6 +101,7 @@ export default function Daily(){
    <button aria-pressed={!seasonal&&filters.category==='events'} onClick={()=>{setSeasonal(false);setFilters(f=>({...f,category:'events',query:''}));}} className={`flex items-center justify-center gap-2 rounded-2xl border px-3 py-4 text-sm font-bold ${!seasonal&&filters.category==='events'?'border-primary bg-primary text-white':'border-outline-variant bg-white text-primary'}`}><CalendarDays size={19}/>{ec.entry}</button>
    <button type="button" aria-pressed={seasonal} onClick={()=>{setSeasonal(true);setFilters(f=>({...f,category:'events',league:'all',eventTopic:'all',query:''}));}} className={`flex items-center justify-center gap-2 rounded-2xl border px-3 py-4 text-sm font-bold ${seasonal?'border-emerald-800 bg-emerald-800 text-white':'border-outline-variant bg-white text-emerald-800'}`}><TreePine size={19} aria-hidden="true"/>{festiveCopy.tab}</button>
   </div>
+  {christmasEdition && seasonal && <details className="mt-6"><summary className="cursor-pointer font-semibold text-primary">{festiveCopy.guide}</summary><ChristmasEvents language={language} region={filters.region} today={dailyLocalDate(now)} /></details>}
   {filters.category==='events'&&<div className="mt-5 rounded-2xl border border-outline-variant bg-white p-5"><h2 className="text-xl font-bold">{seasonal?festiveCopy.tab:ec.heading}</h2><p className="mt-2 text-sm leading-6 text-on-surface-variant">{seasonal?festiveCopy.intro:ec.intro}</p>
    <div role="group" aria-label={topicCopy.label} className="mt-4 flex flex-wrap gap-2">
     {(['all',...EVENT_TOPICS] as const).map(topic=><button key={topic} type="button" aria-pressed={filters.eventTopic===topic} onClick={()=>setFilters(f=>({...f,eventTopic:topic,league:'all'}))} className={`min-h-10 rounded-full border px-3 py-2 text-xs font-semibold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${filters.eventTopic===topic?'border-primary bg-primary text-white':'border-outline-variant bg-white text-on-surface-variant hover:border-primary hover:text-primary'}`}>{topicCopy[topic]}</button>)}

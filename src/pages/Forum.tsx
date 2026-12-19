@@ -26,6 +26,8 @@ import {
   X,
   type LucideIcon,
 } from 'lucide-react';
+import { isChristmasEdition } from '../christmas/ChristmasTrim';
+import { christmasEventCopy } from '../christmas/christmasEventCopy';
 import { useLanguage } from '../context/LanguageContext';
 import ProfileDetailPrompt from '../components/ProfileDetailPrompt';
 import { needsDisplayName } from '../lib/progressiveProfile';
@@ -304,6 +306,9 @@ export default function Forum({
       <section className="px-4 mb-8 pt-4">
         <h2 className="text-3xl font-bold text-primary mb-2">{t('forum.title')}</h2>
         <p className="text-sm text-on-surface-variant">{t('forum.subtitle')}</p>
+        {typeof window !== 'undefined' && isChristmasEdition(window.location.hostname) && (
+          <a className="mt-3 inline-block font-semibold text-primary underline" href={'/daily?view=christmas&lang=' + language}>{christmasEventCopy[language].tab}</a>
+        )}
       </section>
 
       {syncError && (

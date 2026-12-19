@@ -1,3 +1,4 @@
+import { ChristmasTrim } from '../christmas/ChristmasTrim';
 import { FormEvent, useState } from "react";
 import { Chrome, KeyRound, LockKeyhole, LogIn, Mail, UserPlus } from "lucide-react";
 import LanguageSwitcher from "../components/LanguageSwitcher";
@@ -103,6 +104,7 @@ export default function AuthPage({
 
   return (
     <div className="relative flex min-h-screen flex-col bg-background">
+      <ChristmasTrim standalone />
       <div className="absolute right-4 top-4 z-20 rounded-full bg-white/80 shadow-sm backdrop-blur-sm">
         <LanguageSwitcher />
       </div>

@@ -1,3 +1,4 @@
+import { ChristmasTrim } from '../christmas/ChristmasTrim';
 import { ArrowLeft, Mail } from "lucide-react";
 import LanguageSwitcher from "../components/LanguageSwitcher";
 import { useLanguage } from "../context/LanguageContext";
@@ -26,6 +27,7 @@ export default function LegalPage({ pageId, onBack }: LegalPageProps) {
           </button>
           <LanguageSwitcher />
         </div>
+        <ChristmasTrim />
       </header>
 
       <main className="mx-auto max-w-4xl px-5 pb-20 pt-12 sm:px-8 sm:pt-16">

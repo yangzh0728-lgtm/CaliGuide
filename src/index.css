@@ -35,3 +35,60 @@
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+
+/* The Christmas edition shares the same semantic colors across every route. */
+@media screen {
+  html[data-edition="christmas"] {
+    --color-primary: var(--xmas-pine, #154b41);
+    --color-primary-container: #32614c;
+    --color-secondary: var(--xmas-berry, #a43230);
+    --color-secondary-container: #efd593;
+    --color-on-secondary-container: #352c17;
+    --color-tertiary: var(--xmas-navy, #132f45);
+    --color-background: var(--xmas-cream, #f9f8f3);
+    --color-surface: var(--xmas-paper, #fffef9);
+    --color-surface-container-low: #f3f6f3;
+    --color-surface-container: #e8f0ef;
+    --color-surface-container-high: #dce8e8;
+    --color-surface-container-highest: #cededd;
+    --color-on-surface: var(--xmas-navy, #132f45);
+    --color-on-surface-variant: #455962;
+    --color-outline-variant: var(--xmas-rule, #c9d1cb);
+  }
+  [data-edition="christmas"] :is(h1, h2, h3) {
+    font-family: var(--xmas-serif, Georgia, serif);
+  }
+  [data-edition="christmas"] .bg-white { background-color: var(--color-surface); }
+  [data-edition="christmas"] header:is(.fixed, .sticky) {
+    background-color: var(--color-surface);
+    background-image: url('/christmas-2026/holly.webp');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 40px auto;
+  }
+  [data-edition="christmas"] nav.fixed { background: var(--color-surface); border-top-color: var(--color-outline-variant); }
+  [data-edition="christmas"] .legal-footer {
+    background: var(--color-tertiary);
+    border-top: 1px solid var(--color-outline-variant);
+  }
+  [data-edition="christmas"] .legal-footer > div { color: #f3ebdd; }
+  [data-edition="christmas"] .legal-footer button:hover { color: #efd593; }
+  [data-edition="christmas"] .christmas-cover { margin-bottom: 3rem; }
+  @media (max-width: 620px) {
+    [data-edition="christmas"] header:is(.fixed, .sticky) { background-image: none; }
+  }
+}
+
+@media screen {
+  [data-edition="christmas"] :is(.guide-next, .guide-reading-tools) { border-top: 3px double #ad915c; }
+  @media (min-width: 760px) {
+    [data-edition="christmas"] main > header.mb-6,
+    [data-edition="christmas"] section[aria-labelledby="daily-title"] > header {
+      background-image: url('/christmas-2026/citrus-garland.webp');
+      background-size: 130px auto;
+      background-position: right 12px center;
+      background-repeat: no-repeat;
+      padding-inline-end: 158px;
+    }
+  }
+}
